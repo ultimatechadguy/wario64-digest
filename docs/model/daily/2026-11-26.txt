@@ -1,5 +1,5 @@
 Wario64 digest 2026-11-26
-Updated: 2026-11-28T12:17:35.837504Z
+Updated: 2026-11-28T20:22:07.626339Z
 Timezone: America/Los_Angeles
 Count: 92
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -224,7 +224,7 @@ Link: https://buff.ly/unok1hX
 Link: https://buff.ly/jbYLHtH
 Link: https://buff.ly/s2H9GxV
 Image description: [no alt text supplied; image omitted]
-Engagement: like=54 repost=9 reply=0 quote=3
+Engagement: like=55 repost=9 reply=0 quote=3
 
 --- 16/92 | post | 2026-11-26T20:35:48.956Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3ajlso2bo2t
@@ -247,7 +247,7 @@ Created: 2026-11-26T20:21:55.776Z
 Drakengard 3 (PS3) in-stock at VGP ($49.23 US Dollars) buff.ly/k2oJGPh #ad
 Link: https://buff.ly/k2oJGPh
 Image description: [no alt text supplied; image omitted]
-Engagement: like=81 repost=24 reply=1 quote=11
+Engagement: like=82 repost=24 reply=1 quote=11
 
 --- 18/92 | post | 2026-11-26T20:14:58.310Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3aigjx7u22l
@@ -333,7 +333,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=12 repost=0 reply=0 quote=0
+Engagement: like=13 repost=0 reply=0 quote=0
 
 --- 24/92 | post | 2026-11-26T19:21:04.016Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3afg5ijwa2w
@@ -1141,7 +1141,7 @@ Link: https://buff.ly/SwTwin3
 Link: https://buff.ly/2F8zjao
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=24 repost=0 reply=10 quote=4
+Engagement: like=25 repost=0 reply=10 quote=4
 
 --- 86/92 | post | 2026-11-26T01:31:59.330Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n36joie2jt2t
@@ -1207,7 +1207,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=268 repost=62 reply=6 quote=28
+Engagement: like=269 repost=62 reply=6 quote=28
 
 --- 90/92 | post | 2026-11-26T00:51:29.125Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n36hg2q3gu2t
