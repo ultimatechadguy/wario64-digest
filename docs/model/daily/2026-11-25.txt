@@ -1,5 +1,5 @@
 Wario64 digest 2026-11-25
-Updated: 2026-11-29T01:28:42.030077Z
+Updated: 2026-11-29T09:22:36.390974Z
 Timezone: America/Los_Angeles
 Count: 84
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -17,7 +17,7 @@ Created: 2026-11-25T23:48:24.875Z
 "For current Choice subscribers, gifting yourself the annual offer requires logging out of your account, completing your purchase through guest checkout, and entering yourself as the gift recipient."
 Link: https://buff.ly/zxknSGD
 Image description: [no alt text supplied; image omitted]
-Engagement: like=24 repost=1 reply=3 quote=2
+Engagement: like=23 repost=1 reply=3 quote=2
 
 --- 2/84 | post | 2026-11-25T23:27:48.242Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n36cqggx5k2n
@@ -74,7 +74,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=36 repost=8 reply=0 quote=1
+Engagement: like=37 repost=8 reply=0 quote=2
 
 --- 6/84 | post | 2026-11-25T22:14:31.863Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n366nfpuqs27
