@@ -1,5 +1,5 @@
 Wario64 digest 2026-11-25
-Updated: 2026-11-29T09:22:36.390974Z
+Updated: 2026-11-29T18:15:07.844188Z
 Timezone: America/Los_Angeles
 Count: 84
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -131,7 +131,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=41 repost=3 reply=0 quote=1
+Engagement: like=42 repost=3 reply=0 quote=1
 
 --- 10/84 | post | 2026-11-25T22:00:53.271Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n365uz2gis27
@@ -223,7 +223,7 @@ Created: 2026-11-25T21:11:01.449Z
 Transistor is $3.99 on Steam buff.ly/XuDx3vx
 Link: https://buff.ly/XuDx3vx
 Image description: [no alt text supplied; image omitted]
-Engagement: like=99 repost=38 reply=0 quote=8
+Engagement: like=100 repost=38 reply=0 quote=8
 
 --- 17/84 | post | 2026-11-25T21:02:24.889Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n362mh7bqi2t
@@ -246,7 +246,7 @@ The Blood of Dawnwalker (PS5) is $30 at Walmart (may be regional) buff.ly/5FnSIC
 reported to be standard copy only, not day one edition
 Link: https://buff.ly/5FnSICn
 Image description: [no alt text supplied; image omitted]
-Engagement: like=23 repost=0 reply=7 quote=1
+Engagement: like=22 repost=0 reply=7 quote=1
 
 --- 19/84 | post | 2026-11-25T20:51:45.427Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n35zzfecl227
@@ -613,7 +613,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=108 repost=12 reply=7 quote=40
+Engagement: like=107 repost=12 reply=7 quote=40
 
 --- 46/84 | post | 2026-11-25T17:16:57.292Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n35nzcblbs27
@@ -633,7 +633,7 @@ Languages: en
 Card title: Yooka-Laylee and the Impossible Lair: Definitive Edition announced for PS5, Switch 2, and PC
 Card description: Playtonic Games has announced Yooka-Laylee and the Impossible Lair: Definitive Edition, an enhanced re-release of the 2019-released side-scrolling platformer. It will launch for PlayStation 5, Swit…
 Card uri: https://www.gematsu.com/2026/11/yooka-laylee-and-the-impossible-lair-definitive-edition-announced-for-ps5-switch-2-and-pc
-Engagement: like=161 repost=27 reply=11 quote=21
+Engagement: like=160 repost=27 reply=11 quote=21
 
 --- 47/84 | post | 2026-11-25T17:02:31.049Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n35n7i66bm2t
@@ -684,7 +684,7 @@ Created: 2026-11-25T16:46:10.276Z
 Undertale/Deltarune merch up for order at Fangamer buff.ly/tq0xM1q
 Link: https://buff.ly/tq0xM1q
 Image description: [no alt text supplied; image omitted]
-Engagement: like=73 repost=14 reply=2 quote=11
+Engagement: like=74 repost=14 reply=2 quote=11
 
 --- 50/84 | post | 2026-11-25T16:43:34.801Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n35m5mkils27
@@ -796,7 +796,7 @@ Fanatical Flash Deals (Nov 25) buff.ly/Rhxxjie #ad
 -Bloodshed - $1.29
 Link: https://buff.ly/Rhxxjie
 Image description: [no alt text supplied; image omitted]
-Engagement: like=16 repost=1 reply=0 quote=0
+Engagement: like=17 repost=1 reply=0 quote=0
 
 --- 58/84 | post | 2026-11-25T15:58:55.659Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n35jnrjkyc27
@@ -817,7 +817,7 @@ Created: 2026-11-25T15:48:07.630Z
 Dressmaker (Steam) is $10.49 on Fanatical buff.ly/D4ZbkyS #ad
 Link: https://buff.ly/D4ZbkyS
 Image description: [no alt text supplied; image omitted]
-Engagement: like=76 repost=21 reply=0 quote=1
+Engagement: like=75 repost=21 reply=0 quote=1
 
 --- 60/84 | post | 2026-11-25T15:42:19.488Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n35iq3iy3k2t
@@ -886,7 +886,7 @@ Samurai Jack: The Complete Series (Blu-ray) is $19.99 on Amazon amzn.to/4jbzGQZ 
 Link: https://amzn.to/4jbzGQZ
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=149 repost=25 reply=1 quote=4
+Engagement: like=151 repost=26 reply=1 quote=4
 
 --- 65/84 | post | 2026-11-25T14:52:14.528Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n35fwjqwqu2n
