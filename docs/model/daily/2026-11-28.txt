@@ -1,5 +1,5 @@
 Wario64 digest 2026-11-28
-Updated: 2026-11-30T22:25:34.507915Z
+Updated: 2026-12-01T11:10:25.619669Z
 Timezone: America/Los_Angeles
 Count: 69
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -359,7 +359,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=47 repost=7 reply=1 quote=3
+Engagement: like=48 repost=7 reply=1 quote=3
 
 --- 24/69 | post | 2026-11-28T19:13:03.224Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3ffvnviql2t
@@ -464,7 +464,7 @@ Created: 2026-11-28T17:41:01.955Z
 The Legend of Zelda - The Princess And The Bird t-shirt (by Pop Culture Wizard) is $24 at The Yetee (today only) buff.ly/1BqXJay #ad
 Link: https://buff.ly/1BqXJay
 Image description: [no alt text supplied; image omitted]
-Engagement: like=193 repost=33 reply=0 quote=0
+Engagement: like=194 repost=33 reply=0 quote=0
 
 --- 33/69 | post | 2026-11-28T17:20:06.216Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3f7lotvmw2w
@@ -832,7 +832,7 @@ Created: 2026-11-28T01:16:45.707Z
 PlayStation 5 DualSense Wireless Controller starting at $48.59 at Lenovo w/ code PS5DEAL buff.ly/3AJZwOs #ad
 Link: https://buff.ly/3AJZwOs
 Image description: [no alt text supplied; image omitted]
-Engagement: like=45 repost=4 reply=1 quote=0
+Engagement: like=45 repost=5 reply=1 quote=0
 
 --- 62/69 | post | 2026-11-28T01:11:20.317Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3djhfnxgm2m
