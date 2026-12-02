@@ -1,5 +1,5 @@
 Wario64 digest 2026-11-27
-Updated: 2026-12-01T11:10:25.619669Z
+Updated: 2026-12-02T09:10:00.729774Z
 Timezone: America/Los_Angeles
 Count: 112
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -492,7 +492,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=47 repost=8 reply=1 quote=4
+Engagement: like=48 repost=8 reply=1 quote=4
 
 --- 38/112 | post | 2026-11-27T17:02:51.524Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3co5wmjzk2g
@@ -705,7 +705,7 @@ Author: playtonicgames.com
 Created: 2026-11-27T15:00:37.44850527Z
 Hi everyone, please read the following regarding the situation for Yooka-Laylee and the Impossible Lair: Definitive Edition on Xbox Series S/X -
 Image description: [no alt text supplied; image omitted]
-Engagement: like=282 repost=39 reply=26 quote=19
+Engagement: like=283 repost=39 reply=26 quote=19
 
 --- 55/112 | post | 2026-11-27T15:16:03.839Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3ci6xrd222q
@@ -721,7 +721,7 @@ Quoted author: wario64.bsky.social
 Quoted created: 2026-11-27T15:12:08.598Z
 Hollow Knight: Silksong - Sea of Sorrow free DLC out Dec 11
 Languages: en
-Engagement: like=578 repost=178 reply=5 quote=47
+Engagement: like=577 repost=178 reply=5 quote=47
 
 --- 56/112 | post | 2026-11-27T15:13:55.723Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3ci35lno22q
@@ -740,7 +740,7 @@ Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=498 repost=159 reply=11 quote=35
+Engagement: like=498 repost=158 reply=11 quote=35
 
 --- 57/112 | post | 2026-11-27T15:12:08.598Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3chxxgggk2p
@@ -749,7 +749,7 @@ Author: wario64.bsky.social
 Created: 2026-11-27T15:12:08.598Z
 Hollow Knight: Silksong - Sea of Sorrow free DLC out Dec 11
 Languages: en
-Engagement: like=1225 repost=357 reply=15 quote=163
+Engagement: like=1224 repost=357 reply=15 quote=163
 
 --- 58/112 | post | 2026-11-27T14:54:16.372Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3cgxyukt22q
