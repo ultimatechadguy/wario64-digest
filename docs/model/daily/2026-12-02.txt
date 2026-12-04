@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-02
-Updated: 2026-12-04T07:26:04.545882Z
+Updated: 2026-12-04T16:22:38.747315Z
 Timezone: America/Los_Angeles
 Count: 85
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -462,7 +462,7 @@ Author: stephentotilo.bsky.social
 Created: 2026-12-02T17:48:51.338Z
 Nintendo's statement to me on why they went with a game-key card for Kirby: "We determine the most suitable format for each game based on its content. For Kirby and the World Beyond, we decided to use a game key card, as well as offer it as a digital download."
 Languages: en
-Engagement: like=209 repost=25 reply=54 quote=56
+Engagement: like=209 repost=25 reply=54 quote=57
 
 --- 36/85 | post | 2026-12-02T17:31:02.215Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3pc2wc3q52z
@@ -566,7 +566,7 @@ Created: 2026-12-02T16:06:24.998Z
 Marvel's Iron Man (EA/Motive) reveal trailer tomorrow - Dec 3, 8 AM PT
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=215 repost=42 reply=28 quote=87
+Engagement: like=216 repost=42 reply=28 quote=88
 
 --- 45/85 | post | 2026-12-02T16:02:10.603Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3p53zofzj2s
@@ -952,7 +952,7 @@ Link: https://amzn.to/4AjYFsH
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=209 repost=33 reply=11 quote=41
+Engagement: like=210 repost=33 reply=11 quote=41
 
 --- 74/85 | post | 2026-12-02T06:24:57.740Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3o4tv7g742g
