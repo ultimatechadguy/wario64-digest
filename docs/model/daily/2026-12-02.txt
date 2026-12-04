@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-02
-Updated: 2026-12-03T11:46:17.085615Z
+Updated: 2026-12-04T07:26:04.545882Z
 Timezone: America/Los_Angeles
 Count: 85
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -18,7 +18,7 @@ Link: https://amzn.to/4lrFBEh
 Link: https://buff.ly/lwRffK6
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=20 repost=1 reply=0 quote=0
+Engagement: like=21 repost=1 reply=0 quote=0
 
 --- 2/85 | post | 2026-12-02T23:33:45.311Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3pwdj7e2z26
@@ -33,7 +33,7 @@ Link: https://buff.ly/l18X3CL
 Link: https://buff.ly/YvYgQlS
 Link: https://buff.ly/yHA6jmD
 Image description: [no alt text supplied; image omitted]
-Engagement: like=39 repost=25 reply=1 quote=3
+Engagement: like=42 repost=26 reply=1 quote=3
 
 --- 3/85 | post | 2026-12-02T23:29:16.717Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3pw3j2h722g
@@ -47,7 +47,7 @@ Link: https://buff.ly/dbsjapj
 Link: https://buff.ly/Jsxeihr
 Link: https://buff.ly/CeldDab
 Image description: [no alt text supplied; image omitted]
-Engagement: like=22 repost=5 reply=1 quote=1
+Engagement: like=23 repost=5 reply=1 quote=1
 
 --- 4/85 | post | 2026-12-02T22:24:04.399Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3psgvxnts2r
@@ -75,7 +75,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=22 repost=11 reply=0 quote=1
+Engagement: like=25 repost=13 reply=0 quote=1
 
 --- 5/85 | post | 2026-12-02T21:56:38.135Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3pqvtxp522r
@@ -97,7 +97,7 @@ Created: 2026-12-02T21:34:59.309Z
 Breath of Fire IV is $4.99 on GOG (preservation program) buff.ly/nP1xsQE #ad
 Link: https://buff.ly/nP1xsQE
 Image description: [no alt text supplied; image omitted]
-Engagement: like=86 repost=16 reply=4 quote=2
+Engagement: like=91 repost=18 reply=4 quote=2
 
 --- 7/85 | post | 2026-12-02T21:18:54.067Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3poses6ev2g
@@ -110,7 +110,7 @@ Serenity Forge Black Friday sale buff.ly/sr7lqyQ #ad
 Link: https://buff.ly/RW6KbQ3
 Link: https://buff.ly/sr7lqyQ
 Image description: [no alt text supplied; image omitted]
-Engagement: like=21 repost=0 reply=0 quote=1
+Engagement: like=21 repost=0 reply=0 quote=2
 
 --- 8/85 | post | 2026-12-02T21:15:00.286Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3polftck22r
@@ -123,7 +123,7 @@ game on cart
 Link: https://amzn.to/4Ad1nAn
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=23 repost=1 reply=3 quote=0
+Engagement: like=24 repost=1 reply=3 quote=0
 
 --- 9/85 | repost | 2026-12-02T21:07:17.945Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3aisy3gnq2n#repost:2026-12-02T21:07:17.945Z
@@ -133,7 +133,7 @@ Created: 2026-11-26T20:21:55.776Z
 Drakengard 3 (PS3) in-stock at VGP ($49.23 US Dollars) buff.ly/k2oJGPh #ad
 Link: https://buff.ly/k2oJGPh
 Image description: [no alt text supplied; image omitted]
-Engagement: like=118 repost=35 reply=3 quote=12
+Engagement: like=119 repost=34 reply=3 quote=12
 
 --- 10/85 | post | 2026-12-02T20:50:49.629Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3pna6f6o32q
@@ -170,7 +170,7 @@ Created: 2026-12-02T20:22:12.877Z
 TVs under $100 sale at Best Buy buff.ly/iyvD7YM #ad
 Link: https://buff.ly/iyvD7YM
 Image description: [no alt text supplied; image omitted]
-Engagement: like=22 repost=1 reply=4 quote=2
+Engagement: like=23 repost=1 reply=4 quote=2
 
 --- 13/85 | post | 2026-12-02T20:17:33.589Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3pleosyhb2d
@@ -183,7 +183,7 @@ $11.99 US eShop buff.ly/Ndtbl75
 Link: https://buff.ly/3dZKKFy
 Link: https://buff.ly/Ndtbl75
 Image description: [no alt text supplied; image omitted]
-Engagement: like=35 repost=2 reply=0 quote=3
+Engagement: like=36 repost=2 reply=0 quote=3
 
 --- 14/85 | post | 2026-12-02T20:13:47.242Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3pl5wxauu2q
@@ -206,7 +206,7 @@ Link: https://amzn.to/4AkRPn2
 Link: https://buff.ly/uDH1NFE
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=45 repost=8 reply=9 quote=3
+Engagement: like=45 repost=8 reply=10 quote=3
 
 --- 16/85 | post | 2026-12-02T20:03:09.117Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3pkkwez3p2q
@@ -239,7 +239,7 @@ Link: https://buff.ly/rv4D7RD
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=21 repost=2 reply=0 quote=0
+Engagement: like=22 repost=2 reply=0 quote=0
 
 --- 19/85 | post | 2026-12-02T19:38:03.743Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3pj62qirc2r
@@ -250,7 +250,7 @@ Humble Games Bundle: Turn Based Games ($15 for all) buff.ly/EJg4uAr #ad
 Link: https://buff.ly/EJg4uAr
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=17 repost=2 reply=1 quote=0
+Engagement: like=18 repost=2 reply=1 quote=0
 
 --- 20/85 | post | 2026-12-02T19:35:29.310Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3pizhhxk322
@@ -290,7 +290,7 @@ Link: https://buff.ly/ZlvXuK4
 Link: https://buff.ly/Ons2JAy
 Link: https://buff.ly/w56UbS6
 Image description: [no alt text supplied; image omitted]
-Engagement: like=15 repost=2 reply=0 quote=0
+Engagement: like=16 repost=2 reply=0 quote=0
 
 --- 23/85 | post | 2026-12-02T19:15:10.025Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3phv4nvdc2r
@@ -340,7 +340,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=39 repost=4 reply=4 quote=3
+Engagement: like=40 repost=4 reply=4 quote=3
 
 --- 27/85 | post | 2026-12-02T18:39:42.019Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3pfvpaffk2r
@@ -369,7 +369,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=28 repost=7 reply=1 quote=0
+Engagement: like=29 repost=7 reply=1 quote=0
 
 --- 28/85 | post | 2026-12-02T18:36:59.823Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3pfqukiw22r
@@ -389,7 +389,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=20 repost=3 reply=0 quote=0
+Engagement: like=21 repost=3 reply=0 quote=0
 
 --- 29/85 | post | 2026-12-02T18:32:56.665Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3pfjmoc352a
@@ -462,7 +462,7 @@ Author: stephentotilo.bsky.social
 Created: 2026-12-02T17:48:51.338Z
 Nintendo's statement to me on why they went with a game-key card for Kirby: "We determine the most suitable format for each game based on its content. For Kirby and the World Beyond, we decided to use a game key card, as well as offer it as a digital download."
 Languages: en
-Engagement: like=203 repost=24 reply=53 quote=55
+Engagement: like=209 repost=25 reply=54 quote=56
 
 --- 36/85 | post | 2026-12-02T17:31:02.215Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3pc2wc3q52z
@@ -498,7 +498,7 @@ Link: https://blog.twitch.tv/en/2026/12/02/thank-you-twitch/
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=129 repost=37 reply=17 quote=40
+Engagement: like=131 repost=37 reply=17 quote=41
 
 --- 39/85 | post | 2026-12-02T17:10:54.158Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3paww6uac2r
@@ -509,7 +509,7 @@ HYPER DETONATOR is $3.59 on Steam (10% off launch discount) buff.ly/48ftA1T
 Link: https://buff.ly/48ftA1T
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=25 repost=5 reply=0 quote=0
+Engagement: like=27 repost=6 reply=0 quote=0
 
 --- 40/85 | post | 2026-12-02T17:03:59.155Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3pakkgri42g
@@ -544,7 +544,7 @@ Link: https://amzn.to/4jDztHL
 Link: https://buff.ly/qV12dI1
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=33 repost=5 reply=0 quote=1
+Engagement: like=34 repost=5 reply=0 quote=1
 
 --- 43/85 | post | 2026-12-02T16:07:39.952Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3p5ftr5q22r
@@ -566,7 +566,7 @@ Created: 2026-12-02T16:06:24.998Z
 Marvel's Iron Man (EA/Motive) reveal trailer tomorrow - Dec 3, 8 AM PT
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=212 repost=42 reply=28 quote=85
+Engagement: like=215 repost=42 reply=28 quote=87
 
 --- 45/85 | post | 2026-12-02T16:02:10.603Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3p53zofzj2s
@@ -655,7 +655,7 @@ Link: https://buff.ly/kohsHxC
 Link: https://buff.ly/lIsvGdX
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=29 repost=2 reply=3 quote=5
+Engagement: like=30 repost=2 reply=3 quote=5
 
 --- 53/85 | post | 2026-12-02T14:49:04.390Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3oyzcngu22r
@@ -884,7 +884,7 @@ Build your own Mega Bento Bundle on Fanatical (starting at 5 games for $5.99) bu
 Link: https://buff.ly/23ZhaPt
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=25 repost=5 reply=0 quote=9
+Engagement: like=26 repost=5 reply=0 quote=9
 
 --- 69/85 | post | 2026-12-02T13:58:55.172Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3ow7mtucg2i
@@ -897,7 +897,7 @@ Direct link to redeem on GOG (must be logged in) buff.ly/3NLY1O8
 Link: https://buff.ly/FNpvD0y
 Link: https://buff.ly/3NLY1O8
 Image description: [no alt text supplied; image omitted]
-Engagement: like=38 repost=11 reply=0 quote=0
+Engagement: like=42 repost=12 reply=0 quote=0
 
 --- 70/85 | post | 2026-12-02T13:57:19.019Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3ow4r4zyc2r
@@ -919,7 +919,7 @@ Panzer Dragoon Zwei: Remake || Date Announcement Trailer (Jan 21st, 2027 - Switc
 Link: https://www.youtube.com/watch?v=HMdg9Q3O2j0
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=86 repost=19 reply=5 quote=13
+Engagement: like=88 repost=19 reply=5 quote=14
 
 --- 72/85 | post | 2026-12-02T06:34:33.107Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3o5ezvuju2s
@@ -952,7 +952,7 @@ Link: https://amzn.to/4AjYFsH
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=205 repost=33 reply=11 quote=41
+Engagement: like=209 repost=33 reply=11 quote=41
 
 --- 74/85 | post | 2026-12-02T06:24:57.740Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3o4tv7g742g
