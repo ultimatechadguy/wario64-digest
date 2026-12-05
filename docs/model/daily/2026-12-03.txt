@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-03
-Updated: 2026-12-05T04:42:32.626552Z
+Updated: 2026-12-05T13:52:28.255980Z
 Timezone: America/Los_Angeles
 Count: 90
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -26,7 +26,7 @@ Created: 2026-12-03T23:49:39.948Z
 Link: https://amzn.to/3X3TbDI
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=45 repost=5 reply=0 quote=2
+Engagement: like=46 repost=5 reply=0 quote=2
 
 --- 3/90 | post | 2026-12-03T23:46:13.659Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3shiqdgec2o
@@ -37,7 +37,7 @@ Village in the Shade: Deluxe Edition (PS5) is $42.74 on Amazon amzn.to/4fb1N1J #
 Link: https://amzn.to/4fb1N1J
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=21 repost=4 reply=0 quote=0
+Engagement: like=22 repost=4 reply=0 quote=0
 
 --- 4/90 | post | 2026-12-03T23:25:27.635Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3sgdlzr322o
@@ -71,7 +71,7 @@ Created: 2026-12-03T22:42:15.211Z
 Half-Life: Alyx is $15 on Steam buff.ly/iRHKDg5
 Link: https://buff.ly/iRHKDg5
 Image description: [no alt text supplied; image omitted]
-Engagement: like=68 repost=7 reply=2 quote=5
+Engagement: like=69 repost=7 reply=2 quote=5
 
 --- 7/90 | post | 2026-12-03T22:38:58.168Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3sdqhrwas2o
@@ -182,7 +182,7 @@ Created: 2026-12-03T21:38:37.966Z
 Yggdra Union is $9.99 on Steam buff.ly/RmrhcVx
 Link: https://buff.ly/RmrhcVx
 Image description: [no alt text supplied; image omitted]
-Engagement: like=60 repost=19 reply=2 quote=0
+Engagement: like=61 repost=21 reply=2 quote=0
 
 --- 15/90 | post | 2026-12-03T21:37:06.453Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3sabtzhis2o
@@ -193,7 +193,7 @@ Mulholland Dr. (The Criterion Collection) 4K UHD + Blu-ray is $19.98 on Amazon a
 Link: https://amzn.to/3Al7NBc
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=48 repost=7 reply=0 quote=1
+Engagement: like=49 repost=7 reply=0 quote=1
 
 --- 16/90 | post | 2026-12-03T21:15:01.292Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3s72easw22o
@@ -234,7 +234,7 @@ Link: https://buff.ly/e4pPYkw
 Link: https://buff.ly/t8oYZll
 Link: https://buff.ly/5Hqfexp
 Image description: [no alt text supplied; image omitted]
-Engagement: like=53 repost=4 reply=0 quote=2
+Engagement: like=55 repost=4 reply=0 quote=3
 
 --- 19/90 | post | 2026-12-03T21:07:17.589Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3s6mk2ht42g
@@ -255,7 +255,7 @@ Fate/Extra Record demo available Dec 18 www.youtube.com/watch?v=AlUR...
 Link: https://www.youtube.com/watch?v=AlURx-cOaS0
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=117 repost=58 reply=1 quote=14
+Engagement: like=118 repost=58 reply=1 quote=14
 
 --- 21/90 | post | 2026-12-03T21:04:02.778Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3s6gqahvs2o
@@ -291,7 +291,7 @@ Link: https://blog.twitch.tv/en/2026/12/03/a-new-chapter-at-twitch/
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=50 repost=10 reply=4 quote=21
+Engagement: like=49 repost=10 reply=4 quote=21
 
 --- 24/90 | post | 2026-12-03T20:40:12.417Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3s5445t2526
@@ -326,7 +326,7 @@ Alien Trilogy: Definitive Edition from Nightdive Studios (PS5/PS4/Xbox/Switch/Sw
 Link: https://store.steampowered.com/app/5023310/Alien_Trilogy_Definitive_Edition
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=466 repost=150 reply=27 quote=94
+Engagement: like=468 repost=150 reply=27 quote=94
 
 --- 27/90 | post | 2026-12-03T20:13:27.912Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3s3mbxwti2b
@@ -339,7 +339,7 @@ add more games to save more ($1.20 or less per game)
 Link: https://buff.ly/RHiJtKT
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=17 repost=4 reply=3 quote=0
+Engagement: like=18 repost=4 reply=3 quote=0
 
 --- 28/90 | post | 2026-12-03T19:57:46.388Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3s2qa2nl22o
@@ -355,7 +355,7 @@ Link: https://buff.ly/sWKNjLA
 Link: https://buff.ly/v2AkoCk
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=53 repost=2 reply=12 quote=17
+Engagement: like=54 repost=2 reply=12 quote=17
 
 --- 29/90 | post | 2026-12-03T19:50:38.171Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3s2dhohwk2o
@@ -502,7 +502,7 @@ Created: 2026-12-03T18:26:51.645Z
 Rift of the NecroDancer is $3.99 on Steam buff.ly/BE6U5Wb
 Link: https://buff.ly/BE6U5Wb
 Image description: [no alt text supplied; image omitted]
-Engagement: like=45 repost=16 reply=2 quote=1
+Engagement: like=46 repost=16 reply=2 quote=1
 
 --- 40/90 | post | 2026-12-03T18:25:47.869Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3rvlr6z6z2q
@@ -814,7 +814,7 @@ Marvel’s Iron Man | Official Reveal Trailer (Coming 2027) www.youtube.com/watc
 Gameplay showcase on Jan 20 (YouTube/Disney+)
 Link: https://www.youtube.com/watch?v=qb2ngsLuFd8
 Languages: en
-Engagement: like=219 repost=30 reply=25 quote=155
+Engagement: like=220 repost=30 reply=25 quote=156
 
 --- 61/90 | post | 2026-12-03T16:03:27.140Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3rnna4w5c22

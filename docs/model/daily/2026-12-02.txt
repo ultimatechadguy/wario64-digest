@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-02
-Updated: 2026-12-05T04:42:32.626552Z
+Updated: 2026-12-05T13:52:28.255980Z
 Timezone: America/Los_Angeles
 Count: 85
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -462,7 +462,7 @@ Author: stephentotilo.bsky.social
 Created: 2026-12-02T17:48:51.338Z
 Nintendo's statement to me on why they went with a game-key card for Kirby: "We determine the most suitable format for each game based on its content. For Kirby and the World Beyond, we decided to use a game key card, as well as offer it as a digital download."
 Languages: en
-Engagement: like=210 repost=25 reply=54 quote=57
+Engagement: like=211 repost=26 reply=55 quote=57
 
 --- 36/85 | post | 2026-12-02T17:31:02.215Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3pc2wc3q52z
@@ -1041,7 +1041,7 @@ Yoasobi - The Book for (Overwatch Edition) Vinyl is $14.39 on Amazon amzn.to/4B1
 Link: https://amzn.to/4B157Vy
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=20 repost=1 reply=0 quote=0
+Engagement: like=21 repost=1 reply=0 quote=0
 
 --- 82/85 | post | 2026-12-02T01:28:00.351Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3nmav7erc2z
