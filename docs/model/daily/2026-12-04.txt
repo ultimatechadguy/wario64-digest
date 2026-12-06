@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-04
-Updated: 2026-12-06T11:44:10.636638Z
+Updated: 2026-12-06T19:31:39.850389Z
 Timezone: America/Los_Angeles
 Count: 71
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -34,7 +34,7 @@ Link: https://buff.ly/CciBI4a
 Link: https://buff.ly/EbSuuw1
 Link: https://buff.ly/fSEf72O
 Image description: [no alt text supplied; image omitted]
-Engagement: like=101 repost=39 reply=1 quote=19
+Engagement: like=105 repost=40 reply=1 quote=19
 
 --- 3/71 | post | 2026-12-04T23:04:27.278Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3uvmxjy7t2q
@@ -149,7 +149,7 @@ Link: https://buff.ly/M0WEfwi
 Link: https://buff.ly/2svNoyF
 Link: https://buff.ly/q72GHIf
 Image description: [no alt text supplied; image omitted]
-Engagement: like=114 repost=37 reply=1 quote=6
+Engagement: like=115 repost=37 reply=1 quote=6
 
 --- 13/71 | post | 2026-12-04T20:16:57.292Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3umbh4sqe2i
@@ -188,7 +188,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=101 repost=11 reply=3 quote=3
+Engagement: like=102 repost=11 reply=3 quote=3
 
 --- 15/71 | repost | 2026-12-04T19:52:11.550Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3cm2l6yhk2v#repost:2026-12-04T19:52:11.550Z
@@ -227,7 +227,7 @@ Kettle Brand Potato Chips Variety Pack, 1 Oz, 20 Ct is $6.36 on Amazon after sub
 Link: https://amzn.to/496TRuW
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=29 repost=0 reply=4 quote=1
+Engagement: like=29 repost=0 reply=4 quote=0
 
 --- 18/71 | post | 2026-12-04T19:43:16.394Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3ukf7ttw32z
@@ -311,7 +311,7 @@ PS5/Switch $19.99/$24.99 Amazon link.amazon/B0fkDGAKf #ad
 Link: https://buff.ly/ALE2XQz
 Link: https://link.amazon/B0fkDGAKf
 Image description: [no alt text supplied; image omitted]
-Engagement: like=35 repost=20 reply=0 quote=4
+Engagement: like=43 repost=24 reply=0 quote=4
 
 --- 25/71 | post | 2026-12-04T18:29:55.603Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3ugc2wdif2g
@@ -504,7 +504,7 @@ Link: https://buff.ly/jfFjS8S
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=68 repost=10 reply=1 quote=4
+Engagement: like=70 repost=10 reply=1 quote=4
 
 --- 40/71 | post | 2026-12-04T16:02:47.280Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3u62xksfc27
@@ -531,7 +531,7 @@ Created: 2026-12-04T16:00:58.049Z
 ACE COMBAT 8: WINGS OF THEVE Deluxe Edition (Steam) is $63.89 on Fanatical buff.ly/XNWvDpz #ad
 Link: https://buff.ly/XNWvDpz
 Image description: [no alt text supplied; image omitted]
-Engagement: like=28 repost=5 reply=1 quote=1
+Engagement: like=29 repost=5 reply=1 quote=1
 
 --- 42/71 | post | 2026-12-04T15:30:30.158Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3u4ba6hqc27
@@ -622,7 +622,7 @@ Created: 2026-12-04T14:14:10.148Z
 Clair Obscur: Expedition 33 - Esquie 6" Plush - Replica up for order at IGN Store ($24.99) buff.ly/UPFWnRK #ad
 Link: https://buff.ly/UPFWnRK
 Image description: [no alt text supplied; image omitted]
-Engagement: like=44 repost=7 reply=0 quote=1
+Engagement: like=44 repost=8 reply=0 quote=1
 
 --- 50/71 | post | 2026-12-04T14:12:19.415Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3txvgqivs27
@@ -783,7 +783,7 @@ Reply root: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n3t3
 Reply parent: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n3t3uqmnmc2o
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=241 repost=32 reply=2 quote=7
+Engagement: like=242 repost=32 reply=2 quote=7
 
 --- 63/71 | post | 2026-12-04T05:50:51.453Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3t3uqmnmc2o
@@ -794,7 +794,7 @@ Dispatch Season 2 announced www.gematsu.com/2026/12/disp...
 Link: https://www.gematsu.com/2026/12/dispatch-season-2-announced
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=1051 repost=225 reply=12 quote=91
+Engagement: like=1053 repost=225 reply=12 quote=91
 
 --- 64/71 | post | 2026-12-04T05:16:05.575Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n3szwlesck2o
