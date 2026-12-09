@@ -1,5 +1,5 @@
 Wario64 latest completed digest 2026-12-08
-Updated: 2026-12-09T06:50:44.244986Z
+Updated: 2026-12-09T21:55:41.512551Z
 Timezone: America/Los_Angeles
 Count: 65
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -19,7 +19,7 @@ Link: https://amzn.to/4jEvcTl
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=21 repost=0 reply=0 quote=1
+Engagement: like=22 repost=0 reply=0 quote=1
 
 --- 2/65 | post | 2026-12-08T21:40:41.540Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n46ssuhscb2j
@@ -78,7 +78,7 @@ Link: https://buff.ly/FYvv7tY
 Link: https://buff.ly/mWspQth
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=34 repost=1 reply=0 quote=0
+Engagement: like=37 repost=1 reply=0 quote=0
 
 --- 6/65 | post | 2026-12-08T21:00:06.191Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n46qkbwv542a
@@ -88,7 +88,7 @@ Created: 2026-12-08T21:00:06.191Z
 Nintendo Switch 2 Pro Controller The Legend of Zelda 40th Anniversary (Japan Import) in-stock at PNP ($140.99) buff.ly/wFKSda9 #ad
 Link: https://buff.ly/wFKSda9
 Image description: [no alt text supplied; image omitted]
-Engagement: like=26 repost=0 reply=2 quote=1
+Engagement: like=27 repost=0 reply=2 quote=1
 
 --- 7/65 | post | 2026-12-08T20:57:04.602Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n46qeura4u2a
@@ -98,7 +98,7 @@ Created: 2026-12-08T20:57:04.602Z
 Chained Echoes Complete Edition is $8.98 on Steam buff.ly/AvvJ4Zk
 Link: https://buff.ly/AvvJ4Zk
 Image description: [no alt text supplied; image omitted]
-Engagement: like=58 repost=8 reply=0 quote=0
+Engagement: like=61 repost=9 reply=0 quote=0
 
 --- 8/65 | post | 2026-12-08T20:41:02.373Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n46pi74cxq2q
@@ -149,7 +149,7 @@ Created: 2026-12-08T19:46:50.686Z
 Link: https://www.gematsu.com/2026/12/camouflaj-returns-as-independent-studio
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=365 repost=53 reply=14 quote=14
+Engagement: like=382 repost=55 reply=14 quote=14
 
 --- 12/65 | post | 2026-12-08T19:43:51.005Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n46mbwpc4m22
@@ -214,7 +214,7 @@ Created: 2026-12-08T19:13:03.620Z
 Humble Games Bundle: Indie Metroidvania Mayhem ($15 for all) buff.ly/qTvMgJd #ad
 Link: https://buff.ly/qTvMgJd
 Image description: [no alt text supplied; image omitted]
-Engagement: like=19 repost=1 reply=1 quote=0
+Engagement: like=20 repost=1 reply=1 quote=0
 
 --- 18/65 | post | 2026-12-08T19:08:24.785Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n46kcky6u22q
@@ -224,7 +224,7 @@ Created: 2026-12-08T19:08:24.785Z
 $1 on Woot Scotch-Brite Snowflake Non Scratch buff.ly/ZGm9shl #ad
 Link: https://buff.ly/ZGm9shl
 Image description: [no alt text supplied; image omitted]
-Engagement: like=31 repost=2 reply=1 quote=0
+Engagement: like=32 repost=2 reply=1 quote=0
 
 --- 19/65 | post | 2026-12-08T18:43:01.442Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n46iv67fko2i
@@ -244,7 +244,7 @@ Created: 2026-12-08T18:38:41.246Z
 KINGDOM HEARTS Collection [I～III] is $44.99 on Steam buff.ly/JhuTN42
 Link: https://buff.ly/JhuTN42
 Image description: [no alt text supplied; image omitted]
-Engagement: like=144 repost=44 reply=3 quote=6
+Engagement: like=151 repost=45 reply=3 quote=6
 
 --- 21/65 | post | 2026-12-08T18:16:21.055Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n46hfhx77x2j
@@ -269,7 +269,7 @@ Fighting Force Collection/Earthion available on LRG Vault + book sale buff.ly/dC
 Link: https://buff.ly/dC78J5C
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=15 repost=1 reply=0 quote=3
+Engagement: like=16 repost=1 reply=0 quote=3
 
 --- 23/65 | post | 2026-12-08T18:09:25.006Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n46gz36fjv2s
@@ -330,7 +330,7 @@ Languages: en
 Card title: PlayStation gives publishers late 2027 cut-off for ordering discs for new games, but games can release in 2028
 Card description: Sony appears to be sticking to its overall plan to drop PlayStation discs
 Card uri: https://www.gamefile.news/p/playstation-disc-deadline-2027
-Engagement: like=171 repost=80 reply=32 quote=48
+Engagement: like=176 repost=82 reply=35 quote=51
 
 --- 27/65 | post | 2026-12-08T17:52:17.976Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n46g2hpwfk2q
@@ -343,7 +343,7 @@ Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=76 repost=10 reply=1 quote=1
+Engagement: like=76 repost=11 reply=1 quote=1
 
 --- 28/65 | post | 2026-12-08T17:47:27.883Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n46frt3bbr2g
@@ -378,7 +378,7 @@ Best Game:
 -Star Wars: Galactic Racer
 Link: https://www.bafta.org/media-centre/press-releases/2027-games-awards-longlist/
 Languages: en
-Engagement: like=106 repost=11 reply=23 quote=36
+Engagement: like=109 repost=11 reply=23 quote=37
 
 --- 30/65 | post | 2026-12-08T17:18:09.330Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n46e5fxzok2q
@@ -389,7 +389,7 @@ Godzilla x Kong: Supernova | Official Teaser Trailer www.youtube.com/watch?v=7-H
 Link: https://www.youtube.com/watch?v=7-H5jiGZeTM
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=167 repost=50 reply=11 quote=69
+Engagement: like=176 repost=51 reply=11 quote=70
 
 --- 31/65 | post | 2026-12-08T16:41:45.810Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n46c4dmopx2s
@@ -418,7 +418,7 @@ Link: https://buff.ly/NX5wfJ5
 Link: https://buff.ly/KL4uszS
 Link: https://buff.ly/xdEqmhD
 Image description: [no alt text supplied; image omitted]
-Engagement: like=35 repost=10 reply=0 quote=0
+Engagement: like=37 repost=10 reply=0 quote=0
 
 --- 33/65 | post | 2026-12-08T16:36:08.911Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n46bscdh6f2e
@@ -481,7 +481,7 @@ Amazon buff.ly/aHgO1FF #ad
 Link: https://buff.ly/1XmqI74
 Link: https://buff.ly/aHgO1FF
 Image description: [no alt text supplied; image omitted]
-Engagement: like=22 repost=2 reply=3 quote=0
+Engagement: like=23 repost=2 reply=3 quote=0
 
 --- 38/65 | repost | 2026-12-08T15:30:10.641Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n456fti7h62z#repost:2026-12-08T15:30:10.641Z
@@ -502,7 +502,7 @@ Fate/stay night REMASTERED / Fate/hollow ataraxia REMASTERED $17.99 each on US e
 Link: https://buff.ly/AneOJ1V
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=36 repost=21 reply=0 quote=0
+Engagement: like=37 repost=21 reply=0 quote=0
 
 --- 40/65 | post | 2026-12-08T14:56:00.891Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4647andlp2q
@@ -533,7 +533,7 @@ Created: 2026-12-08T14:02:53.408Z
 Pokémon: Wild Card | Official Teaser Trailer 2 www.youtube.com/watch?v=Y5-9...
 Link: https://www.youtube.com/watch?v=Y5-9bOc_Lm0
 Languages: en
-Engagement: like=108 repost=18 reply=0 quote=3
+Engagement: like=109 repost=18 reply=0 quote=3
 
 --- 43/65 | post | 2026-12-08T14:01:13.126Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n45z5b5v4s2a
@@ -544,7 +544,7 @@ Sonic the Hedgehog 4 | Trailer Tomorrow (2027 movie) www.youtube.com/watch?v=nhT
 Link: https://www.youtube.com/watch?v=nhTSJebefIs
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=856 repost=267 reply=28 quote=201
+Engagement: like=877 repost=269 reply=29 quote=201
 
 --- 44/65 | post | 2026-12-08T13:57:06.354Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n45yvvsyts2a
@@ -555,7 +555,7 @@ Shout Factory 4K/Blu-ray/Steelbook deals on Amazon link.amazon/B03nnVE6D #ad
 Link: https://link.amazon/B03nnVE6D
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=18 repost=1 reply=0 quote=0
+Engagement: like=20 repost=1 reply=0 quote=0
 
 --- 45/65 | post | 2026-12-08T13:55:10.183Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n45ysgzqm22a
@@ -569,7 +569,7 @@ Link: https://amzn.to/4nVILzm
 Link: https://buff.ly/FlLAtr4
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=26 repost=1 reply=1 quote=1
+Engagement: like=27 repost=1 reply=1 quote=1
 
 --- 46/65 | repost | 2026-12-08T13:39:48.854Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n456ekdx3t2g#repost:2026-12-08T13:39:48.854Z
@@ -579,7 +579,7 @@ Created: 2026-12-08T06:02:06.586Z
 Marvel's Spider-Man 2 Standard Edition (PS5) is $19.99 on Best Buy DOTD buff.ly/J39KwLy #ad
 Link: https://buff.ly/J39KwLy
 Image description: [no alt text supplied; image omitted]
-Engagement: like=54 repost=6 reply=5 quote=2
+Engagement: like=55 repost=6 reply=5 quote=2
 
 --- 47/65 | post | 2026-12-08T13:39:07.868Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n45xvrcatk2a
@@ -590,7 +590,7 @@ Summer Wars: Limited Edition Steelbook (4K UHD + Blu-ray) is $17.99 on Amazon am
 Link: https://amzn.to/4guTcof
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=59 repost=12 reply=0 quote=1
+Engagement: like=61 repost=13 reply=0 quote=1
 
 --- 48/65 | post | 2026-12-08T13:36:15.258Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n45xqmoywd2p
@@ -632,7 +632,7 @@ Link: https://buff.ly/EcRi2Jo
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=45 repost=5 reply=2 quote=3
+Engagement: like=47 repost=6 reply=2 quote=4
 
 --- 50/65 | post | 2026-12-08T13:22:28.473Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n45wxy774c2a
@@ -660,7 +660,7 @@ Link: https://buff.ly/ryFFUho
 Link: https://buff.ly/AooFLoA
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=19 repost=6 reply=2 quote=0
+Engagement: like=20 repost=6 reply=2 quote=0
 
 --- 52/65 | post | 2026-12-08T13:11:27.691Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n45webzt4k2a
@@ -673,7 +673,7 @@ Steam store.steampowered.com/app/3960570/...
 Link: https://www.youtube.com/watch?v=-LmgAvNMh6g
 Link: https://store.steampowered.com/app/3960570/Nickelodeon_Cozy_Adventures/
 Languages: en
-Engagement: like=93 repost=15 reply=19 quote=78
+Engagement: like=96 repost=16 reply=19 quote=79
 
 --- 53/65 | post | 2026-12-08T09:11:36.624Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n45ixfn4vc2u
@@ -700,7 +700,7 @@ Created: 2026-12-08T06:05:59.658Z
 Kingdom Hearts apparel at The Yetee (available for 24 hours) buff.ly/HKTUXxC #ad
 Link: https://buff.ly/HKTUXxC
 Image description: [no alt text supplied; image omitted]
-Engagement: like=50 repost=12 reply=0 quote=0
+Engagement: like=52 repost=13 reply=0 quote=0
 
 --- 55/65 | post | 2026-12-08T06:05:16.299Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n456k7b5wu26
@@ -763,7 +763,7 @@ Created: 2026-12-08T06:02:06.586Z
 Marvel's Spider-Man 2 Standard Edition (PS5) is $19.99 on Best Buy DOTD buff.ly/J39KwLy #ad
 Link: https://buff.ly/J39KwLy
 Image description: [no alt text supplied; image omitted]
-Engagement: like=54 repost=6 reply=5 quote=2
+Engagement: like=55 repost=6 reply=5 quote=2
 
 --- 61/65 | post | 2026-12-08T05:32:39.145Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n454puqzm22w
@@ -776,7 +776,7 @@ Languages: en
 Card title: SteamDB Unknown App 5649780 · Back 4 Blood 2 Closed Beta Test (App 5649780)
 Card description: SteamDB record for SteamDB Unknown App 5649780… Back 4 Blood 2 Closed Beta Test
 Card uri: https://steamdb.info/app/5649780/
-Engagement: like=129 repost=21 reply=31 quote=67
+Engagement: like=131 repost=22 reply=31 quote=67
 
 --- 62/65 | post | 2026-12-08T02:08:06.555Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n44rc4pef22w
@@ -789,7 +789,7 @@ Link: https://amzn.to/4jjPnXV
 Link: https://amzn.to/4A4sywj
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=16 repost=1 reply=0 quote=0
+Engagement: like=17 repost=1 reply=0 quote=0
 
 --- 63/65 | post | 2026-12-08T01:45:03.889Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n44pyw3qmk2w
@@ -802,7 +802,7 @@ Link: https://amzn.to/4fgC7AW
 Link: https://buff.ly/CsUm3os
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=51 repost=3 reply=2 quote=4
+Engagement: like=52 repost=3 reply=2 quote=4
 
 --- 64/65 | post | 2026-12-08T01:05:21.688Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n44nrwapi22w
@@ -821,7 +821,7 @@ PlayStation Portal update rolling out today:
 blog.playstation.com/2026/12/07/p...
 Link: https://blog.playstation.com/2026/12/07/playstation-portal-update-brings-cloud-streaming-for-child-accounts-redesigned-quick-menu-more/
 Languages: en
-Engagement: like=85 repost=7 reply=6 quote=4
+Engagement: like=86 repost=7 reply=6 quote=4
 
 --- 65/65 | post | 2026-12-08T01:02:48.674Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n44nned2rc2w
@@ -832,4 +832,4 @@ Nintendo Music Year in Review 2026 music.nintendo.com/en-US/
 Link: https://music.nintendo.com/en-US/
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=300 repost=23 reply=54 quote=28
+Engagement: like=302 repost=23 reply=54 quote=28
