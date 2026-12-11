@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-10
-Updated: 2026-12-11T03:40:58.532572Z
+Updated: 2026-12-11T20:13:03.938259Z
 Timezone: America/Los_Angeles
 Count: 110
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -20,7 +20,7 @@ Link: https://www.youtube.com/watch?v=2BzzL39yxYU
 Link: https://www.twitch.tv/thegameawards
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=82 repost=28 reply=5 quote=9
+Engagement: like=87 repost=28 reply=5 quote=8
 
 --- 2/110 | post | 2026-12-10T23:50:29.985Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4e2ysz5p22r
@@ -32,7 +32,7 @@ Link: https://link.amazon/B01iZvc5P
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=53 repost=13 reply=1 quote=1
+Engagement: like=63 repost=16 reply=1 quote=1
 
 --- 3/110 | post | 2026-12-10T23:41:21.555Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4e2ihydl22r
@@ -45,7 +45,7 @@ Link: https://buff.ly/ix7UKsk
 Link: https://amzn.to/4hniFUD
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=30 repost=4 reply=7 quote=6
+Engagement: like=35 repost=5 reply=7 quote=7
 
 --- 4/110 | post | 2026-12-10T23:07:05.062Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dyl6rdic2r
@@ -56,7 +56,7 @@ Mega Man X: Command Mission is $4.99 on US PSN buff.ly/b9dS1lh
 Link: https://buff.ly/b9dS1lh
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=153 repost=58 reply=2 quote=15
+Engagement: like=169 repost=65 reply=3 quote=16
 
 --- 5/110 | post | 2026-12-10T23:00:44.405Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dy7tqfcc2r
@@ -67,7 +67,7 @@ Tempest 4000 is $1.99 on US eShop buff.ly/PrUJIhZ
 Link: https://buff.ly/PrUJIhZ
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=37 repost=5 reply=0 quote=5
+Engagement: like=44 repost=6 reply=0 quote=5
 
 --- 6/110 | post | 2026-12-10T22:55:36.389Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dxwnyle22r
@@ -80,7 +80,7 @@ Link: https://buff.ly/QcbJlax
 Link: https://buff.ly/5oUpmj2
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=16 repost=1 reply=0 quote=0
+Engagement: like=20 repost=1 reply=0 quote=1
 
 --- 7/110 | post | 2026-12-10T22:54:00.817Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dxtstwds2r
@@ -91,7 +91,7 @@ Cadence of Hyrule Crypt of the Necro Dancer Featuring The Legend of Zelda Season
 Link: https://buff.ly/jdc1b9V
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=18 repost=5 reply=0 quote=1
+Engagement: like=24 repost=5 reply=0 quote=1
 
 --- 8/110 | post | 2026-12-10T22:33:18.200Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dworsa7c2r
@@ -107,7 +107,7 @@ Link: https://buff.ly/mUDgFSD
 Link: https://buff.ly/ensdJT3
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=93 repost=20 reply=6 quote=13
+Engagement: like=97 repost=21 reply=6 quote=13
 
 --- 9/110 | post | 2026-12-10T22:20:00.217Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dvwyrqvs2r
@@ -118,7 +118,7 @@ Invincible VS: Collector's Edition (PS5) is $50.11 on Amazon after listed coupon
 Link: https://amzn.to/48HF2in
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=14 repost=0 reply=0 quote=1
+Engagement: like=15 repost=0 reply=0 quote=1
 
 --- 10/110 | post | 2026-12-10T22:17:37.935Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dvsr3omk2r
@@ -129,7 +129,7 @@ Pyre is $3.99 on Steam buff.ly/l6n0zS4
 Link: https://buff.ly/l6n0zS4
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=40 repost=10 reply=0 quote=7
+Engagement: like=42 repost=10 reply=0 quote=7
 
 --- 11/110 | post | 2026-12-10T22:13:29.548Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dvle7hac2r
@@ -148,7 +148,7 @@ Link: https://buff.ly/WU2hdPE
 Link: https://buff.ly/2R1MWiw
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=12 repost=0 reply=0 quote=0
+Engagement: like=14 repost=0 reply=0 quote=0
 
 --- 12/110 | post | 2026-12-10T22:11:58.393Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dvinbmok2r
@@ -161,7 +161,7 @@ Link: https://amzn.to/4jNRQIZ
 Link: https://buff.ly/P1VSvPR
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=14 repost=0 reply=0 quote=0
+Engagement: like=15 repost=0 reply=0 quote=0
 
 --- 13/110 | post | 2026-12-10T22:09:41.984Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dvel6sps2r
@@ -174,7 +174,7 @@ Link: https://amzn.to/3VFozbv
 Link: https://buff.ly/bBdGuQJ
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=12 repost=2 reply=0 quote=5
+Engagement: like=15 repost=2 reply=0 quote=5
 
 --- 14/110 | post | 2026-12-10T22:08:55.945Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dvd7bsr22r
@@ -193,7 +193,7 @@ Link: https://buff.ly/2iPKMVD
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=24 repost=3 reply=0 quote=1
+Engagement: like=31 repost=4 reply=0 quote=1
 
 --- 15/110 | post | 2026-12-10T21:46:15.913Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4du2oaukk2r
@@ -215,7 +215,7 @@ Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=30 repost=5 reply=1 quote=3
+Engagement: like=32 repost=5 reply=1 quote=3
 
 --- 16/110 | post | 2026-12-10T21:43:42.239Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dtw3p4c22r
@@ -230,7 +230,7 @@ Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=13 repost=2 reply=0 quote=2
+Engagement: like=15 repost=2 reply=0 quote=2
 
 --- 17/110 | post | 2026-12-10T21:34:57.981Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dtghqbfk2r
@@ -243,7 +243,7 @@ Link: https://buff.ly/la0AGEJ
 Link: https://buff.ly/fC77QEA
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=29 repost=6 reply=0 quote=0
+Engagement: like=33 repost=7 reply=0 quote=0
 
 --- 18/110 | post | 2026-12-10T21:22:32.843Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dsqb4do22r
@@ -255,7 +255,7 @@ Link: https://www.youtube.com/watch?v=A4P-Gh7UHw4
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=66 repost=22 reply=0 quote=3
+Engagement: like=69 repost=23 reply=0 quote=3
 
 --- 19/110 | post | 2026-12-10T21:21:41.520Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dsoq64jk2r
@@ -267,7 +267,7 @@ Link: https://www.youtube.com/watch?v=IguteVWrX_s
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=76 repost=21 reply=2 quote=0
+Engagement: like=82 repost=23 reply=2 quote=0
 
 --- 20/110 | post | 2026-12-10T21:04:37.129Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4drq7a2rs2r
@@ -278,7 +278,7 @@ Sonic The Hedgehog 2 (Blu-ray) is $5 on Amazon amzn.to/4ksVkmi #ad
 Link: https://amzn.to/4ksVkmi
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=39 repost=7 reply=3 quote=1
+Engagement: like=43 repost=7 reply=3 quote=1
 
 --- 21/110 | post | 2026-12-10T20:55:02.986Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dr73oo7k2r
@@ -296,7 +296,7 @@ Link: https://buff.ly/lM4J2fa
 Link: https://buff.ly/2mUFdrI
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=47 repost=11 reply=0 quote=4
+Engagement: like=48 repost=11 reply=0 quote=4
 
 --- 22/110 | post | 2026-12-10T20:52:43.142Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dr2wcuus2r
@@ -307,7 +307,7 @@ Mina the Hollower is $17.99 on US PSN buff.ly/4opwZqs
 Link: https://buff.ly/4opwZqs
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=69 repost=19 reply=3 quote=1
+Engagement: like=76 repost=24 reply=3 quote=1
 
 --- 23/110 | post | 2026-12-10T20:40:18.502Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dqeq6bes2r
@@ -318,7 +318,7 @@ Tales of ARISE - Beyond the Dawn Edition is $13.99 on Steam buff.ly/NHTJxae
 Link: https://buff.ly/NHTJxae
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=29 repost=5 reply=0 quote=3
+Engagement: like=30 repost=5 reply=0 quote=3
 
 --- 24/110 | post | 2026-12-10T20:33:13.674Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dpy2zo6s2g
@@ -346,7 +346,7 @@ Link: https://buff.ly/6701pib
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=32 repost=4 reply=3 quote=1
+Engagement: like=34 repost=4 reply=3 quote=1
 
 --- 26/110 | post | 2026-12-10T20:14:38.208Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dowtaayk2r
@@ -380,7 +380,7 @@ Link: https://buff.ly/GuYr7ds
 Link: https://buff.ly/LGL4IUH
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=35 repost=6 reply=0 quote=3
+Engagement: like=37 repost=6 reply=0 quote=3
 
 --- 28/110 | post | 2026-12-10T20:05:40.323Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dogsbaps2r
@@ -402,7 +402,7 @@ Stray Children (Switch English/JPN Import) Treasure Box up for order at VGP ($69
 Link: https://buff.ly/lG7BVUO
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=30 repost=5 reply=0 quote=0
+Engagement: like=33 repost=7 reply=0 quote=0
 
 --- 30/110 | post | 2026-12-10T19:38:38.600Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dmwho7tc2r
@@ -413,7 +413,7 @@ Nickelodeon Cozy Adventures: Cozier Edition (Switch/Switch 2 KC/PS5/XSX) up for 
 Link: https://buff.ly/bBdGuQJ
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=23 repost=3 reply=8 quote=4
+Engagement: like=26 repost=3 reply=8 quote=5
 
 --- 31/110 | post | 2026-12-10T19:36:47.188Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dmt5g53s2r
@@ -424,7 +424,7 @@ Dusk VR Teaser www.youtube.com/watch?v=xAsA...
 Link: https://www.youtube.com/watch?v=xAsARi4dAlI
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=95 repost=14 reply=2 quote=5
+Engagement: like=98 repost=16 reply=2 quote=4
 
 --- 32/110 | post | 2026-12-10T19:18:45.168Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dlsvjluk2r
@@ -446,7 +446,7 @@ Kirby - Dreamland Splash t-shirt (by Vitor Jimbo) is $24 at The Yetee (today onl
 Link: https://buff.ly/HKTUXxC
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=81 repost=14 reply=1 quote=0
+Engagement: like=85 repost=16 reply=1 quote=0
 
 --- 34/110 | post | 2026-12-10T19:09:41.611Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dlcp5mgs2r
@@ -458,7 +458,7 @@ Link: https://buff.ly/sB72D29
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=30 repost=3 reply=2 quote=4
+Engagement: like=32 repost=3 reply=2 quote=4
 
 --- 35/110 | post | 2026-12-10T18:55:02.683Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dkiiwtdk2r
@@ -469,7 +469,7 @@ Baten Kaitos I & II HD Remaster is $9.99 on Steam buff.ly/TxHntdp
 Link: https://buff.ly/TxHntdp
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=74 repost=21 reply=2 quote=6
+Engagement: like=77 repost=25 reply=2 quote=7
 
 --- 36/110 | post | 2026-12-10T18:51:32.888Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dkcaudhc2r
@@ -491,7 +491,7 @@ Tales of Eternia Remastered is $23.99 on Steam buff.ly/2c5jtFW
 Link: https://buff.ly/2c5jtFW
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=75 repost=13 reply=0 quote=1
+Engagement: like=77 repost=14 reply=0 quote=1
 
 --- 38/110 | post | 2026-12-10T18:39:39.055Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4djmy3vvc2r
@@ -502,7 +502,7 @@ Big Walk is $14.99 on Steam buff.ly/vRtc6ID
 Link: https://buff.ly/vRtc6ID
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=80 repost=14 reply=4 quote=8
+Engagement: like=393 repost=57 reply=6 quote=14
 
 --- 39/110 | post | 2026-12-10T18:32:15.916Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dj7rigw22r
@@ -515,7 +515,7 @@ Link: https://buff.ly/uE4h8S0
 Link: https://buff.ly/kvEup48
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=104 repost=43 reply=2 quote=7
+Engagement: like=108 repost=44 reply=2 quote=8
 
 --- 40/110 | post | 2026-12-10T18:25:41.730Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ditzkrp22r
@@ -526,7 +526,7 @@ Marvel MaXimum Collection (XSX Foil Edition) in-stock at VGP. Switch/PS5 are non
 Link: https://buff.ly/KrDenEw
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=16 repost=1 reply=1 quote=0
+Engagement: like=17 repost=1 reply=1 quote=0
 
 --- 41/110 | post | 2026-12-10T18:19:56.043Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dijpv6rsnm
@@ -551,7 +551,7 @@ Link: https://store.steampowered.com/news/app/409710/view/699909037811043078?l=e
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=84 repost=12 reply=2 quote=2
+Engagement: like=88 repost=12 reply=2 quote=2
 
 --- 42/110 | post | 2026-12-10T18:16:45.966Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4die2mipknm
@@ -567,7 +567,7 @@ Link: https://store.steampowered.com/news/app/409710/view/699909037811043078?l=e
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=215 repost=40 reply=12 quote=54
+Engagement: like=222 repost=45 reply=12 quote=55
 
 --- 43/110 | post | 2026-12-10T18:12:35.248Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4di4ljdsc2r
@@ -602,7 +602,7 @@ Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=14 repost=1 reply=0 quote=0
+Engagement: like=15 repost=1 reply=0 quote=0
 
 --- 45/110 | post | 2026-12-10T18:07:51.205Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dhu4my422r
@@ -668,7 +668,7 @@ Spyro Reignited Trilogy is $3.99 on Steam store.steampowered.com/app/996580/S...
 Link: https://store.steampowered.com/app/996580/Spyro_Reignited_Trilogy/
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=130 repost=47 reply=4 quote=23
+Engagement: like=140 repost=50 reply=4 quote=23
 
 --- 49/110 | post | 2026-12-10T17:52:27.847Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dgym2cdc2r
@@ -692,7 +692,7 @@ Link: https://buff.ly/8QdP0FJ
 Link: https://buff.ly/HrYjigW
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=17 repost=2 reply=0 quote=0
+Engagement: like=18 repost=2 reply=0 quote=0
 
 --- 51/110 | post | 2026-12-10T17:37:36.433Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dg5zwjt22r
@@ -720,7 +720,7 @@ Link: https://buff.ly/boXRV8V
 Link: https://buff.ly/07D8zov
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=22 repost=2 reply=2 quote=1
+Engagement: like=23 repost=2 reply=2 quote=1
 
 --- 53/110 | post | 2026-12-10T17:07:48.627Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4deiqwzjk2r
@@ -774,7 +774,7 @@ Lost in Cult Editions buff.ly/2iPKMVD #ad
 Link: https://buff.ly/sr7NjCS
 Link: https://buff.ly/2iPKMVD
 Image description: [no alt text supplied; image omitted]
-Engagement: like=39 repost=7 reply=2 quote=0
+Engagement: like=40 repost=8 reply=2 quote=0
 
 --- 57/110 | post | 2026-12-10T16:39:41.567Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dcwhzx2s2t
@@ -785,7 +785,7 @@ Cotton Reboot! (PS5/Switch 2 on cart) & Cotton Reboot! High Tension! (PS5/Switch
 Link: https://buff.ly/vdQaR9q
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=18 repost=1 reply=0 quote=0
+Engagement: like=19 repost=1 reply=0 quote=0
 
 --- 58/110 | post | 2026-12-10T16:32:32.412Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dcjorbcs2t
@@ -821,7 +821,7 @@ Link: https://buff.ly/jVtsk5x
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=55 repost=7 reply=2 quote=9
+Engagement: like=56 repost=8 reply=3 quote=9
 
 --- 61/110 | post | 2026-12-10T16:11:51.242Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dbep3ock2t
@@ -847,7 +847,7 @@ A Short Hike (Switch) Edition up for order at Lost in Cult buff.ly/2iPKMVD #ad
 Link: https://buff.ly/2iPKMVD
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=41 repost=3 reply=0 quote=1
+Engagement: like=42 repost=3 reply=0 quote=1
 
 --- 63/110 | post | 2026-12-10T16:05:10.510Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4dayqwgek2g
@@ -875,7 +875,7 @@ Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=51 repost=4 reply=4 quote=0
+Engagement: like=52 repost=4 reply=4 quote=0
 
 --- 65/110 | post | 2026-12-10T16:00:00.000Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4daqihmia2d
@@ -886,7 +886,7 @@ Skull and Bones Deluxe Edition is free on Epic Games Store. Another mystery titl
 Link: https://buff.ly/AS09WuK
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=69 repost=9 reply=13 quote=20
+Engagement: like=71 repost=9 reply=13 quote=20
 
 --- 66/110 | post | 2026-12-10T15:48:39.467Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4da37s2zs2g
@@ -900,7 +900,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=87 repost=31 reply=2 quote=5
+Engagement: like=89 repost=31 reply=2 quote=5
 
 --- 67/110 | post | 2026-12-10T15:31:29.204Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4d74jazqs2g
@@ -934,7 +934,7 @@ Xbox Series X - DOOMBOX available by winning sweepstakes news.xbox.com/en-us/202
 Link: https://news.xbox.com/en-us/2026/12/10/xbox-avengers-doomsday-doombox-controller/
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=97 repost=14 reply=20 quote=33
+Engagement: like=100 repost=14 reply=20 quote=33
 
 --- 70/110 | post | 2026-12-10T15:05:19.361Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4d5nq55yk2g
@@ -945,7 +945,7 @@ NACON Revolution Pro X - Doomsday Edition Wireless Controller for XBOX available
 Link: https://amzn.to/4AfGa7Y
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=29 repost=0 reply=4 quote=37
+Engagement: like=30 repost=0 reply=4 quote=39
 
 --- 71/110 | post | 2026-12-10T14:51:38.024Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4d4vaty2k2g
@@ -974,7 +974,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=81 repost=10 reply=0 quote=3
+Engagement: like=83 repost=11 reply=0 quote=3
 
 --- 73/110 | post | 2026-12-10T14:18:29.206Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4d2zy5yzk2g
@@ -1019,7 +1019,7 @@ Link: https://buff.ly/L6MwIme
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=24 repost=2 reply=2 quote=0
+Engagement: like=25 repost=2 reply=2 quote=0
 
 --- 76/110 | post | 2026-12-10T14:08:21.734Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4d2huthms2g
@@ -1032,7 +1032,7 @@ Link: https://amzn.to/4CU1n9Y
 Link: https://buff.ly/zIVrD3o
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=27 repost=1 reply=3 quote=3
+Engagement: like=28 repost=1 reply=3 quote=3
 
 --- 77/110 | post | 2026-12-10T14:06:17.286Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4d2e65mes2g
@@ -1043,7 +1043,7 @@ Valor Mortis is now on GOG and on sale for $29.99 buff.ly/0gmA65n #ad
 Link: https://buff.ly/0gmA65n
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=18 repost=1 reply=0 quote=1
+Engagement: like=20 repost=1 reply=0 quote=1
 
 --- 78/110 | post | 2026-12-10T14:03:02.230Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4d26e53vs2g
@@ -1059,7 +1059,7 @@ Link: https://buff.ly/poJEIfz
 Link: https://link.amazon/B0eobuffU
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=25 repost=6 reply=0 quote=0
+Engagement: like=26 repost=6 reply=0 quote=0
 
 --- 79/110 | post | 2026-12-10T13:54:01.194Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4czoa5ujs2g
@@ -1144,7 +1144,7 @@ Link: https://buff.ly/FHykEp5
 Link: https://buff.ly/u6fmD3k
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=45 repost=15 reply=0 quote=3
+Engagement: like=46 repost=15 reply=0 quote=3
 
 --- 86/110 | post | 2026-12-10T13:31:54.369Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4cygosgx22g
@@ -1179,7 +1179,7 @@ Created: 2026-12-10T13:29:17.242Z
 Professor Layton and the New World of Steam has sold 500,000 units in 1 day
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=80 repost=6 reply=10 quote=23
+Engagement: like=87 repost=6 reply=10 quote=29
 
 --- 89/110 | post | 2026-12-10T13:27:15.173Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4cy6ejwp22g
@@ -1192,7 +1192,7 @@ Created: 2026-12-10T13:27:15.173Z
 Link: https://www.youtube.com/watch?v=4hlISjoqdFc
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=96 repost=22 reply=1 quote=7
+Engagement: like=98 repost=22 reply=1 quote=7
 
 --- 90/110 | post | 2026-12-10T13:23:45.928Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4cxy4yjos2g
@@ -1203,7 +1203,7 @@ Screamer - Complete Edition is ESRB rated for Nintendo Switch 2
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=78 repost=17 reply=2 quote=7
+Engagement: like=79 repost=18 reply=2 quote=7
 
 --- 91/110 | post | 2026-12-10T13:22:31.805Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4cxvwcb4c2g
@@ -1224,7 +1224,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=132 repost=32 reply=7 quote=6
+Engagement: like=134 repost=32 reply=7 quote=6
 
 --- 92/110 | post | 2026-12-10T13:19:49.853Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4cxr3twss2g
@@ -1235,7 +1235,7 @@ Pokémon Legends: Z-A - Mega Dimension OST added to Nintendo Music music.nintend
 Link: https://music.nintendo.com/en-US/playlist/b5bc98da-0c74-467e-8e60-8c35105b96db/
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=49 repost=6 reply=0 quote=4
+Engagement: like=50 repost=6 reply=0 quote=4
 
 --- 93/110 | repost | 2026-12-10T06:25:08.843Z ---
 ID: at://did:plc:f6jharuhwg5szxe22rfijybf/app.bsky.feed.post/3n4c3y67a222j#repost:2026-12-10T06:25:08.843Z
@@ -1248,7 +1248,7 @@ Languages: en
 Card title: Multiple Disney-owned IP game trailers registered in EIDR ahead of The Game Awards 2026
 Card description: Several announcement trailers for games based on Disney-owned intellectual property have appeared in the Entertainment ID Registry ahead of The Game Awards 2026 on December 10.
 Card uri: https://www.gematsu.com/2026/12/multiple-disney-owned-ip-game-trailers-registered-in-eidr-ahead-of-the-game-awards-2026
-Engagement: like=121 repost=27 reply=5 quote=20
+Engagement: like=125 repost=27 reply=5 quote=20
 
 --- 94/110 | repost | 2026-12-10T06:10:41.557Z ---
 ID: at://did:plc:f6jharuhwg5szxe22rfijybf/app.bsky.feed.post/3n4c7ozm5lk2j#repost:2026-12-10T06:10:41.557Z
@@ -1259,7 +1259,7 @@ Star Wars: Knights of the Old Republic Remake Microsoft Store page appears with 
 Link: https://www.gematsu.com/2026/12/star-wars-knights-of-the-old-republic-remake-microsoft-store-page-appears-with-trailer-screenshots
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=277 repost=63 reply=9 quote=93
+Engagement: like=279 repost=64 reply=9 quote=92
 
 --- 95/110 | post | 2026-12-10T06:07:59.091Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4c7mvgmyd2s
@@ -1386,7 +1386,7 @@ Created: 2026-12-10T00:58:03.169Z
 Spyro Reignited Trilogy is $9.99 on Xbox buff.ly/QJD2IC9
 Link: https://buff.ly/QJD2IC9
 Image description: [no alt text supplied; image omitted]
-Engagement: like=62 repost=14 reply=1 quote=1
+Engagement: like=63 repost=14 reply=1 quote=1
 
 --- 106/110 | post | 2026-12-10T00:57:06.935Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4boazeb6w2z
@@ -1396,7 +1396,7 @@ Created: 2026-12-10T00:57:06.935Z
 Halo: The Master Chief Collection is $9.99 on Xbox buff.ly/MvgfuGG
 Link: https://buff.ly/MvgfuGG
 Image description: [no alt text supplied; image omitted]
-Engagement: like=42 repost=3 reply=0 quote=0
+Engagement: like=43 repost=3 reply=0 quote=0
 
 --- 107/110 | post | 2026-12-10T00:29:36.620Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4bmptipwq2d

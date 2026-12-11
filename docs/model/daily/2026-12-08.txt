@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-08
-Updated: 2026-12-11T03:40:58.532572Z
+Updated: 2026-12-11T20:13:03.938259Z
 Timezone: America/Los_Angeles
 Count: 65
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -45,7 +45,7 @@ Link: https://amzn.to/4jqmzgl
 Link: https://amzn.to/4BhxrnD
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=52 repost=9 reply=5 quote=6
+Engagement: like=52 repost=8 reply=5 quote=6
 
 --- 4/65 | post | 2026-12-08T21:12:01.212Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n46r7ltkuj2a
@@ -204,7 +204,7 @@ Created: 2026-12-08T19:19:02.068Z
 Snufkin: Melody of Moominvalley is $9.99 on GOG buff.ly/hQMp83x #ad
 Link: https://buff.ly/hQMp83x
 Image description: [no alt text supplied; image omitted]
-Engagement: like=18 repost=1 reply=0 quote=0
+Engagement: like=19 repost=1 reply=0 quote=0
 
 --- 17/65 | post | 2026-12-08T19:13:03.620Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n46kkuvhsr2z
@@ -244,7 +244,7 @@ Created: 2026-12-08T18:38:41.246Z
 KINGDOM HEARTS Collection [I～III] is $44.99 on Steam buff.ly/JhuTN42
 Link: https://buff.ly/JhuTN42
 Image description: [no alt text supplied; image omitted]
-Engagement: like=153 repost=46 reply=4 quote=6
+Engagement: like=154 repost=46 reply=4 quote=6
 
 --- 21/65 | post | 2026-12-08T18:16:21.055Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n46hfhx77x2j
@@ -533,7 +533,7 @@ Created: 2026-12-08T14:02:53.408Z
 Pokémon: Wild Card | Official Teaser Trailer 2 www.youtube.com/watch?v=Y5-9...
 Link: https://www.youtube.com/watch?v=Y5-9bOc_Lm0
 Languages: en
-Engagement: like=109 repost=18 reply=0 quote=3
+Engagement: like=110 repost=18 reply=0 quote=3
 
 --- 43/65 | post | 2026-12-08T14:01:13.126Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n45z5b5v4s2a
@@ -544,7 +544,7 @@ Sonic the Hedgehog 4 | Trailer Tomorrow (2027 movie) www.youtube.com/watch?v=nhT
 Link: https://www.youtube.com/watch?v=nhTSJebefIs
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=878 repost=269 reply=29 quote=200
+Engagement: like=879 repost=269 reply=29 quote=200
 
 --- 44/65 | post | 2026-12-08T13:57:06.354Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n45yvvsyts2a
@@ -579,7 +579,7 @@ Created: 2026-12-08T06:02:06.586Z
 Marvel's Spider-Man 2 Standard Edition (PS5) is $19.99 on Best Buy DOTD buff.ly/J39KwLy #ad
 Link: https://buff.ly/J39KwLy
 Image description: [no alt text supplied; image omitted]
-Engagement: like=55 repost=6 reply=5 quote=2
+Engagement: like=56 repost=6 reply=5 quote=2
 
 --- 47/65 | post | 2026-12-08T13:39:07.868Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n45xvrcatk2a
@@ -763,7 +763,7 @@ Created: 2026-12-08T06:02:06.586Z
 Marvel's Spider-Man 2 Standard Edition (PS5) is $19.99 on Best Buy DOTD buff.ly/J39KwLy #ad
 Link: https://buff.ly/J39KwLy
 Image description: [no alt text supplied; image omitted]
-Engagement: like=55 repost=6 reply=5 quote=2
+Engagement: like=56 repost=6 reply=5 quote=2
 
 --- 61/65 | post | 2026-12-08T05:32:39.145Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n454puqzm22w
@@ -776,7 +776,7 @@ Languages: en
 Card title: SteamDB Unknown App 5649780 · Back 4 Blood 2 Closed Beta Test (App 5649780)
 Card description: SteamDB record for SteamDB Unknown App 5649780… Back 4 Blood 2 Closed Beta Test
 Card uri: https://steamdb.info/app/5649780/
-Engagement: like=133 repost=22 reply=31 quote=68
+Engagement: like=135 repost=22 reply=31 quote=68
 
 --- 62/65 | post | 2026-12-08T02:08:06.555Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n44rc4pef22w
@@ -832,4 +832,4 @@ Nintendo Music Year in Review 2026 music.nintendo.com/en-US/
 Link: https://music.nintendo.com/en-US/
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=302 repost=23 reply=54 quote=28
+Engagement: like=303 repost=23 reply=54 quote=28
