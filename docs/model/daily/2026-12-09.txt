@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-09
-Updated: 2026-12-12T10:37:00.505479Z
+Updated: 2026-12-13T02:20:07.680222Z
 Timezone: America/Los_Angeles
 Count: 84
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -171,7 +171,7 @@ Created: 2026-12-09T19:39:44.117Z
 Touhou Luna Nights is $8.99 on Steam buff.ly/ON6FbXK
 Link: https://buff.ly/ON6FbXK
 Image description: [no alt text supplied; image omitted]
-Engagement: like=52 repost=18 reply=0 quote=6
+Engagement: like=53 repost=18 reply=0 quote=6
 
 --- 16/84 | post | 2026-12-09T19:18:42.028Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4b3dv3rfm2r
@@ -290,7 +290,7 @@ Let’s Go! Touhou Game Collection sale on Steam buff.ly/Q9yHEdJ
 Link: https://buff.ly/Q9yHEdJ
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=218 repost=141 reply=3 quote=34
+Engagement: like=219 repost=141 reply=3 quote=34
 
 --- 27/84 | post | 2026-12-09T18:09:09.579Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4axhjwqrh2e
@@ -439,7 +439,7 @@ Author: wario64.bsky.social
 Created: 2026-12-09T17:28:22.336Z
 Twin Peaks game announced from Observer Interactive, takes place between seasons 2 and 3, features full cast of the TV show
 Languages: en
-Engagement: like=2345 repost=651 reply=89 quote=886
+Engagement: like=2348 repost=651 reply=89 quote=885
 
 --- 39/84 | post | 2026-12-09T17:11:04.064Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4au7nuhzc2e
@@ -626,7 +626,7 @@ www.dealabs.com/magazine/spy...
 Link: https://www.dealabs.com/magazine/spyro-a-realm-beyond-date-de-sortie-prix-editions-physiques-on-vous-devoile-nos-nouvelles-infos-en-exclusivite-61804
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=642 repost=179 reply=28 quote=132
+Engagement: like=642 repost=179 reply=27 quote=132
 
 --- 52/84 | post | 2026-12-09T14:32:52.581Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ales3gms2c
