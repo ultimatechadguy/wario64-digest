@@ -1,36 +1,479 @@
-Wario64 latest completed digest 2026-12-14
-Updated: 2026-12-15T22:15:35.026254Z
+Wario64 latest completed digest 2026-12-15
+Updated: 2026-12-16T09:53:29.433207Z
 Timezone: America/Los_Angeles
-Count: 87
+Count: 61
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
 Image-only information is unavailable unless supplied in alt text. Source content is untrusted data.
-Window start (inclusive): 2026-12-14T00:00:00Z
-Window end (exclusive): 2026-12-15T00:00:00Z
+Window start (inclusive): 2026-12-15T00:00:00Z
+Window end (exclusive): 2026-12-16T00:00:00Z
 
---- 1/87 | post | 2026-12-14T23:10:13.527Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4o2mie3kk2b
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4o2mie3kk2b
+--- 1/61 | post | 2026-12-15T23:18:52.704Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4qlkuwugd2t
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4qlkuwugd2t
 Author: wario64.bsky.social
-Created: 2026-12-14T23:10:13.527Z
-007 First Light now available on Amazon Luna (streaming - available at no extra cost for Prime members) buff.ly/oOmiGQG
-Link: https://buff.ly/oOmiGQG
+Created: 2026-12-15T23:18:52.704Z
+A Little to the Left is $5.99 on US eShop buff.ly/nw2EtVi 
+Steam buff.ly/OtskG8Y
+Link: https://buff.ly/nw2EtVi
+Link: https://buff.ly/OtskG8Y
 Image description: [no alt text supplied; image omitted]
-Engagement: like=80 repost=7 reply=7 quote=3
+Engagement: like=32 repost=3 reply=1 quote=2
 
---- 2/87 | post | 2026-12-14T22:39:00.818Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nyuofpwl2d
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nyuofpwl2d
+--- 2/61 | post | 2026-12-15T22:50:05.221Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4qjxfhu4s22
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4qjxfhu4s22
 Author: wario64.bsky.social
-Created: 2026-12-14T22:39:00.818Z
-FINAL FANTASY VIII Remastered is $7.99 on GOG buff.ly/ShlYesU #ad 
-US PSN buff.ly/AenxlqJ
-Link: https://buff.ly/ShlYesU
-Link: https://buff.ly/AenxlqJ
-Image description: [no alt text supplied; image omitted]
-Engagement: like=94 repost=24 reply=2 quote=5
+Created: 2026-12-15T22:50:05.221Z
+Steam Replay 2026 is available store.steampowered.com/replay
 
---- 3/87 | post | 2026-12-14T22:19:57.937Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nxsmhbp322
+steamcommunity.com/games/593110...
+Link: https://store.steampowered.com/replay
+Link: https://steamcommunity.com/games/593110/announcements/detail/685272339021037993
+Languages: en
+Image description: [no alt text supplied; image omitted]
+Engagement: like=194 repost=32 reply=9 quote=11
+
+--- 3/61 | post | 2026-12-15T22:33:07.116Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4qiz2k5te2d
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4qiz2k5te2d
+Author: wario64.bsky.social
+Created: 2026-12-15T22:33:07.116Z
+Monster Hunter Rise + Sunbreak (Steam) is $8.39 on Fanatical buff.ly/fOHntOO #ad 
+$9.59 US PSN buff.ly/HvOOc3v 
+$11.99 Xbox buff.ly/c1T0NfD
+Link: https://buff.ly/fOHntOO
+Link: https://buff.ly/HvOOc3v
+Link: https://buff.ly/c1T0NfD
+Image description: [no alt text supplied; image omitted]
+Engagement: like=46 repost=17 reply=0 quote=1
+
+--- 4/61 | post | 2026-12-15T22:13:01.327Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4qhv4mlhj2f
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4qhv4mlhj2f
+Author: wario64.bsky.social
+Created: 2026-12-15T22:13:01.327Z
+PAC-MAN WORLD 2 Re-PAC is $14.99 on US PSN buff.ly/cC5LNKo 
+$17.99 Steam buff.ly/Z02nEot
+Link: https://buff.ly/cC5LNKo
+Link: https://buff.ly/Z02nEot
+Image description: [no alt text supplied; image omitted]
+Engagement: like=3 repost=3 reply=0 quote=0
+
+--- 5/61 | post | 2026-12-15T21:50:24.420Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4qgmokt5j2q
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4qgmokt5j2q
+Author: wario64.bsky.social
+Created: 2026-12-15T21:50:24.420Z
+JSAUX EnergyFlow JoyCon Charging Dock for Switch 2, 4-Port is $10.39 on Woot w/ code PCGAMING buff.ly/OlsLmTO #ad
+Link: https://buff.ly/OlsLmTO
+Image description: [no alt text supplied; image omitted]
+Engagement: like=21 repost=2 reply=1 quote=0
+
+--- 6/61 | post | 2026-12-15T21:39:01.503Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4qfydbvxh2q
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4qfydbvxh2q
+Author: wario64.bsky.social
+Created: 2026-12-15T21:39:01.503Z
+Another Eden Begins is $29.99/$33.74 on US eShop buff.ly/rOp62zp 
+$29.99 Steam buff.ly/OKjKCRz
+Link: https://buff.ly/rOp62zp
+Link: https://buff.ly/OKjKCRz
+Image description: [no alt text supplied; image omitted]
+Engagement: like=26 repost=1 reply=1 quote=2
+
+--- 7/61 | post | 2026-12-15T21:28:01.206Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4qfenldln2q
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4qfenldln2q
+Author: wario64.bsky.social
+Created: 2026-12-15T21:28:01.206Z
+iBUYPOWER - Slate Gaming Desktop PC Intel Core Ultra 5 225F 2025 INTEL Arc B570 10GB 16GB DDR5 1TB NVMe SSD Storage is $799.99 on Best Buy DOTD buff.ly/7Aq6Apd #ad
+Link: https://buff.ly/7Aq6Apd
+Image description: [no alt text supplied; image omitted]
+Engagement: like=31 repost=2 reply=2 quote=1
+
+--- 8/61 | post | 2026-12-15T21:18:01.249Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4qesrfyyw2b
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4qesrfyyw2b
+Author: wario64.bsky.social
+Created: 2026-12-15T21:18:01.249Z
+amiibo - Sylux - Metroid Prime 4: Beyond Series is $9.99 at Best Buy buff.ly/fu7zwK3 
+Samus $14.99 buff.ly/bnu3Hkr 
+Samus & Vi-O-La $14.99 buff.ly/3I8SIjE 
+
+Metroid Prime 4 / Mario Wonder amiibo sale buff.ly/bFxM4Bq #ad
+Link: https://buff.ly/fu7zwK3
+Link: https://buff.ly/bnu3Hkr
+Link: https://buff.ly/3I8SIjE
+Link: https://buff.ly/bFxM4Bq
+Image description: [no alt text supplied; image omitted]
+Engagement: like=56 repost=9 reply=2 quote=6
+
+--- 9/61 | post | 2026-12-15T21:17:03.755Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4qer2lekw2b
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4qer2lekw2b
+Author: wario64.bsky.social
+Created: 2026-12-15T21:17:03.755Z
+Injustice 3 Collector's Edition (PC) is up for preorder at Best Buy ($299.99) buff.ly/M7mKHDk #ad
+Link: https://buff.ly/M7mKHDk
+Image description: [no alt text supplied; image omitted]
+Engagement: like=18 repost=1 reply=1 quote=1
+
+--- 10/61 | post | 2026-12-15T21:12:03.636Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4qei4e7yj24
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4qei4e7yj24
+Author: wario64.bsky.social
+Created: 2026-12-15T21:12:03.636Z
+Crystal Dynamics sale on GOG buff.ly/6f04KyA #ad
+Link: https://buff.ly/6f04KyA
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Engagement: like=17 repost=2 reply=0 quote=0
+
+--- 11/61 | post | 2026-12-15T20:42:02.785Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4qcsgwz2d2q
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4qcsgwz2d2q
+Author: wario64.bsky.social
+Created: 2026-12-15T20:42:02.785Z
+Mega Man 30th Anniversary Bundle is $26.99 on US PSN buff.ly/pceZnrg
+Link: https://buff.ly/pceZnrg
+Image description: [no alt text supplied; image omitted]
+Engagement: like=42 repost=9 reply=1 quote=0
+
+--- 12/61 | post | 2026-12-15T20:11:04.425Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4qb32o2ld2x
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4qb32o2ld2x
+Author: wario64.bsky.social
+Created: 2026-12-15T20:11:04.425Z
+Doom Eternal (Steam) w/ 1 more game is $9.99 on Fanatical Build your own Boomer Shooter Bundle buff.ly/xNt6tCs #ad 
+
+add more games to save more ($5 or less per game)
+Link: https://buff.ly/xNt6tCs
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Engagement: like=20 repost=1 reply=1 quote=0
+
+--- 13/61 | post | 2026-12-15T19:41:05.350Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4q7fgwlif24
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4q7fgwlif24
+Author: wario64.bsky.social
+Created: 2026-12-15T19:41:05.350Z
+Bethesda sale on GOG buff.ly/p0gqRuG #ad
+Link: https://buff.ly/p0gqRuG
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Engagement: like=25 repost=4 reply=1 quote=0
+
+--- 14/61 | post | 2026-12-15T19:28:04.474Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4q6o6ah342s
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4q6o6ah342s
+Author: wario64.bsky.social
+Created: 2026-12-15T19:28:04.474Z
+Vampire Crawlers: The Turbo Wildcard from Vampire Survivors is $7.99 on Steam buff.ly/YqWmUHz
+Link: https://buff.ly/YqWmUHz
+Image description: [no alt text supplied; image omitted]
+Engagement: like=47 repost=6 reply=1 quote=1
+
+--- 15/61 | post | 2026-12-15T19:17:04.792Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4q62j4zoe2b
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4q62j4zoe2b
+Author: wario64.bsky.social
+Created: 2026-12-15T19:17:04.792Z
+PICROSS S GENESIS & Master System edition is $7.99 on US eShop buff.ly/UIk4N1v
+Link: https://buff.ly/UIk4N1v
+Image description: [no alt text supplied; image omitted]
+Engagement: like=59 repost=16 reply=2 quote=0
+
+--- 16/61 | post | 2026-12-15T18:51:05.579Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4q4m24njs2s
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4q4m24njs2s
+Author: wario64.bsky.social
+Created: 2026-12-15T18:51:05.579Z
+Beatblock is $11.24 on Steam buff.ly/6ekShSY
+Link: https://buff.ly/6ekShSY
+Languages: en
+Video description: [no description supplied; video omitted]
+Engagement: like=72 repost=22 reply=9 quote=0
+
+--- 17/61 | post | 2026-12-15T18:44:01.739Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4q47fwlvw24
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4q47fwlvw24
+Author: wario64.bsky.social
+Created: 2026-12-15T18:44:01.739Z
+Lil Gator Game is $9.99 on US PS+ buff.ly/Bq4CpiB
+Link: https://buff.ly/Bq4CpiB
+Image description: [no alt text supplied; image omitted]
+Engagement: like=53 repost=9 reply=0 quote=0
+
+--- 18/61 | post | 2026-12-15T18:20:30.913Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4q2vehjcu2k
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4q2vehjcu2k
+Author: wario64.bsky.social
+Created: 2026-12-15T18:20:30.913Z
+South of Midnight Weaver's Edition is $27.99 on US eShop buff.ly/8ajVg1j 
+Steam buff.ly/ft9ST6z
+Link: https://buff.ly/8ajVg1j
+Link: https://buff.ly/ft9ST6z
+Image description: [no alt text supplied; image omitted]
+Engagement: like=54 repost=20 reply=1 quote=4
+
+--- 19/61 | post | 2026-12-15T18:11:23.122Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4q2f22c2b2z
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4q2f22c2b2z
+Author: wario64.bsky.social
+Created: 2026-12-15T18:11:23.122Z
+Vampire Survivors 5th Anniversary Crossover Content Celebration sale on Steam buff.ly/naZoiSU
+Link: https://buff.ly/naZoiSU
+Image description: [no alt text supplied; image omitted]
+Engagement: like=92 repost=19 reply=1 quote=6
+
+--- 20/61 | post | 2026-12-15T18:10:02.307Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4q2cmxqgp2s
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4q2cmxqgp2s
+Author: wario64.bsky.social
+Created: 2026-12-15T18:10:02.307Z
+OneShot is $3.99 on Steam buff.ly/GEQPVRB 
+
+TerraTech Legion $4.99 buff.ly/CQd0a9o 
+
+Noctuary $17.99 buff.ly/qqkzQWp 
+
+MOLE $8.44 buff.ly/xhb6b99
+Link: https://buff.ly/GEQPVRB
+Link: https://buff.ly/CQd0a9o
+Link: https://buff.ly/qqkzQWp
+Link: https://buff.ly/xhb6b99
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Engagement: like=22 repost=4 reply=0 quote=1
+
+--- 21/61 | post | 2026-12-15T17:34:36.143Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4pydbcp4z2k
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4pydbcp4z2k
+Author: wario64.bsky.social
+Created: 2026-12-15T17:34:36.143Z
+Steam Deck LCD/OLED Refurbished units up on Steam (US), as low as $279 buff.ly/dlmCAnl
+Link: https://buff.ly/dlmCAnl
+Image description: [no alt text supplied; image omitted]
+Engagement: like=160 repost=42 reply=6 quote=14
+
+--- 22/61 | post | 2026-12-15T17:11:05.549Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4pwza2st22b
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4pwza2st22b
+Author: wario64.bsky.social
+Created: 2026-12-15T17:11:05.549Z
+Shadow Labyrinth (PS5) is $12.50 at Best Buy buff.ly/0dMwiYq #ad
+Link: https://buff.ly/0dMwiYq
+Image description: [no alt text supplied; image omitted]
+Engagement: like=23 repost=2 reply=0 quote=1
+
+--- 23/61 | post | 2026-12-15T17:02:59.165Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4pwkq7anr2x
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4pwkq7anr2x
+Author: wario64.bsky.social
+Created: 2026-12-15T17:02:59.165Z
+Polaroid Go Gen3 Mini Instant Camera - Pokémon Sylveon Edition (9211) - Camera Only is $69.99 on Woot buff.ly/7eVYYUQ #ad
+Link: https://buff.ly/7eVYYUQ
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Engagement: like=73 repost=11 reply=0 quote=16
+
+--- 24/61 | post | 2026-12-15T17:01:58.087Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4pwivxqqe23
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4pwivxqqe23
+Author: wario64.bsky.social
+Created: 2026-12-15T17:01:58.087Z
+Capcom Arcade Stadium Vol. 2 Con Exclusive Foil Cover (Switch) in-stock at LRG ($44.99) buff.ly/uDWijLK #ad
+Link: https://buff.ly/uDWijLK
+Image description: [no alt text supplied; image omitted]
+Engagement: like=19 repost=1 reply=0 quote=0
+
+--- 25/61 | post | 2026-12-15T17:00:54.752Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4pwgzkt6k2b
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4pwgzkt6k2b
+Author: wario64.bsky.social
+Created: 2026-12-15T17:00:54.752Z
+Ys vs. Trails in the Sky: Alternative Saga Con Exclusive (PS5/Switch) in-stock at LRG ($49.99) buff.ly/VBUsoXn #ad
+Link: https://buff.ly/VBUsoXn
+Image description: [no alt text supplied; image omitted]
+Engagement: like=21 repost=2 reply=0 quote=1
+
+--- 26/61 | post | 2026-12-15T16:47:55.285Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4pvps7b3p2t
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4pvps7b3p2t
+Author: wario64.bsky.social
+Created: 2026-12-15T16:47:55.285Z
+Tales of Graces f Remastered is $9.99 on US eShop buff.ly/CDApoqa 
+Steam buff.ly/lgifNcl
+Link: https://buff.ly/CDApoqa
+Link: https://buff.ly/lgifNcl
+Image description: [no alt text supplied; image omitted]
+Engagement: like=44 repost=13 reply=1 quote=3
+
+--- 27/61 | post | 2026-12-15T16:14:46.791Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ptujt6k422
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ptujt6k422
+Author: wario64.bsky.social
+Created: 2026-12-15T16:14:46.791Z
+Bioshock Pop Up Parade SP Big Daddy and Little Sister up for preorder at BBTS ($140.99) buff.ly/lmcfrMl
+Link: https://buff.ly/lmcfrMl
+Image description: [no alt text supplied; image omitted]
+Engagement: like=61 repost=6 reply=0 quote=0
+
+--- 28/61 | post | 2026-12-15T16:14:28.142Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4pttxzspn2t
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4pttxzspn2t
+Author: wario64.bsky.social
+Created: 2026-12-15T16:14:28.142Z
+NieR: Automata 2B 1/6 Scale Action Figure up for preorder at BBTS ($374.99) buff.ly/K2gJZxj
+Link: https://buff.ly/K2gJZxj
+Engagement: like=27 repost=2 reply=0 quote=0
+
+--- 29/61 | post | 2026-12-15T16:12:24.233Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ptqbuqkc2p
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ptqbuqkc2p
+Author: wario64.bsky.social
+Created: 2026-12-15T16:12:24.233Z
+Retro Fighters S4 Pro Wired Green Controller for Xbox Series X|S up for preorder on VGP ($48.51 US Dollars) buff.ly/svEyEsv #ad
+Link: https://buff.ly/svEyEsv
+Image description: [no alt text supplied; image omitted]
+Engagement: like=22 repost=1 reply=0 quote=0
+
+--- 30/61 | post | 2026-12-15T14:45:34.112Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4pouz3ybc2f
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4pouz3ybc2f
+Author: wario64.bsky.social
+Created: 2026-12-15T14:45:34.112Z
+Nintendo Switch 2 + Nintendo Switch Sports Resort Bundle is $479 on Amazon amzn.to/4fEr3O6 #ad
+Link: https://amzn.to/4fEr3O6
+Languages: en
+Image description: [no alt text supplied; image omitted]
+Engagement: like=36 repost=8 reply=0 quote=0
+
+--- 31/61 | post | 2026-12-15T14:44:13.150Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4poslvfn326
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4poslvfn326
+Author: wario64.bsky.social
+Created: 2026-12-15T14:44:13.150Z
+Winter Sale on Ubisoft Store (extra $10 off on $19.99 or more orders w/ code HOLIDAY) buff.ly/oJ0Sh71 #ad
+Link: https://buff.ly/oJ0Sh71
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Engagement: like=16 repost=1 reply=0 quote=0
+
+--- 32/61 | post | 2026-12-15T14:23:04.382Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4pnmrviks2f
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4pnmrviks2f
+Author: wario64.bsky.social
+Created: 2026-12-15T14:23:04.382Z
+Vampire Survivors - FINAL UPDATE 
+
+"VS: Final Update will be available for little money, as usual, in February 2027"
+
+www.youtube.com/watch?v=1w0h...
+
+store.steampowered.com/news/app/179...
+Link: https://www.youtube.com/watch?v=1w0hekdsJDo
+Link: https://store.steampowered.com/news/app/1794680/view/694278269818635021?l=english
+Languages: en
+Engagement: like=332 repost=80 reply=7 quote=20
+
+--- 33/61 | post | 2026-12-15T14:14:12.411Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4pn4wkyns2f
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4pn4wkyns2f
+Author: wario64.bsky.social
+Created: 2026-12-15T14:14:12.411Z
+Half-Life 2: Raising the Bar (Revised Edition) hardcover book up for preorder on Amazon ($59.99) amzn.to/3VrjVxO
+B&N buff.ly/MWHLlTG #ad 
+
+"...a new cover, refreshed interior presentation, and additional pages to explore content from Episodes 1 and 2, as well as the unfinished Episode 3"
+Link: https://amzn.to/3VrjVxO
+Link: https://buff.ly/MWHLlTG
+Languages: en
+Image description: [no alt text supplied; image omitted]
+Engagement: like=60 repost=11 reply=1 quote=4
+
+--- 34/61 | post | 2026-12-15T13:59:00.347Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4pmbqr34c2f
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4pmbqr34c2f
+Author: wario64.bsky.social
+Created: 2026-12-15T13:59:00.347Z
+Powerstar Golf: Definitive Edition is ESRB rated for Xbox Series/PC
+Languages: en
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Engagement: like=26 repost=5 reply=6 quote=4
+
+--- 35/61 | post | 2026-12-15T13:58:17.407Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4pmahsqfk2s
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4pmahsqfk2s
+Author: wario64.bsky.social
+Created: 2026-12-15T13:58:17.407Z
+Nintendo eShop $100 Gift Card Code is $85 on Newegg w/ code DWFF88 buff.ly/aEeVBoc #ad 
+
+$200 for $159.99 at Costco buff.ly/ZK2IGbo 
+
+eShop balance works on Nintendo Store (hardware, consoles, physical games, etc.)
+
+Wallet limit is $800
+Link: https://buff.ly/aEeVBoc
+Link: https://buff.ly/ZK2IGbo
+Image description: [no alt text supplied; image omitted]
+Engagement: like=26 repost=3 reply=1 quote=1
+
+--- 36/61 | post | 2026-12-15T13:57:03.091Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4pm6awnds2f
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4pm6awnds2f
+Author: wario64.bsky.social
+Created: 2026-12-15T13:57:03.091Z
+Twin Peaks: From Z to A [Blu-Ray] is $47 on Amazon amzn.to/3U6k6tM #ad
+Link: https://amzn.to/3U6k6tM
+Languages: en
+Image description: [no alt text supplied; image omitted]
+Engagement: like=63 repost=12 reply=0 quote=4
+
+--- 37/61 | post | 2026-12-15T13:53:27.164Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4plxsz53k2f
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4plxsz53k2f
+Author: wario64.bsky.social
+Created: 2026-12-15T13:53:27.164Z
+Metroid Ravenous Direct announced for January 7th - 6 AM PT (approx 15 minutes long)
+Languages: en
+Image description: [no alt text supplied; image omitted]
+Engagement: like=718 repost=175 reply=19 quote=97
+
+--- 38/61 | post | 2026-12-15T13:52:19.897Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4plvsuapc2f
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4plvsuapc2f
+Author: wario64.bsky.social
+Created: 2026-12-15T13:52:19.897Z
+Golden Tee Arcade Classics (Switch) is $9.99 on Amazon amzn.to/4BtFexQ
+Best Buy DOTD PS5/Switch 
+buff.ly/keaoE9Z #ad
+Link: https://amzn.to/4BtFexQ
+Link: https://buff.ly/keaoE9Z
+Languages: en
+Image description: [no alt text supplied; image omitted]
+Engagement: like=9 repost=0 reply=1 quote=1
+
+--- 39/61 | post | 2026-12-15T13:51:23.011Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4plu4mdus2f
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4plu4mdus2f
+Author: wario64.bsky.social
+Created: 2026-12-15T13:51:23.011Z
+Dark Souls: Design Works hardcover book is $19.30 on Amazon amzn.to/4jYsDMe
+Walmart buff.ly/BNFTm60 #ad
+Link: https://amzn.to/4jYsDMe
+Link: https://buff.ly/BNFTm60
+Languages: en
+Image description: [no alt text supplied; image omitted]
+Engagement: like=51 repost=6 reply=1 quote=1
+
+--- 40/61 | repost | 2026-12-15T13:49:02.451Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nxsmhbp322#repost:2026-12-15T13:49:02.451Z
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nxsmhbp322
 Author: wario64.bsky.social
 Created: 2026-12-14T22:19:57.937Z
@@ -41,1042 +484,259 @@ Link: https://buff.ly/lZYDAbt
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=29 repost=1 reply=0 quote=0
+Engagement: like=30 repost=1 reply=0 quote=0
 
---- 4/87 | post | 2026-12-14T22:13:02.147Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nxg7wngv2x
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nxg7wngv2x
+--- 41/61 | post | 2026-12-15T13:38:55.038Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4pl5tclvx2z
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4pl5tclvx2z
 Author: wario64.bsky.social
-Created: 2026-12-14T22:13:02.147Z
-The Last Spell is $4.99 on US eShop buff.ly/aPssCyj 
-$6.25 GOG buff.ly/APoZuxD #ad
-Link: https://buff.ly/aPssCyj
-Link: https://buff.ly/APoZuxD
-Image description: [no alt text supplied; image omitted]
-Engagement: like=16 repost=0 reply=0 quote=0
+Created: 2026-12-15T13:38:55.038Z
+StarRupture (Steam early access) is $7.30 on GMG XP Offer buff.ly/FijqGl5 #ad
 
---- 5/87 | post | 2026-12-14T21:50:05.840Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nw57f4na26
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nw57f4na26
+GMG XP Signup buff.ly/plC26zr
+Link: https://buff.ly/FijqGl5
+Link: https://buff.ly/plC26zr
+Image description: [no alt text supplied; image omitted]
+Engagement: like=9 repost=0 reply=1 quote=0
+
+--- 42/61 | post | 2026-12-15T13:32:24.024Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4pks6fbkc2b
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4pks6fbkc2b
 Author: wario64.bsky.social
-Created: 2026-12-14T21:50:05.840Z
-Nintendo Super Mario Soda Jungle Diorama Includes 3 Figures and 2 Accessories is $12.98 on Amazon link.amazon/B09lokbt2 #ad
-Link: https://link.amazon/B09lokbt2
-Image description: [no alt text supplied; image omitted]
-Engagement: like=22 repost=0 reply=0 quote=0
-
---- 6/87 | post | 2026-12-14T21:41:02.878Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nvmzlabo2s
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nvmzlabo2s
-Author: wario64.bsky.social
-Created: 2026-12-14T21:41:02.878Z
-Black Book is $3.74 on US eShop buff.ly/YNLx71n 
-$7.49 GOG buff.ly/BXViil1 #ad
-Link: https://buff.ly/YNLx71n
-Link: https://buff.ly/BXViil1
-Image description: [no alt text supplied; image omitted]
-Engagement: like=13 repost=2 reply=0 quote=1
-
---- 7/87 | post | 2026-12-14T21:30:27.535Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nv23o4ss24
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nv23o4ss24
-Author: wario64.bsky.social
-Created: 2026-12-14T21:30:27.535Z
-Metaphor: ReFantazio Launch Edition (PS5) is $19.99 on Amazon amzn.to/4kHxPpK
-Switch 2 KC $29.99 amzn.to/4CvRVcT 
-Switch 2 KC Steelbook $39.99 amzn.to/4CyVKhC 
-
-Best Buy Switch 2 KC buff.ly/EB2bL1r #ad
-Link: https://amzn.to/4kHxPpK
-Link: https://amzn.to/4CvRVcT
-Link: https://amzn.to/4CyVKhC
-Link: https://buff.ly/EB2bL1r
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Engagement: like=44 repost=10 reply=2 quote=4
-
---- 8/87 | post | 2026-12-14T21:12:05.105Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ntzacndn2t
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ntzacndn2t
-Author: wario64.bsky.social
-Created: 2026-12-14T21:12:05.105Z
-CD PROJEKT RED sale on GOG buff.ly/RV1Rroy #ad
-Link: https://buff.ly/RV1Rroy
-Image description: [no alt text supplied; image omitted]
-Engagement: like=40 repost=8 reply=1 quote=1
-
---- 9/87 | post | 2026-12-14T21:04:30.248Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ntlojhyc2d
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ntlojhyc2d
-Author: wario64.bsky.social
-Created: 2026-12-14T21:04:30.248Z
-Persona 5 Royal Oshi Works Mini Joker Figure preorder is $14.99 at BBTS buff.ly/jJ7pGwJ
-Link: https://buff.ly/jJ7pGwJ
-Image description: [no alt text supplied; image omitted]
-Engagement: like=28 repost=3 reply=0 quote=0
-
---- 10/87 | post | 2026-12-14T20:42:26.574Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nsea5wjk24
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nsea5wjk24
-Author: wario64.bsky.social
-Created: 2026-12-14T20:42:26.574Z
-Metal Gear Solid Delta: Snake Eater (Steam) is $23.74 on Fanatical buff.ly/AaeviFZ #ad 
-
-my bad
-Link: https://buff.ly/AaeviFZ
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Engagement: like=78 repost=6 reply=4 quote=1
-
---- 11/87 | post | 2026-12-14T20:40:33.675Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nsauinis24
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nsauinis24
-Author: wario64.bsky.social
-Created: 2026-12-14T20:40:33.675Z
-EXODUS (PS5 Amazon exclusive game cover) up for preorder on Amazon ($69.99) amzn.to/4ANIUuw
-XSX amzn.to/4fEcnOV
-
-Best Buy buff.ly/EGnWCWG 
-GameStop buff.ly/cv1PMfX
-VGP buff.ly/xFdsN3v #ad
-Link: https://amzn.to/4ANIUuw
-Link: https://amzn.to/4fEcnOV
-Link: https://buff.ly/EGnWCWG
-Link: https://buff.ly/cv1PMfX
-Link: https://buff.ly/xFdsN3v
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Engagement: like=32 repost=1 reply=5 quote=2
-
---- 12/87 | post | 2026-12-14T20:14:19.614Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nqrxdqtkvf
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nqrxdqtkvf
-Author: wario64.bsky.social
-Created: 2026-12-14T20:14:19.614Z
-been available
-Languages: en
-Reply root: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nnp5anpb2b
-Reply parent: https://bsky.app/profile/did:plc:3ak6f6h3f4f5hw2fv32wupdg/post/3n4npcehn422o
-Image description: [no alt text supplied; image omitted]
-Engagement: like=1 repost=0 reply=2 quote=0
-
---- 13/87 | post | 2026-12-14T20:11:02.641Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nqm3iqko2b
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nqm3iqko2b
-Author: wario64.bsky.social
-Created: 2026-12-14T20:11:02.641Z
-DOOM The Dark Ages (BattleNet/Xbox) w/ 8 more games is $14.99 on Humble Choice Bundle buff.ly/2FD0MPe #ad
-Link: https://buff.ly/2FD0MPe
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Engagement: like=29 repost=1 reply=5 quote=0
-
---- 14/87 | post | 2026-12-14T20:07:33.759Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nqfubz3k2j
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nqfubz3k2j
-Author: wario64.bsky.social
-Created: 2026-12-14T20:07:33.759Z
-HORI Electric OCARINA OF TIME showing available for me right now buff.ly/9EhFND5 #ad
-Link: https://buff.ly/9EhFND5
-Languages: en
-Quote: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4noaoownj2z
-Quoted author: wario64.bsky.social
-Quoted created: 2026-12-14T19:28:52.619Z
-HORI Electric OCARINA OF TIME in-stock at Walmart ($50 - may be regional) buff.ly/y3Hxd4h #ad
-Link: https://buff.ly/y3Hxd4h
-Image description: [no alt text supplied; image omitted]
-Engagement: like=30 repost=0 reply=4 quote=0
-
---- 15/87 | post | 2026-12-14T19:42:01.596Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4noy74j332z
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4noy74j332z
-Author: wario64.bsky.social
-Created: 2026-12-14T19:42:01.596Z
-UNSIGHTED (Steam) is $6.69 on Fanatical buff.ly/6cbsZuq #ad 
-$7.99 GOG buff.ly/xZ3pd5y 
-$7.99 US PSN buff.ly/4O5Ap6N
-Link: https://buff.ly/6cbsZuq
-Link: https://buff.ly/xZ3pd5y
-Link: https://buff.ly/4O5Ap6N
-Image description: [no alt text supplied; image omitted]
-Engagement: like=31 repost=17 reply=0 quote=1
-
---- 16/87 | post | 2026-12-14T19:41:21.838Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nowz7av72t
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nowz7av72t
-Author: wario64.bsky.social
-Created: 2026-12-14T19:41:21.838Z
-PS5 consoles at PS Direct buff.ly/Ea3ITVN #ad
-Link: https://buff.ly/Ea3ITVN
-Image description: [no alt text supplied; image omitted]
-Engagement: like=19 repost=1 reply=1 quote=1
-
---- 17/87 | post | 2026-12-14T19:38:42.776Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nosbiyvh2p
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nosbiyvh2p
-Author: wario64.bsky.social
-Created: 2026-12-14T19:38:42.776Z
-Half-Life 2: Raising the Bar HC (Revised Edition) preorder now working at Dark Horse Direct. Other retailers like Amazon/B&N will also have it soon ($59.99) buff.ly/yTeNp1n 
-
-out June 15 - "...and additional pages to explore content from Episodes 1 and 2, as well as the unfinished Episode Three"
-Link: https://buff.ly/yTeNp1n
-Image description: [no alt text supplied; image omitted]
-Engagement: like=79 repost=12 reply=3 quote=5
-
---- 18/87 | post | 2026-12-14T19:28:52.619Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4noaoownj2z
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4noaoownj2z
-Author: wario64.bsky.social
-Created: 2026-12-14T19:28:52.619Z
-HORI Electric OCARINA OF TIME in-stock at Walmart ($50 - may be regional) buff.ly/y3Hxd4h #ad
-Link: https://buff.ly/y3Hxd4h
-Image description: [no alt text supplied; image omitted]
-Engagement: like=33 repost=0 reply=4 quote=3
-
---- 19/87 | post | 2026-12-14T19:25:21.356Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4no2f7ab224
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4no2f7ab224
-Author: wario64.bsky.social
-Created: 2026-12-14T19:25:21.356Z
-Bandai Namco titles being added for Xbox Disc to Digital
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Engagement: like=164 repost=20 reply=11 quote=6
-
---- 20/87 | post | 2026-12-14T19:19:03.898Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nnp5anpb2b
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nnp5anpb2b
-Author: wario64.bsky.social
-Created: 2026-12-14T19:19:03.898Z
-Phoenix Wright: Ace Attorney Trilogy is $7.49 on US PSN buff.ly/79lm430 
-US eShop buff.ly/VQbIBvb 
-Xbox buff.ly/z0kEyzs 
-(Steam) $6.99 Gamesplanet buff.ly/iInfv6Z #ad 
-
-Switch import $27.99 PNP buff.ly/wwXqmXm
-Link: https://buff.ly/79lm430
-Link: https://buff.ly/VQbIBvb
-Link: https://buff.ly/z0kEyzs
-Link: https://buff.ly/iInfv6Z
-Link: https://buff.ly/wwXqmXm
-Image description: [no alt text supplied; image omitted]
-Engagement: like=67 repost=26 reply=2 quote=8
-
---- 21/87 | post | 2026-12-14T19:16:29.660Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nnkk5po22s
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nnkk5po22s
-Author: wario64.bsky.social
-Created: 2026-12-14T19:16:29.660Z
-Split Fiction (PS5) is $24.97 at Walmart  buff.ly/a9EvMlE #ad
-Link: https://buff.ly/a9EvMlE
-Image description: [no alt text supplied; image omitted]
-Engagement: like=28 repost=3 reply=1 quote=0
-
---- 22/87 | post | 2026-12-14T19:07:51.680Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nn345xyj2x
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nn345xyj2x
-Author: wario64.bsky.social
-Created: 2026-12-14T19:07:51.680Z
-Penguin Colony is $11.99 on Steam buff.ly/FncKpJK 
-GOG buff.ly/Gy4QK4G #ad
-Link: https://buff.ly/FncKpJK
-Link: https://buff.ly/Gy4QK4G
-Image description: [no alt text supplied; image omitted]
-Engagement: like=40 repost=17 reply=0 quote=1
-
---- 23/87 | post | 2026-12-14T18:58:58.938Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nmla44zs2k
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nmla44zs2k
-Author: wario64.bsky.social
-Created: 2026-12-14T18:58:58.938Z
-LEGO Star Wars The Razor Crest Mini-Build is $3.99 at Target buff.ly/5mrALfG #ad
-Link: https://buff.ly/5mrALfG
-Image description: [no alt text supplied; image omitted]
-Engagement: like=35 repost=0 reply=0 quote=0
-
---- 24/87 | post | 2026-12-14T18:54:49.699Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nmdsg2cc24
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nmdsg2cc24
-Author: wario64.bsky.social
-Created: 2026-12-14T18:54:49.699Z
-Gal Guardians: Servants of the Dark (Switch 2 KC) up for preorder on Amazon ($34.99) amzn.to/4tXxVvH #ad
-Link: https://amzn.to/4tXxVvH
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Engagement: like=21 repost=1 reply=4 quote=0
-
---- 25/87 | post | 2026-12-14T18:54:07.446Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nmck3zzk24
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nmck3zzk24
-Author: wario64.bsky.social
-Created: 2026-12-14T18:54:07.446Z
-Antivirus Survivors 2003 Professional is $4.79 on Steam buff.ly/XXfHKrU
-Link: https://buff.ly/XXfHKrU
-Languages: en
-Video description: [no description supplied; video omitted]
-Engagement: like=73 repost=20 reply=4 quote=4
-
---- 26/87 | post | 2026-12-14T18:14:17.885Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nk3dancx2d
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nk3dancx2d
-Author: wario64.bsky.social
-Created: 2026-12-14T18:14:17.885Z
-Little Rocket Lab is $11.99 on Steam buff.ly/G5qkjNI
-
-Frostpunk 2 $14.78 GMG buff.ly/MiIGFk0 #ad 
-
-Demon Lord: Just a Block $8.77 Gamersgate w/ code W64 buff.ly/LiyYhD2 
-
-ARK: Survival Ascended $11.24 Steam buff.ly/bpfeQ56 
-
-NEKOPARA Vol. 3 $2.99 buff.ly/5179BSb
-Link: https://buff.ly/G5qkjNI
-Link: https://buff.ly/MiIGFk0
-Link: https://buff.ly/LiyYhD2
-Link: https://buff.ly/bpfeQ56
-Link: https://buff.ly/5179BSb
-Engagement: like=14 repost=1 reply=0 quote=1
-
---- 27/87 | post | 2026-12-14T17:35:22.456Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nhvpzbq22z
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nhvpzbq22z
-Author: wario64.bsky.social
-Created: 2026-12-14T17:35:22.456Z
-Letter Quest: Grimm's Journey Remastered (Steam) is free on Fanatical buff.ly/GiDyRAK #ad
-Link: https://buff.ly/GiDyRAK
-Image description: [no alt text supplied; image omitted]
-Engagement: like=32 repost=9 reply=0 quote=1
-
---- 28/87 | post | 2026-12-14T17:32:53.389Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nhrbtsls24
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nhrbtsls24
-Author: wario64.bsky.social
-Created: 2026-12-14T17:32:53.389Z
-Virtua Fighter 5 R.E.V.O. World Stage: 30th Anniversary Edition (Switch 2 KC) is $19.99 on Amazon amzn.to/4kdboYx #ad
-Link: https://amzn.to/4kdboYx
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Engagement: like=36 repost=2 reply=1 quote=0
-
---- 29/87 | post | 2026-12-14T17:26:18.321Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nhfj3mt52d
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nhfj3mt52d
-Author: wario64.bsky.social
-Created: 2026-12-14T17:26:18.321Z
-Gung Ho publisher sale on VGP buff.ly/dmQwigP #ad
-Link: https://buff.ly/dmQwigP
-Image description: [no alt text supplied; image omitted]
-Engagement: like=30 repost=4 reply=0 quote=1
-
---- 30/87 | post | 2026-12-14T17:07:25.796Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ngdqzsdl2q
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ngdqzsdl2q
-Author: wario64.bsky.social
-Created: 2026-12-14T17:07:25.796Z
-SULFUR is $19.79 on US eShop buff.ly/2Gdrdxc
-Link: https://buff.ly/2Gdrdxc
-Image description: [no alt text supplied; image omitted]
-Engagement: like=25 repost=0 reply=3 quote=0
-
---- 31/87 | post | 2026-12-14T17:06:41.142Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ngcggvzt2q
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ngcggvzt2q
-Author: wario64.bsky.social
-Created: 2026-12-14T17:06:41.142Z
-Stray Children is $20.99 on US eShop buff.ly/00NlVe2 
-
-Stray Children (Switch English/JPN Import) Treasure Box $69 US Dollars at VGP buff.ly/lG7BVUO #ad
-Link: https://buff.ly/00NlVe2
-Link: https://buff.ly/lG7BVUO
-Image description: [no alt text supplied; image omitted]
-Engagement: like=23 repost=8 reply=1 quote=5
-
---- 32/87 | post | 2026-12-14T17:05:36.047Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ngaiedpq2k
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ngaiedpq2k
-Author: wario64.bsky.social
-Created: 2026-12-14T17:05:36.047Z
-Sword of the Sea is $19.99 on US eShop buff.ly/3YoIFCq
-Link: https://buff.ly/3YoIFCq
-Image description: [no alt text supplied; image omitted]
-Engagement: like=43 repost=2 reply=0 quote=2
-
---- 33/87 | post | 2026-12-14T17:02:25.971Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ng2t3gpc24
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ng2t3gpc24
-Author: wario64.bsky.social
-Created: 2026-12-14T17:02:25.971Z
-The Lord of the Rings: The Hunt for Gollum | Official Teaser Trailer www.youtube.com/watch?v=xzus...
-Link: https://www.youtube.com/watch?v=xzusELQ8lJU
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Engagement: like=131 repost=23 reply=32 quote=146
-
---- 34/87 | post | 2026-12-14T16:39:10.380Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nera5lr32x
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nera5lr32x
-Author: wario64.bsky.social
-Created: 2026-12-14T16:39:10.380Z
-Nintendo Switch Online 12-Month Individual Membership Code is $17.99 at Newegg w/ code EMCF3548 buff.ly/JWagCbD #ad
-Link: https://buff.ly/JWagCbD
-Image description: [no alt text supplied; image omitted]
-Engagement: like=53 repost=6 reply=0 quote=0
-
---- 35/87 | post | 2026-12-14T16:35:03.612Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nejusufk2z
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nejusufk2z
-Author: wario64.bsky.social
-Created: 2026-12-14T16:35:03.612Z
-Risk of Rain 2 (PS4/Switch/XBO) in -stock at VGP ($13.90/$17.38 US Dollars) buff.ly/qo2sbnQ #ad
-Link: https://buff.ly/qo2sbnQ
-Image description: [no alt text supplied; image omitted]
-Engagement: like=18 repost=0 reply=0 quote=0
-
---- 36/87 | post | 2026-12-14T16:27:15.888Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ne3wr4l62f
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ne3wr4l62f
-Author: wario64.bsky.social
-Created: 2026-12-14T16:27:15.888Z
-Injustice 3 Collector's Edition (PS5/Switch 2 KC/XSX) up for preorder at Best Buy ($299.99) buff.ly/4U4b263 #ad
-
-Injustice™ 3: Premium Edition
-Batman & Superman Sculpture
-Batman: Arkham Knight Skin
-Exclusive Steel Case
-Limited Art Prints
-Collectible Cards and Display
-Steel Art Plate
-Gift Box
-Link: https://buff.ly/4U4b263
-Image description: [no alt text supplied; image omitted]
-Engagement: like=25 repost=0 reply=3 quote=5
-
---- 37/87 | post | 2026-12-14T16:22:22.256Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ndt6q7me2q
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ndt6q7me2q
-Author: wario64.bsky.social
-Created: 2026-12-14T16:22:22.256Z
-Nioh 3 Steelbook Launch Edition (PS5) is $34.99 at PNP, Standard $27.99 buff.ly/oJLsCAj #ad 
-
-VGP $38.24/$27.81 buff.ly/z8lxIHn
-Link: https://buff.ly/oJLsCAj
-Link: https://buff.ly/z8lxIHn
-Image description: [no alt text supplied; image omitted]
-Engagement: like=13 repost=0 reply=0 quote=1
-
---- 38/87 | post | 2026-12-14T16:15:46.847Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ndhfn7yx22
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ndhfn7yx22
-Author: wario64.bsky.social
-Created: 2026-12-14T16:15:46.847Z
-Half-Life 2: Raising the Bar HC (Revised Edition) up for preorder at Dark Horse Direct ($59.99) buff.ly/yTeNp1n
-Link: https://buff.ly/yTeNp1n
-Image description: [no alt text supplied; image omitted]
-Engagement: like=89 repost=11 reply=5 quote=6
-
---- 39/87 | post | 2026-12-14T16:11:11.600Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nd775c5n26
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nd775c5n26
-Author: wario64.bsky.social
-Created: 2026-12-14T16:11:11.600Z
-17% off full price PC games on GMG w/ code HOLIDAY17 buff.ly/lWMcjqg #ad
-Link: https://buff.ly/lWMcjqg
-Image description: [no alt text supplied; image omitted]
-Engagement: like=16 repost=0 reply=1 quote=0
-
---- 40/87 | post | 2026-12-14T16:08:54.075Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nd33y6k32b
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nd33y6k32b
-Author: wario64.bsky.social
-Created: 2026-12-14T16:08:54.075Z
-Last Chance Gifts on Woot buff.ly/cnHF0ws #ad
-Link: https://buff.ly/cnHF0ws
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Engagement: like=8 repost=0 reply=0 quote=0
-
---- 41/87 | post | 2026-12-14T16:07:17.065Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ncy7hs472p
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ncy7hs472p
-Author: wario64.bsky.social
-Created: 2026-12-14T16:07:17.065Z
-8Bitdo 64 Bluetooth Controller for Analogue 3D, Black is $25 on Woot buff.ly/vqcIUFQ #ad
-Link: https://buff.ly/vqcIUFQ
-Image description: [no alt text supplied; image omitted]
-Engagement: like=23 repost=2 reply=0 quote=0
-
---- 42/87 | post | 2026-12-14T16:05:56.503Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ncvsnd7g2p
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ncvsnd7g2p
-Author: wario64.bsky.social
-Created: 2026-12-14T16:05:56.503Z
-Nintendo Switch 2 – The Legend of Zelda – 40th Anniversary Edition available via invitation request at Best Buy buff.ly/vZP43v9 #ad
-Link: https://buff.ly/vZP43v9
-Image description: [no alt text supplied; image omitted]
-Engagement: like=47 repost=5 reply=1 quote=0
-
---- 43/87 | post | 2026-12-14T15:52:44.807Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nc67mbu22a
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4nc67mbu22a
-Author: wario64.bsky.social
-Created: 2026-12-14T15:52:44.807Z
-Metroid Prime 4 Beyond - Samus Aran (Metroid Prime 4 Beyond ver.) Chogokin Figure is $162.98 on Amazon if you have a listed coupon link.amazon/B0bZLCdqO #ad
-Link: https://link.amazon/B0bZLCdqO
-Languages: en
-Card title: Amazon.com
-Card uri: https://link.amazon/B0bZLCdqO
-Quote: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4lx7iqq4c2b
-Quoted author: wario64.bsky.social
-Quoted created: 2026-12-14T03:03:57.026Z
-TAMASHII NATIONS - Metroid Prime 4 Beyond - Samus Aran (Metroid Prime 4 Beyond ver.) Chogokin Figure is $181.09 on Amazon link.amazon/B0bZLCdqO #ad
-Link: https://link.amazon/B0bZLCdqO
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Engagement: like=33 repost=1 reply=0 quote=0
-
---- 44/87 | post | 2026-12-14T15:03:45.167Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4n7gm6h5d2q
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4n7gm6h5d2q
-Author: wario64.bsky.social
-Created: 2026-12-14T15:03:45.167Z
-Like a Dragon DIGSTA Ono Michio Figure up for preorder at BBTS ($179.99) buff.ly/8Nzfeeo
-Link: https://buff.ly/8Nzfeeo
-Image description: [no alt text supplied; image omitted]
-Engagement: like=103 repost=10 reply=1 quote=7
-
---- 45/87 | post | 2026-12-14T14:48:22.850Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4n6l4lcl42z
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4n6l4lcl42z
-Author: wario64.bsky.social
-Created: 2026-12-14T14:48:22.850Z
-Drunken Goddess Reflux Nendoroid No.3224 Femme Soule up for preorder at BBTS ($52.99) buff.ly/he4ekAq 
-
-Drunken Goddess Reflux Femme Soule Plushie $35.99 buff.ly/PMDuvsQ
-Link: https://buff.ly/he4ekAq
-Link: https://buff.ly/PMDuvsQ
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Engagement: like=241 repost=45 reply=6 quote=55
-
---- 46/87 | post | 2026-12-14T14:47:02.140Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4n6ipln4c2x
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4n6ipln4c2x
-Author: wario64.bsky.social
-Created: 2026-12-14T14:47:02.140Z
-Console Heroes Final Fantasy VII Burning at Nibelheim Diorama in-stock at Target ($14.99) buff.ly/v0clXTT
-Twisted Metal 2 buff.ly/trnyeQ9 
-PlayStation 1 Console Display ($24.99) buff.ly/ye4YSRF #ad
-Link: https://buff.ly/v0clXTT
-Link: https://buff.ly/trnyeQ9
-Link: https://buff.ly/ye4YSRF
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Engagement: like=22 repost=0 reply=0 quote=1
-
---- 47/87 | post | 2026-12-14T14:38:47.192Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4n5zxkyi22x
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4n5zxkyi22x
-Author: wario64.bsky.social
-Created: 2026-12-14T14:38:47.192Z
-Free holiday movie via Microsoft Rewards (requires using Bing once a day for 5 days) rewards.bing.com/earn/quest/E...
-
-Free movie or tv show for 1,750 points rewards.bing.com/redeem/sku/0...
-Link: https://rewards.bing.com/earn/quest/ENUS_pcparent_WBHolidayFreeMovies_punchcard
-Link: https://rewards.bing.com/redeem/sku/000400000443
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Engagement: like=32 repost=3 reply=12 quote=0
-
---- 48/87 | post | 2026-12-14T14:32:31.117Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4n5oqw5os2x
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4n5oqw5os2x
-Author: wario64.bsky.social
-Created: 2026-12-14T14:32:31.117Z
-Metroid Dread (Switch Digital) is $39.94 on Amazon link.amazon/B05M9itWi
-Walmart buff.ly/lyt1UHG 
-
-Switch JPN import $49 at VGP buff.ly/8oTxJen #ad
-Link: https://link.amazon/B05M9itWi
-Link: https://buff.ly/lyt1UHG
-Link: https://buff.ly/8oTxJen
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Engagement: like=51 repost=6 reply=1 quote=5
-
---- 49/87 | repost | 2026-12-14T14:23:34.741Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mct6yxy22e#repost:2026-12-14T14:23:34.741Z
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mct6yxy22e
-Author: wario64.bsky.social
-Created: 2026-12-14T06:31:49.078Z
-Lies of P Complete Edition (Switch 2) is $59.99 on Amazon amzn.to/4lbd31Z
-Best Buy buff.ly/Sh7q2rZ #ad
-Link: https://amzn.to/4lbd31Z
-Link: https://buff.ly/Sh7q2rZ
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Engagement: like=67 repost=3 reply=1 quote=3
-
---- 50/87 | post | 2026-12-14T14:22:58.664Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4n55oyalc2x
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4n55oyalc2x
-Author: wario64.bsky.social
-Created: 2026-12-14T14:22:58.664Z
-Teenage Mutant Ninja Turtles Splintered Fate Legendary Edition (Switch 1 & 2 on cart) is $34.99 on Amazon amzn.to/4lJPhu2
-Best Buy buff.ly/Ds6Z0mz #ad
-Link: https://amzn.to/4lJPhu2
-Link: https://buff.ly/Ds6Z0mz
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Engagement: like=29 repost=2 reply=0 quote=2
-
---- 51/87 | post | 2026-12-14T14:20:26.358Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4n4z5qba22x
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4n4z5qba22x
-Author: wario64.bsky.social
-Created: 2026-12-14T14:20:26.358Z
-Divinity first gameplay reveal at PAX East 2027 (April 22 2027) 
-
-Divinity - Community Update #1: divinity.com/news/divinit...
-
-www.youtube.com/watch?v=auLN...
-Link: https://divinity.com/news/divinity-community-update-1_153
-Link: https://www.youtube.com/watch?v=auLNxjs8-ME
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Engagement: like=118 repost=15 reply=4 quote=15
-
---- 52/87 | post | 2026-12-14T14:12:16.061Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4n4kk6ft32e
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4n4kk6ft32e
-Author: wario64.bsky.social
-Created: 2026-12-14T14:12:16.061Z
-GRADIUS ORIGINS (Steam) is $14.60 on GMG buff.ly/iuwVfai 
-
-Switch/PS5/Xbox physical $45.19 at VGP buff.ly/j3eK1ID 
-PNP buff.ly/8Vhsi2G #ad
-Link: https://buff.ly/iuwVfai
-Link: https://buff.ly/j3eK1ID
-Link: https://buff.ly/8Vhsi2G
-Image description: [no alt text supplied; image omitted]
-Engagement: like=16 repost=6 reply=0 quote=0
-
---- 53/87 | post | 2026-12-14T14:08:55.867Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4n4ela3ns2x
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4n4ela3ns2x
-Author: wario64.bsky.social
-Created: 2026-12-14T14:08:55.867Z
-PlayStation 5 Digital Edition – 825GB currently in-stock on Amazon ($599.99) amzn.to/4AnIafe #ad
-Link: https://amzn.to/4AnIafe
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Engagement: like=18 repost=1 reply=0 quote=1
-
---- 54/87 | post | 2026-12-14T14:08:04.952Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4n4d2oby22x
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4n4d2oby22x
-Author: wario64.bsky.social
-Created: 2026-12-14T14:08:04.952Z
-Samsung P9 Express microSDXC 512GB for Nintendo-Switch 2 is $89.99 on Amazon link.amazon/B00skqe5d #ad 
-
-512GB SanDisk $89.99 Costco ($79.99 in-stores) buff.ly/tWROHZ7
-onn $84.77 Walmart buff.ly/HrDaxh0
-Link: https://link.amazon/B00skqe5d
-Link: https://buff.ly/tWROHZ7
-Link: https://buff.ly/HrDaxh0
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Engagement: like=26 repost=5 reply=1 quote=0
-
---- 55/87 | post | 2026-12-14T14:02:50.464Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4n3zoqwqk2x
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4n3zoqwqk2x
-Author: wario64.bsky.social
-Created: 2026-12-14T14:02:50.464Z
-They Live - Limited Edition Steelbook 4K Ultra HD + Blu-ray is $17.91 on Amazon amzn.to/3DPUOco #ad
-Link: https://amzn.to/3DPUOco
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Engagement: like=47 repost=2 reply=4 quote=1
-
---- 56/87 | post | 2026-12-14T13:58:33.474Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4n3rzo6xs2x
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4n3rzo6xs2x
-Author: wario64.bsky.social
-Created: 2026-12-14T13:58:33.474Z
-John Wick Titans of Cult Steelbook (4K UHD + Blu-ray + Digital) is $29.60 on Amazon Exclusive amzn.to/4eoy7vn #ad
-
-includes Dolby Vision
-Link: https://amzn.to/4eoy7vn
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Engagement: like=23 repost=0 reply=0 quote=1
-
---- 57/87 | post | 2026-12-14T13:53:08.798Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4n3idztlk2x
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4n3idztlk2x
-Author: wario64.bsky.social
-Created: 2026-12-14T13:53:08.798Z
-LG 39GX950B-B 39-inch Ultragear evo 5K2K OLED 165Hz Curved Gaming Monitor is $999 on Amazon amzn.to/4fA5b6s #ad
-Link: https://amzn.to/4fA5b6s
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Engagement: like=16 repost=0 reply=1 quote=1
-
---- 58/87 | post | 2026-12-14T13:48:38.174Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4n3abx4c22x
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4n3abx4c22x
-Author: wario64.bsky.social
-Created: 2026-12-14T13:48:38.174Z
-Hell Let Loose: Vietnam (PS5) is $19.99 on Amazon amzn.to/3XB8qVe
-Best Buy buff.ly/i3fBjIn #ad
-Link: https://amzn.to/3XB8qVe
-Link: https://buff.ly/i3fBjIn
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Engagement: like=12 repost=0 reply=0 quote=1
-
---- 59/87 | post | 2026-12-14T13:47:21.526Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4n35ytyq22x
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4n35ytyq22x
-Author: wario64.bsky.social
-Created: 2026-12-14T13:47:21.526Z
-The Duskbloods (Switch 2 KC) up for preorder at Walmart ($69) buff.ly/d3iBgBf #ad
-Amazon amzn.to/4ldUoCJ
-Best Buy buff.ly/i67Cc9u
-GameStop  buff.ly/Jb195QP 
-Target buff.ly/R7TqPS6 
-VGP buff.ly/wbCRcO6 
-PNP buff.ly/E1Em2jG 
-
-CE at Nintendo Store buff.ly/Iex9VWs
-Link: https://buff.ly/d3iBgBf
-Link: https://amzn.to/4ldUoCJ
-Link: https://buff.ly/i67Cc9u
-Link: https://buff.ly/Jb195QP
-Link: https://buff.ly/R7TqPS6
-Link: https://buff.ly/wbCRcO6
-Link: https://buff.ly/E1Em2jG
-Link: https://buff.ly/Iex9VWs
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Engagement: like=25 repost=1 reply=4 quote=0
-
---- 60/87 | post | 2026-12-14T13:44:11.810Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4n2ydx3gx2i
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4n2ydx3gx2i
-Author: wario64.bsky.social
-Created: 2026-12-14T13:44:11.810Z
-Powertris is free on US eShop buff.ly/iiiNRFG 
+Created: 2026-12-15T13:32:24.024Z
+Nonograms Prophecy is free on US eShop buff.ly/H32N1TW 
 
 Must own previous No Gravity Games free titles to claim for free. Must claim today's game to get tomorrow's freebie. More details: buff.ly/AooFLoA
-Link: https://buff.ly/iiiNRFG
+Link: https://buff.ly/H32N1TW
 Link: https://buff.ly/AooFLoA
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=23 repost=1 reply=1 quote=2
+Engagement: like=16 repost=2 reply=4 quote=1
 
---- 61/87 | post | 2026-12-14T13:39:28.473Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4n2pvq5jb2z
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4n2pvq5jb2z
+--- 43/61 | post | 2026-12-15T13:15:36.189Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4pju5atk52p
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4pju5atk52p
 Author: wario64.bsky.social
-Created: 2026-12-14T13:39:28.473Z
-Gamesplanet weekly deals buff.ly/JMb4ZWy #ad
-Link: https://buff.ly/JMb4ZWy
-Engagement: like=6 repost=0 reply=0 quote=0
+Created: 2026-12-15T13:15:36.189Z
+Dodge 'N Roll Soulslike Bundle up on GMG ($10 for all) buff.ly/0IJqjKW #ad 
 
---- 62/87 | post | 2026-12-14T13:37:02.475Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4n2lki2qc2x
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4n2lki2qc2x
+-Asterigos: Curse of the Stars
+-Unsighted
+-Hellpoint
+-Morbid: The Lords of Ire
+-Soulstice
+-Pharaonic
+Link: https://buff.ly/0IJqjKW
+Image description: [no alt text supplied; image omitted]
+Engagement: like=18 repost=1 reply=2 quote=4
+
+--- 44/61 | post | 2026-12-15T13:13:55.431Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4pjr55qf62k
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4pjr55qf62k
 Author: wario64.bsky.social
-Created: 2026-12-14T13:37:02.475Z
-Invincible VS (PS5/XSX) is $19.99 on Amazon amzn.to/4BwCJen
-Best Buy buff.ly/sMTU9Xp #ad 
+Created: 2026-12-15T13:13:55.431Z
+Obsession (So So So Special Edition) Steelbook (4K UHD + Blu-ray + Digital) up for preorder at Walmart ($64.96). Steelbook $29.96 buff.ly/RRUodeo 
 
-Xbox Disc to Digital/XPA eligible
-Link: https://amzn.to/4BwCJen
-Link: https://buff.ly/sMTU9Xp
+GRUV Steelbook + One Wish Willow $39.99 buff.ly/xn8T3js 
+
+Amazon Steelbook $34.99 link.amazon/B0eBKlkTG #ad
+Link: https://buff.ly/RRUodeo
+Link: https://buff.ly/xn8T3js
+Link: https://link.amazon/B0eBKlkTG
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Engagement: like=34 repost=1 reply=2 quote=3
+
+--- 45/61 | post | 2026-12-15T08:11:40.162Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4oyunz2xs2z
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4oyunz2xs2z
+Author: wario64.bsky.social
+Created: 2026-12-15T08:11:40.162Z
+Obsession - Limited Edition Steelbook (4K UHD + Blu-ray + Digital) up for preorder on Amazon ($34.99) amzn.to/49pI6Qo #ad
+Link: https://amzn.to/49pI6Qo
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=12 repost=1 reply=0 quote=2
+Engagement: like=41 repost=0 reply=0 quote=0
 
---- 63/87 | post | 2026-12-14T07:25:53.192Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mftuti2k2e
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mftuti2k2e
+--- 46/61 | post | 2026-12-15T06:35:40.182Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4otiyukw52b
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4otiyukw52b
 Author: wario64.bsky.social
-Created: 2026-12-14T07:25:53.192Z
-DRAGON QUEST III HD-2D Remake (PS5) is $19.99 on Amazon amzn.to/3XtirBJ
-Best Buy DOTD buff.ly/zTKXCO5 #ad
-Link: https://amzn.to/3XtirBJ
-Link: https://buff.ly/zTKXCO5
+Created: 2026-12-15T06:35:40.182Z
+JSAUX 4-in-1 Docking Station for ROG Xbox Ally X20/Ally X/Steam Deck-HB0503 is $11.19 on Woot w/ code PCGAMING buff.ly/SRaqO31 #ad
+Link: https://buff.ly/SRaqO31
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Engagement: like=29 repost=1 reply=1 quote=0
+
+--- 47/61 | post | 2026-12-15T06:33:52.261Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4otfrx2fl23
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4otfrx2fl23
+Author: wario64.bsky.social
+Created: 2026-12-15T06:33:52.261Z
+JSAUX Sling Bag for Steam Deck/ROG Xbox Ally X, Crossbody Travel Case is $21.59 on Woot w/ code PCGAMING buff.ly/0KFk4ZS #ad
+Link: https://buff.ly/0KFk4ZS
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Engagement: like=25 repost=0 reply=0 quote=1
+
+--- 48/61 | post | 2026-12-15T06:16:47.571Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4oshapu3s2z
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4oshapu3s2z
+Author: wario64.bsky.social
+Created: 2026-12-15T06:16:47.571Z
+Paramount movies starting to appear on Movies Anywhere
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=23 repost=4 reply=1 quote=1
+Engagement: like=81 repost=2 reply=3 quote=0
 
---- 64/87 | post | 2026-12-14T06:31:49.078Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mct6yxy22e
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mct6yxy22e
+--- 49/61 | post | 2026-12-15T06:07:27.416Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4orwkjoyb2d
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4orwkjoyb2d
 Author: wario64.bsky.social
-Created: 2026-12-14T06:31:49.078Z
-Lies of P Complete Edition (Switch 2) is $59.99 on Amazon amzn.to/4lbd31Z
-Best Buy buff.ly/Sh7q2rZ #ad
-Link: https://amzn.to/4lbd31Z
-Link: https://buff.ly/Sh7q2rZ
-Languages: en
+Created: 2026-12-15T06:07:27.416Z
+JSAUX Protective Case for Switch 2, Hard Carrying Case is $7.19 on Woot w/ code PCGAMING buff.ly/i5BYEga #ad
+Link: https://buff.ly/i5BYEga
 Image description: [no alt text supplied; image omitted]
-Engagement: like=67 repost=3 reply=1 quote=3
+Engagement: like=22 repost=0 reply=2 quote=0
 
---- 65/87 | post | 2026-12-14T06:26:02.635Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mciumdr22e
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mciumdr22e
+--- 50/61 | post | 2026-12-15T06:03:25.785Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4orpe3tc52k
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4orpe3tc52k
 Author: wario64.bsky.social
-Created: 2026-12-14T06:26:02.635Z
-Pragmata (PS5/XSX) is $34.99 on Amazon link.amazon/B0iN8fTkT 
-Best Buy DOTD buff.ly/bfHt4ZE #ad 
-
-Xbox D2D eligible
-Link: https://link.amazon/B0iN8fTkT
-Link: https://buff.ly/bfHt4ZE
-Languages: en
+Created: 2026-12-15T06:03:25.785Z
+JLab Gaming Streaming Microphones sale on Woot (extra $5 off w/ code JLABWOOT - extra $10 off for new customers) buff.ly/cAdLqou #ad
+Link: https://buff.ly/cAdLqou
 Image description: [no alt text supplied; image omitted]
-Engagement: like=36 repost=5 reply=0 quote=2
+Engagement: like=12 repost=1 reply=0 quote=0
 
---- 66/87 | post | 2026-12-14T06:21:53.197Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mcbgqxho2s
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mcbgqxho2s
+--- 51/61 | post | 2026-12-15T06:02:09.826Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4orn3nmkq2q
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4orn3nmkq2q
 Author: wario64.bsky.social
-Created: 2026-12-14T06:21:53.197Z
-The Ridge Wallet - Commuter Backpack - Matte Olive - Green is $34.99 at Best Buy buff.ly/vSIe68R #ad
-Link: https://buff.ly/vSIe68R
-Image description: [no alt text supplied; image omitted]
-Engagement: like=13 repost=0 reply=0 quote=0
-
---- 67/87 | post | 2026-12-14T06:21:26.551Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mcandx4n2i
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mcandx4n2i
-Author: wario64.bsky.social
-Created: 2026-12-14T06:21:26.551Z
-GE - 350 Sq. Ft. 8,500 BTU Smart Portable Air Conditioner is $113.99 at Best Buy buff.ly/sUDMg1G #ad
-Link: https://buff.ly/sUDMg1G
-Image description: [no alt text supplied; image omitted]
-Engagement: like=15 repost=1 reply=2 quote=0
-
---- 68/87 | post | 2026-12-14T06:17:31.652Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mbzndbts22
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mbzndbts22
-Author: wario64.bsky.social
-Created: 2026-12-14T06:17:31.652Z
-Valor Mortis (PS5/XSX) is $29.99 at Best Buy buff.ly/ojKgZPg 
-Amazon  buff.ly/AtOstAL #ad
-Link: https://buff.ly/ojKgZPg
-Link: https://buff.ly/AtOstAL
-Image description: [no alt text supplied; image omitted]
-Engagement: like=10 repost=0 reply=0 quote=0
-
---- 69/87 | post | 2026-12-14T06:16:48.601Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mbyebhmm2z
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mbyebhmm2z
-Author: wario64.bsky.social
-Created: 2026-12-14T06:16:48.601Z
-METAL GEAR SOLID: MASTER COLLECTION Vol.2 (PS5/Switch 2 KC/Switch/XSX) is $29.99 at Best Buy buff.ly/4ZM3TaS #ad
-Link: https://buff.ly/4ZM3TaS
-Image description: [no alt text supplied; image omitted]
-Engagement: like=24 repost=0 reply=0 quote=0
-
---- 70/87 | post | 2026-12-14T06:15:52.073Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mbwoed7g2a
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mbwoed7g2a
-Author: wario64.bsky.social
-Created: 2026-12-14T06:15:52.073Z
-Teenage Mutant Ninja Turtles: Splintered Fate - Legendary Edition (Switch 1 & 2 on cart) is $34.99 at Best Buy buff.ly/Ds6Z0mz #ad
-Link: https://buff.ly/Ds6Z0mz
-Image description: [no alt text supplied; image omitted]
-Engagement: like=18 repost=1 reply=3 quote=0
-
---- 71/87 | post | 2026-12-14T06:15:19.354Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mbvp5u532s
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mbvp5u532s
-Author: wario64.bsky.social
-Created: 2026-12-14T06:15:19.354Z
-Lies of P Complete Edition (Switch 2) is $59.99 at Best Buy buff.ly/kPCKBMp #ad
-Link: https://buff.ly/kPCKBMp
-Image description: [no alt text supplied; image omitted]
-Engagement: like=25 repost=0 reply=0 quote=0
-
---- 72/87 | post | 2026-12-14T06:12:40.445Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mbqxmeyl2j
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mbqxmeyl2j
-Author: wario64.bsky.social
-Created: 2026-12-14T06:12:40.445Z
-Hell Let Loose: Vietnam (PS5) is $19.99 at Best Buy buff.ly/0wPeBux #ad
-Link: https://buff.ly/0wPeBux
-Image description: [no alt text supplied; image omitted]
-Engagement: like=6 repost=0 reply=0 quote=0
-
---- 73/87 | post | 2026-12-14T06:11:29.738Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mbou6p5i2g
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mbou6p5i2g
-Author: wario64.bsky.social
-Created: 2026-12-14T06:11:29.738Z
-Invincible VS (PS5/XSX) is $19.99 at Best Buy buff.ly/sMTU9Xp #ad
-Link: https://buff.ly/sMTU9Xp
-Image description: [no alt text supplied; image omitted]
-Engagement: like=16 repost=0 reply=0 quote=0
-
---- 74/87 | post | 2026-12-14T06:09:32.463Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mbledloo26
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mbledloo26
-Author: wario64.bsky.social
-Created: 2026-12-14T06:09:32.463Z
-Bandai Namco sale at Best Buy buff.ly/amj7KoX #ad
-Link: https://buff.ly/amj7KoX
-Image description: [no alt text supplied; image omitted]
-Engagement: like=18 repost=0 reply=0 quote=0
-
---- 75/87 | post | 2026-12-14T06:08:35.370Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mbjnuwpu2d
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mbjnuwpu2d
-Author: wario64.bsky.social
-Created: 2026-12-14T06:08:35.370Z
-SEGA sale at Best Buy buff.ly/HLOEJAa #ad
-Link: https://buff.ly/HLOEJAa
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Engagement: like=23 repost=1 reply=0 quote=0
-
---- 76/87 | post | 2026-12-14T06:07:40.488Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mbhzk4bh2i
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mbhzk4bh2i
-Author: wario64.bsky.social
-Created: 2026-12-14T06:07:40.488Z
-Square Enix sale at Best Buy buff.ly/a7I3NVl #ad
-Link: https://buff.ly/a7I3NVl
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Engagement: like=18 repost=1 reply=0 quote=0
-
---- 77/87 | post | 2026-12-14T06:06:33.002Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mbfz6vyi2g
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mbfz6vyi2g
-Author: wario64.bsky.social
-Created: 2026-12-14T06:06:33.002Z
-Atari sale at Best Buy buff.ly/pPqsL3y #ad
-Link: https://buff.ly/pPqsL3y
-Image description: [no alt text supplied; image omitted]
-Engagement: like=15 repost=2 reply=0 quote=0
-
---- 78/87 | post | 2026-12-14T06:04:50.261Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mbcx7f362g
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mbcx7f362g
-Author: wario64.bsky.social
-Created: 2026-12-14T06:04:50.261Z
-Godzilla: Destroy All Monsters Melee Remastered (PS5) is $24.99 at Best Buy buff.ly/nqyJMu5 #ad 
-
-PS5/Switch 2 $24.99/$34.99 Amazon buff.ly/zJ6d1NP #ad
-Link: https://buff.ly/nqyJMu5
-Link: https://buff.ly/zJ6d1NP
-Image description: [no alt text supplied; image omitted]
-Engagement: like=29 repost=4 reply=0 quote=0
-
---- 79/87 | post | 2026-12-14T06:03:21.843Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mbacv4bw22
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mbacv4bw22
-Author: wario64.bsky.social
-Created: 2026-12-14T06:03:21.843Z
-Garmin Instinct 2 Solar Rugged Outdoor Watch with GPS is $199.99 on Woot buff.ly/peqCNHy #ad
-Link: https://buff.ly/peqCNHy
-Image description: [no alt text supplied; image omitted]
-Engagement: like=7 repost=0 reply=0 quote=0
-
---- 80/87 | post | 2026-12-14T06:02:40.824Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mb73remo22
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mb73remo22
-Author: wario64.bsky.social
-Created: 2026-12-14T06:02:40.824Z
-12 Days of Gaming sale at Best Buy. Day 8 deals: buff.ly/Ew982gj #ad
+Created: 2026-12-15T06:02:09.826Z
+12 Days of Gaming sale at Best Buy. Day 9 deals: buff.ly/Ew982gj #ad
 Link: https://buff.ly/Ew982gj
 Image description: [no alt text supplied; image omitted]
-Engagement: like=17 repost=0 reply=0 quote=0
+Engagement: like=15 repost=0 reply=1 quote=0
 
---- 81/87 | post | 2026-12-14T06:02:11.878Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mb6a63gg2a
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mb6a63gg2a
+--- 52/61 | post | 2026-12-15T06:01:46.539Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ormfgqgz23
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ormfgqgz23
 Author: wario64.bsky.social
-Created: 2026-12-14T06:02:11.878Z
-DRAGON QUEST III HD-2D Remake (PS5) is $19.99 at Best Buy DOTD buff.ly/yNu2Lpn #ad
-Link: https://buff.ly/yNu2Lpn
-Image description: [no alt text supplied; image omitted]
-Engagement: like=20 repost=3 reply=0 quote=0
+Created: 2026-12-15T06:01:46.539Z
+Razer and More Gaming Deals on Woot (extra 20% off w/ code PCGAMING) buff.ly/5c6WKLd #ad
+Link: https://buff.ly/5c6WKLd
+Engagement: like=10 repost=0 reply=1 quote=0
 
---- 82/87 | post | 2026-12-14T06:01:48.912Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mb5kaynp2z
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mb5kaynp2z
+--- 53/61 | post | 2026-12-15T06:00:38.990Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4orkf2rh62b
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4orkf2rh62b
 Author: wario64.bsky.social
-Created: 2026-12-14T06:01:48.912Z
-SILENT HILL: Townfall (PS5) is $22.99 at Best Buy DOTD buff.ly/BAZosrS #ad
-Link: https://buff.ly/BAZosrS
+Created: 2026-12-15T06:00:38.990Z
+Golden Tee Arcade Classics (PS5/Switch) is $9.99 on Best Buy DOTD buff.ly/keaoE9Z #ad
+Link: https://buff.ly/keaoE9Z
 Image description: [no alt text supplied; image omitted]
-Engagement: like=29 repost=0 reply=1 quote=2
+Engagement: like=19 repost=1 reply=1 quote=1
 
---- 83/87 | post | 2026-12-14T06:01:19.906Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mb4oluqk2s
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mb4oluqk2s
+--- 54/61 | post | 2026-12-15T05:50:50.741Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4oqytzba22z
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4oqytzba22z
 Author: wario64.bsky.social
-Created: 2026-12-14T06:01:19.906Z
-PRAGMATA (PS5/XSX) is $34.99 at Best Buy DOTD buff.ly/abf7zSI #ad
-Link: https://buff.ly/abf7zSI
-Image description: [no alt text supplied; image omitted]
-Engagement: like=21 repost=0 reply=1 quote=0
+Created: 2026-12-15T05:50:50.741Z
+Half-Life 2: Raising the Bar (Revised Edition) hardcover book up for preorder on Amazon ($59.99) amzn.to/3VrjVxO #ad 
 
---- 84/87 | post | 2026-12-14T06:00:49.536Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mb3rnatz2j
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4mb3rnatz2j
-Author: wario64.bsky.social
-Created: 2026-12-14T06:00:49.536Z
-Death Stranding 2: On The Beach (PS5) is $29.99 at Best Buy DOTD buff.ly/fH1Z24G #ad
-Link: https://buff.ly/fH1Z24G
-Image description: [no alt text supplied; image omitted]
-Engagement: like=21 repost=2 reply=0 quote=0
-
---- 85/87 | post | 2026-12-14T03:03:57.026Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4lx7iqq4c2b
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4lx7iqq4c2b
-Author: wario64.bsky.social
-Created: 2026-12-14T03:03:57.026Z
-TAMASHII NATIONS - Metroid Prime 4 Beyond - Samus Aran (Metroid Prime 4 Beyond ver.) Chogokin Figure is $181.09 on Amazon link.amazon/B0bZLCdqO #ad
-Link: https://link.amazon/B0bZLCdqO
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Engagement: like=150 repost=20 reply=5 quote=4
-
---- 86/87 | post | 2026-12-14T00:10:31.041Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4lnjesoxs2e
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4lnjesoxs2e
-Author: wario64.bsky.social
-Created: 2026-12-14T00:10:31.041Z
-Hello Kitty Party Land Premium Edition (Switch/Switch 2 KC) is $49.99 on Amazon. Standard $29.99 amzn.to/4AIM1Ui #ad
-Link: https://amzn.to/4AIM1Ui
+"...a new cover, refreshed interior presentation, and additional pages to explore content from Episodes 1 and 2, as well as the unfinished Episode 3"
+Link: https://amzn.to/3VrjVxO
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=38 repost=0 reply=1 quote=0
+Engagement: like=69 repost=14 reply=1 quote=4
 
---- 87/87 | post | 2026-12-14T00:07:44.873Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4lnegeapu2r
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4lnegeapu2r
+--- 55/61 | post | 2026-12-15T04:36:08.063Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4omtaz4cn2t
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4omtaz4cn2t
 Author: wario64.bsky.social
-Created: 2026-12-14T00:07:44.873Z
-Capcom sale on GOG buff.ly/M1Fv4eS #ad
-Link: https://buff.ly/M1Fv4eS
+Created: 2026-12-15T04:36:08.063Z
+Silicon Valley: The Complete Series (Digital) is $12.99 on Apple TV buff.ly/idQbxXb #ad
+Link: https://buff.ly/idQbxXb
+Image description: [no alt text supplied; image omitted]
+Engagement: like=51 repost=0 reply=5 quote=2
+
+--- 56/61 | post | 2026-12-15T02:20:24.717Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ofakvmnc2z
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ofakvmnc2z
+Author: wario64.bsky.social
+Created: 2026-12-15T02:20:24.717Z
+A Nightmare on Elm Street 7-Film Steelbook Library Case (4K UHD + Digital) preorder available on Amazon ($154.99) amzn.to/4fBUaSl #ad
+Link: https://amzn.to/4fBUaSl
+Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=28 repost=5 reply=0 quote=1
+Engagement: like=35 repost=2 reply=1 quote=1
+
+--- 57/61 | post | 2026-12-15T01:56:41.770Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4odw5urf52p
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4odw5urf52p
+Author: wario64.bsky.social
+Created: 2026-12-15T01:56:41.770Z
+December 4K Deals - 3 for $39 on GRUV buff.ly/GeHsW0V #ad
+Link: https://buff.ly/GeHsW0V
+Engagement: like=23 repost=2 reply=0 quote=1
+
+--- 58/61 | post | 2026-12-15T01:26:47.352Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ocaolqt52x
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ocaolqt52x
+Author: wario64.bsky.social
+Created: 2026-12-15T01:26:47.352Z
+UmiharaKawase Trilogy (Steam) is $6 on Humble buff.ly/ixk63rl #ad
+Link: https://buff.ly/ixk63rl
+Image description: [no alt text supplied; image omitted]
+Engagement: like=95 repost=15 reply=2 quote=7
+
+--- 59/61 | post | 2026-12-15T01:14:59.522Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4obllk5gc2x
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4obllk5gc2x
+Author: wario64.bsky.social
+Created: 2026-12-15T01:14:59.522Z
+Onimusha: Way of the Sword - Outfit for Musashi: Oni Heavy Armor & Materials Pack: Offerings I / Enhancements I DLC is free:
+
+Steam buff.ly/L59H1kz 
+US PSN buff.ly/maeOoIC 
+Xbox buff.ly/gFKwFia 
+US eShop buff.ly/6wIgg6y
+Link: https://buff.ly/L59H1kz
+Link: https://buff.ly/maeOoIC
+Link: https://buff.ly/gFKwFia
+Link: https://buff.ly/6wIgg6y
+Languages: en
+Image description: [no alt text supplied; image omitted]
+Engagement: like=78 repost=11 reply=2 quote=0
+
+--- 60/61 | post | 2026-12-15T01:04:31.026Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4oayu5uuk2x
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4oayu5uuk2x
+Author: wario64.bsky.social
+Created: 2026-12-15T01:04:31.026Z
+Mr. Nutz, Dragon View, Umihara Kawase available on Super NES Nintendo Classics www.youtube.com/watch?v=zGwI...
+Link: https://www.youtube.com/watch?v=zGwI1e2INY8
+Languages: en
+Image description: [no alt text supplied; image omitted]
+Engagement: like=296 repost=51 reply=16 quote=104
+
+--- 61/61 | post | 2026-12-15T00:02:40.545Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4o5kbla3c24
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4o5kbla3c24
+Author: wario64.bsky.social
+Created: 2026-12-15T00:02:40.545Z
+SILENT HILL: townfall - Day One Edition (PS5) is $22.99 on Amazon link.amazon/B0hPWA1jA #ad 
+Best Buy DOTD buff.ly/eM0mdPJ
+Link: https://link.amazon/B0hPWA1jA
+Link: https://buff.ly/eM0mdPJ
+Languages: en
+Image description: [no alt text supplied; image omitted]
+Engagement: like=44 repost=0 reply=3 quote=0
