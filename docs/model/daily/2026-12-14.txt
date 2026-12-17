@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-14
-Updated: 2026-12-17T01:23:31.049990Z
+Updated: 2026-12-17T07:44:10.414917Z
 Timezone: America/Los_Angeles
 Count: 87
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -127,7 +127,7 @@ my bad
 Link: https://buff.ly/AaeviFZ
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=81 repost=6 reply=4 quote=1
+Engagement: like=82 repost=6 reply=4 quote=1
 
 --- 11/87 | post | 2026-12-14T20:40:33.675Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nsauinis24
@@ -243,7 +243,7 @@ Created: 2026-12-14T19:25:21.356Z
 Bandai Namco titles being added for Xbox Disc to Digital
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=164 repost=20 reply=11 quote=6
+Engagement: like=165 repost=20 reply=11 quote=6
 
 --- 20/87 | post | 2026-12-14T19:19:03.898Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nnp5anpb2b
@@ -284,7 +284,7 @@ GOG buff.ly/Gy4QK4G #ad
 Link: https://buff.ly/FncKpJK
 Link: https://buff.ly/Gy4QK4G
 Image description: [no alt text supplied; image omitted]
-Engagement: like=41 repost=17 reply=0 quote=1
+Engagement: like=42 repost=17 reply=0 quote=1
 
 --- 23/87 | post | 2026-12-14T18:58:58.938Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4nmla44zs2k
@@ -401,7 +401,7 @@ Created: 2026-12-14T17:05:36.047Z
 Sword of the Sea is $19.99 on US eShop buff.ly/3YoIFCq
 Link: https://buff.ly/3YoIFCq
 Image description: [no alt text supplied; image omitted]
-Engagement: like=43 repost=2 reply=0 quote=2
+Engagement: like=44 repost=2 reply=0 quote=2
 
 --- 33/87 | post | 2026-12-14T17:02:25.971Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ng2t3gpc24
@@ -537,7 +537,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=33 repost=1 reply=0 quote=0
+Engagement: like=34 repost=1 reply=0 quote=0
 
 --- 44/87 | post | 2026-12-14T15:03:45.167Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4n7gm6h5d2q
@@ -561,7 +561,7 @@ Link: https://buff.ly/he4ekAq
 Link: https://buff.ly/PMDuvsQ
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=248 repost=46 reply=6 quote=56
+Engagement: like=247 repost=46 reply=6 quote=56
 
 --- 46/87 | post | 2026-12-14T14:47:02.140Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4n6ipln4c2x
