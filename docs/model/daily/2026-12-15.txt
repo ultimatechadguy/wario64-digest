@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-15
-Updated: 2026-12-16T19:53:40.201577Z
+Updated: 2026-12-17T01:23:31.049990Z
 Timezone: America/Los_Angeles
 Count: 61
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -31,7 +31,7 @@ Link: https://store.steampowered.com/replay
 Link: https://steamcommunity.com/games/593110/announcements/detail/685272339021037993
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=209 repost=32 reply=9 quote=12
+Engagement: like=209 repost=33 reply=9 quote=12
 
 --- 3/61 | post | 2026-12-15T22:33:07.116Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4qiz2k5te2d
@@ -194,7 +194,7 @@ Beatblock is $11.24 on Steam buff.ly/6ekShSY
 Link: https://buff.ly/6ekShSY
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=79 repost=25 reply=9 quote=0
+Engagement: like=81 repost=25 reply=9 quote=0
 
 --- 17/61 | post | 2026-12-15T18:44:01.739Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4q47fwlvw24
@@ -204,7 +204,7 @@ Created: 2026-12-15T18:44:01.739Z
 Lil Gator Game is $9.99 on US PS+ buff.ly/Bq4CpiB
 Link: https://buff.ly/Bq4CpiB
 Image description: [no alt text supplied; image omitted]
-Engagement: like=56 repost=11 reply=0 quote=0
+Engagement: like=57 repost=12 reply=0 quote=0
 
 --- 18/61 | post | 2026-12-15T18:20:30.913Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4q2vehjcu2k
@@ -216,7 +216,7 @@ Steam buff.ly/ft9ST6z
 Link: https://buff.ly/8ajVg1j
 Link: https://buff.ly/ft9ST6z
 Image description: [no alt text supplied; image omitted]
-Engagement: like=58 repost=20 reply=1 quote=4
+Engagement: like=60 repost=20 reply=1 quote=4
 
 --- 19/61 | post | 2026-12-15T18:11:23.122Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4q2f22c2b2z
@@ -226,7 +226,7 @@ Created: 2026-12-15T18:11:23.122Z
 Vampire Survivors 5th Anniversary Crossover Content Celebration sale on Steam buff.ly/naZoiSU
 Link: https://buff.ly/naZoiSU
 Image description: [no alt text supplied; image omitted]
-Engagement: like=97 repost=19 reply=1 quote=6
+Engagement: like=98 repost=19 reply=1 quote=6
 
 --- 20/61 | post | 2026-12-15T18:10:02.307Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4q2cmxqgp2s
@@ -311,7 +311,7 @@ Steam buff.ly/lgifNcl
 Link: https://buff.ly/CDApoqa
 Link: https://buff.ly/lgifNcl
 Image description: [no alt text supplied; image omitted]
-Engagement: like=47 repost=17 reply=1 quote=5
+Engagement: like=48 repost=18 reply=1 quote=5
 
 --- 27/61 | post | 2026-12-15T16:14:46.791Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ptujt6k422
@@ -394,7 +394,7 @@ Link: https://amzn.to/3VrjVxO
 Link: https://buff.ly/MWHLlTG
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=60 repost=11 reply=1 quote=4
+Engagement: like=60 repost=12 reply=1 quote=4
 
 --- 34/61 | post | 2026-12-15T13:59:00.347Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4pmbqr34c2f
@@ -443,7 +443,7 @@ Created: 2026-12-15T13:53:27.164Z
 Metroid Ravenous Direct announced for January 7th - 6 AM PT (approx 15 minutes long)
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=728 repost=177 reply=19 quote=97
+Engagement: like=731 repost=178 reply=19 quote=97
 
 --- 38/61 | post | 2026-12-15T13:52:19.897Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4plvsuapc2f
