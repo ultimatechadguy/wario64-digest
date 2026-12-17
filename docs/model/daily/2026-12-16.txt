@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-16
-Updated: 2026-12-17T14:40:29.519363Z
+Updated: 2026-12-17T19:25:14.296974Z
 Timezone: America/Los_Angeles
 Count: 103
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -51,7 +51,7 @@ Link: https://blog.playstation.com/2026/12/16/mega-man-dual-override-launches-ap
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=132 repost=33 reply=7 quote=20
+Engagement: like=133 repost=33 reply=8 quote=20
 
 --- 4/103 | post | 2026-12-16T22:22:36.692Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4syv6saws2r
@@ -63,7 +63,7 @@ Link: https://www.youtube.com/watch?v=SCig9bUMgB8
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=239 repost=95 reply=2 quote=31
+Engagement: like=240 repost=95 reply=2 quote=31
 
 --- 5/103 | post | 2026-12-16T22:15:44.489Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4syivo4ic2r
@@ -73,7 +73,7 @@ Created: 2026-12-16T22:15:44.489Z
 Mega Man Star Force 20th Anniversary artwork
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=286 repost=89 reply=1 quote=13
+Engagement: like=288 repost=90 reply=1 quote=13
 
 --- 6/103 | post | 2026-12-16T22:12:03.904Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4sycdcies2r
@@ -94,7 +94,7 @@ Link: https://store.playstation.com/en-us/product/UP0102-PPSA35102_00-MMDOSTANDA
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=345 repost=127 reply=8 quote=47
+Engagement: like=357 repost=129 reply=8 quote=51
 
 --- 7/103 | post | 2026-12-16T22:07:10.611Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4sxzllqkc2r
@@ -107,7 +107,7 @@ Reply root: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4sx
 Reply parent: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4sxqklry22r
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=55 repost=9 reply=0 quote=3
+Engagement: like=57 repost=9 reply=0 quote=3
 
 --- 8/103 | post | 2026-12-16T22:02:07.571Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4sxqklry22r
@@ -119,7 +119,7 @@ Link: https://store.playstation.com/en-us/product/UP0102-PPSA35102_00-MMDOSTANDA
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=396 repost=145 reply=10 quote=68
+Engagement: like=404 repost=146 reply=10 quote=68
 
 --- 9/103 | post | 2026-12-16T22:00:14.164Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4sxn6gx242f
@@ -143,7 +143,7 @@ Resident Evil 7 biohazard Gold Edition (Switch 2 Digital) is $16 on Humble buff.
 Not a huge discount ($19.99 on eShop)
 Link: https://buff.ly/IURCZr0
 Image description: [no alt text supplied; image omitted]
-Engagement: like=25 repost=0 reply=1 quote=0
+Engagement: like=26 repost=0 reply=1 quote=0
 
 --- 11/103 | post | 2026-12-16T21:32:46.064Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4sw42opg22e
@@ -169,7 +169,7 @@ Created: 2026-12-16T21:29:29.072Z
 RESIDENT EVIL 2 Deluxe Edition (Switch 2 Digital) is $8 on Humble buff.ly/IZn9vC8 #ad
 Link: https://buff.ly/IZn9vC8
 Image description: [no alt text supplied; image omitted]
-Engagement: like=61 repost=13 reply=11 quote=18
+Engagement: like=63 repost=13 reply=12 quote=18
 
 --- 13/103 | post | 2026-12-16T21:26:45.754Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4svrd3g3w2t
@@ -179,7 +179,7 @@ Created: 2026-12-16T21:26:45.754Z
 CrossCode is $3.99 on GOG buff.ly/XQpiGz5 #ad
 Link: https://buff.ly/XQpiGz5
 Image description: [no alt text supplied; image omitted]
-Engagement: like=25 repost=11 reply=0 quote=4
+Engagement: like=26 repost=11 reply=0 quote=4
 
 --- 14/103 | post | 2026-12-16T21:25:16.044Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4svonjapk2r
@@ -219,7 +219,7 @@ Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=32 repost=1 reply=0 quote=2
+Engagement: like=33 repost=1 reply=0 quote=2
 
 --- 17/103 | post | 2026-12-16T20:55:49.744Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4stzz2kd72q
@@ -327,7 +327,7 @@ Steam buff.ly/2JP5nOh
 Link: https://buff.ly/Wu73XRj
 Link: https://buff.ly/2JP5nOh
 Image description: [no alt text supplied; image omitted]
-Engagement: like=23 repost=4 reply=2 quote=1
+Engagement: like=24 repost=4 reply=2 quote=1
 
 --- 26/103 | post | 2026-12-16T20:29:18.423Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ssklgx2s2k
@@ -377,7 +377,7 @@ Created: 2026-12-16T20:24:32.322Z
 The Wolf Among Us Remastered is $17.49 on Xbox buff.ly/r6Rw639
 Link: https://buff.ly/r6Rw639
 Image description: [no alt text supplied; image omitted]
-Engagement: like=15 repost=1 reply=0 quote=0
+Engagement: like=16 repost=2 reply=0 quote=0
 
 --- 30/103 | post | 2026-12-16T20:24:03.947Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ssb7kaf72s
@@ -419,7 +419,7 @@ Link: https://buff.ly/m3wkoN3
 Link: https://buff.ly/uaKmQ2v
 Link: https://buff.ly/Bjj4R0M
 Image description: [no alt text supplied; image omitted]
-Engagement: like=31 repost=6 reply=3 quote=3
+Engagement: like=32 repost=6 reply=3 quote=3
 
 --- 33/103 | post | 2026-12-16T20:18:51.760Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4srxvt27m2k
@@ -519,7 +519,7 @@ Humble Games Bundle: Choctopus Platformer Peril ($15 for all) buff.ly/6jCbwRc #a
 Link: https://buff.ly/6jCbwRc
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=72 repost=22 reply=3 quote=5
+Engagement: like=75 repost=22 reply=3 quote=5
 
 --- 42/103 | post | 2026-12-16T18:56:20.854Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4sneeb4af2k
@@ -546,7 +546,7 @@ Link: https://buff.ly/nxDeLBG
 Link: https://amzn.to/3U6k6tM
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=96 repost=19 reply=3 quote=1
+Engagement: like=98 repost=19 reply=3 quote=1
 
 --- 44/103 | post | 2026-12-16T18:29:47.597Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4sluut3so26
@@ -582,7 +582,7 @@ Created: 2026-12-16T18:10:08.701Z
 Link: https://www.bungie.net/7/en/News/Article/marathon_free_starter_edition_announcement
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=413 repost=74 reply=26 quote=96
+Engagement: like=419 repost=74 reply=26 quote=98
 
 --- 47/103 | post | 2026-12-16T18:04:12.169Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4skh4jgb623
@@ -657,7 +657,7 @@ SEGA sale on GOG buff.ly/0MqicOe #ad
 Link: https://buff.ly/0MqicOe
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=20 repost=2 reply=0 quote=1
+Engagement: like=21 repost=2 reply=0 quote=1
 
 --- 53/103 | post | 2026-12-16T17:27:46.067Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4sifxou7f2x
@@ -677,7 +677,7 @@ Created: 2026-12-16T17:12:30.656Z
 Gunvolt Chronicles: Luminous Avenger iX 1+2 Dual Collection Nintendo Switch 2 Edition is $26.24 on US eShop buff.ly/cAPN8ev
 Link: https://buff.ly/cAPN8ev
 Image description: [no alt text supplied; image omitted]
-Engagement: like=19 repost=3 reply=0 quote=0
+Engagement: like=20 repost=3 reply=0 quote=0
 
 --- 55/103 | post | 2026-12-16T17:11:39.969Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4shj6dy762k
@@ -751,7 +751,7 @@ Created: 2026-12-16T16:32:42.813Z
 Nintendo Switch Online Family Membership 12 Month Code is $31.49 on Newegg w/ code EMCF3549 buff.ly/jqwPzbf #ad
 Link: https://buff.ly/jqwPzbf
 Image description: [no alt text supplied; image omitted]
-Engagement: like=35 repost=4 reply=2 quote=0
+Engagement: like=36 repost=4 reply=2 quote=0
 
 --- 61/103 | repost | 2026-12-16T16:17:37.751Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4rbyzolr32z#repost:2026-12-16T16:17:37.751Z
@@ -761,7 +761,7 @@ Created: 2026-12-16T06:00:29.758Z
 Grand Theft Auto V (PS5) is $9.99 on Best Buy DOTD buff.ly/SZwCvfV #ad
 Link: https://buff.ly/SZwCvfV
 Image description: [no alt text supplied; image omitted]
-Engagement: like=45 repost=3 reply=4 quote=5
+Engagement: like=46 repost=3 reply=4 quote=5
 
 --- 62/103 | post | 2026-12-16T16:17:26.501Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4sei7lx3o2d
@@ -781,7 +781,7 @@ Created: 2026-12-16T16:08:28.090Z
 Slowly Sliding Ducks (Steam) free giveaway begins on Lenovo in ~50 minutes (9 AM PT). Waiting room is open (click link before 9 AM PT for a greater chance in receiving a code) buff.ly/89klDG5
 Link: https://buff.ly/89klDG5
 Image description: [no alt text supplied; image omitted]
-Engagement: like=20 repost=3 reply=0 quote=2
+Engagement: like=21 repost=3 reply=0 quote=2
 
 --- 64/103 | post | 2026-12-16T16:01:45.180Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4sdm5upss2a
@@ -791,7 +791,7 @@ Created: 2026-12-16T16:01:45.180Z
 Detroit: Become Human has sold 20 million units
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=206 repost=24 reply=26 quote=112
+Engagement: like=208 repost=24 reply=27 quote=115
 
 --- 65/103 | post | 2026-12-16T15:41:31.854Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4schyreso24
@@ -907,7 +907,7 @@ Link: https://buff.ly/dmBlbvS
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=22 repost=5 reply=2 quote=0
+Engagement: like=21 repost=5 reply=2 quote=0
 
 --- 74/103 | post | 2026-12-16T14:25:39.771Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4s6adkt7d2q
@@ -999,7 +999,7 @@ Created: 2026-12-16T14:13:12.672Z
 Link: https://variety.com/2026/gaming/news/electronic-arts-savvy-games-merger-andrew-wilson-ceo-1236976095/
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=135 repost=60 reply=46 quote=175
+Engagement: like=137 repost=60 reply=46 quote=175
 
 --- 81/103 | post | 2026-12-16T14:09:09.848Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4s5ctiqfz2z
@@ -1149,7 +1149,7 @@ Created: 2026-12-16T06:00:29.758Z
 Grand Theft Auto V (PS5) is $9.99 on Best Buy DOTD buff.ly/SZwCvfV #ad
 Link: https://buff.ly/SZwCvfV
 Image description: [no alt text supplied; image omitted]
-Engagement: like=45 repost=3 reply=4 quote=5
+Engagement: like=46 repost=3 reply=4 quote=5
 
 --- 94/103 | post | 2026-12-16T05:45:12.954Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4rb5pdpgq2d
@@ -1178,7 +1178,7 @@ Created: 2026-12-16T02:15:47.547Z
 Pragmata has sold more than 3 million units
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=1557 repost=304 reply=13 quote=58
+Engagement: like=1559 repost=304 reply=13 quote=58
 
 --- 96/103 | post | 2026-12-16T02:05:28.163Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4quurdyw522
@@ -1203,7 +1203,7 @@ Link: https://amzn.to/3Y7kIlB
 Link: https://buff.ly/VBde8Sq
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=49 repost=7 reply=1 quote=1
+Engagement: like=50 repost=7 reply=1 quote=1
 
 --- 98/103 | post | 2026-12-16T01:57:25.465Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4qugeyvv22f
