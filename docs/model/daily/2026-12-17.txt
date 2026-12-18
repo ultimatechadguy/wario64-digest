@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-17
-Updated: 2026-12-18T15:17:19.441117Z
+Updated: 2026-12-18T19:51:54.702884Z
 Timezone: America/Los_Angeles
 Count: 123
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -17,7 +17,7 @@ $14.99 Xbox buff.ly/3BkpwEt
 Link: https://buff.ly/61oM8mg
 Link: https://buff.ly/3BkpwEt
 Image description: [no alt text supplied; image omitted]
-Engagement: like=33 repost=7 reply=2 quote=3
+Engagement: like=34 repost=7 reply=2 quote=3
 
 --- 2/123 | post | 2026-12-17T23:42:58.267Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4vntsknj625
@@ -56,7 +56,7 @@ Quoted created: 2026-12-17T18:00:28.466Z
 Steam winter sale buff.ly/EiGgU2M
 Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
-Engagement: like=45 repost=9 reply=2 quote=0
+Engagement: like=46 repost=9 reply=2 quote=0
 
 --- 5/123 | repost | 2026-12-17T22:41:10.450Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4tsjqxe3y22#repost:2026-12-17T22:41:10.450Z
@@ -66,7 +66,7 @@ Created: 2026-12-17T06:01:30.379Z
 MARVEL Tōkon: Fighting Souls (PS5) is $29.99 on Best Buy DOTD buff.ly/9BUQ6OM #ad
 Link: https://buff.ly/9BUQ6OM
 Image description: [no alt text supplied; image omitted]
-Engagement: like=39 repost=3 reply=0 quote=0
+Engagement: like=40 repost=3 reply=0 quote=0
 
 --- 6/123 | post | 2026-12-17T22:34:46.598Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4vjzud6es2w
@@ -81,7 +81,7 @@ We only just got word, and we’re sharing it before we have a firm date because
 
 Right now we’re focused on supporting the mobile game before we go on break. Once we’re back from the holidays, we’ll work with Nintendo to push this update live to Switch 1 & 2 players as soon as we can. 
 Image description: [no alt text supplied; image omitted]
-Engagement: like=359 repost=52 reply=12 quote=29
+Engagement: like=364 repost=53 reply=12 quote=30
 
 --- 7/123 | post | 2026-12-17T22:17:40.145Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4vj3bgdts2w
@@ -123,7 +123,7 @@ Quoted created: 2026-12-17T18:00:28.466Z
 Steam winter sale buff.ly/EiGgU2M
 Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
-Engagement: like=29 repost=8 reply=0 quote=0
+Engagement: like=31 repost=8 reply=0 quote=0
 
 --- 9/123 | post | 2026-12-17T21:55:22.722Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4vhtfxdrc2w
@@ -209,7 +209,7 @@ Quoted created: 2026-12-17T18:00:28.466Z
 Steam winter sale buff.ly/EiGgU2M
 Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
-Engagement: like=98 repost=49 reply=2 quote=8
+Engagement: like=99 repost=49 reply=2 quote=8
 
 --- 15/123 | post | 2026-12-17T20:36:33.504Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4vdghwoje2z
@@ -402,7 +402,7 @@ Link: https://buff.ly/qyLnHl8
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=35 repost=9 reply=0 quote=1
+Engagement: like=36 repost=9 reply=0 quote=1
 
 --- 28/123 | post | 2026-12-17T19:00:21.852Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4v62hkdss2w
@@ -515,7 +515,7 @@ Quoted created: 2026-12-17T18:00:28.466Z
 Steam winter sale buff.ly/EiGgU2M
 Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
-Engagement: like=30 repost=4 reply=0 quote=0
+Engagement: like=29 repost=4 reply=0 quote=0
 
 --- 34/123 | post | 2026-12-17T18:31:31.482Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4v4gvdodk2w
@@ -649,7 +649,7 @@ Quoted created: 2026-12-17T18:00:28.466Z
 Steam winter sale buff.ly/EiGgU2M
 Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
-Engagement: like=26 repost=4 reply=0 quote=3
+Engagement: like=26 repost=4 reply=1 quote=3
 
 --- 42/123 | post | 2026-12-17T18:12:46.037Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4v3fdzry22w
@@ -718,7 +718,7 @@ Created: 2026-12-17T18:04:31.796Z
 Steam Awards finalists buff.ly/8GXVrur
 Link: https://buff.ly/8GXVrur
 Image description: [no alt text supplied; image omitted]
-Engagement: like=25 repost=3 reply=1 quote=22
+Engagement: like=26 repost=3 reply=2 quote=22
 
 --- 47/123 | post | 2026-12-17T18:02:47.816Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4v2tjn56a2a
@@ -738,7 +738,7 @@ Created: 2026-12-17T18:00:28.466Z
 Steam winter sale buff.ly/EiGgU2M
 Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
-Engagement: like=82 repost=39 reply=4 quote=46
+Engagement: like=83 repost=39 reply=4 quote=47
 
 --- 49/123 | post | 2026-12-17T17:43:33.293Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4uzr4iyj62c
@@ -868,7 +868,7 @@ Thanks for your support along the way.
 Praise Kaliber!
 Languages: es
 Image description: [no alt text supplied; image omitted]
-Engagement: like=239 repost=44 reply=5 quote=8
+Engagement: like=241 repost=44 reply=5 quote=8
 
 --- 59/123 | post | 2026-12-17T16:51:45.361Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4uwuikils2r
@@ -920,7 +920,7 @@ GMG XP Signup buff.ly/plC26zr
 Link: https://buff.ly/A5HSlH0
 Link: https://buff.ly/plC26zr
 Image description: [no alt text supplied; image omitted]
-Engagement: like=28 repost=6 reply=1 quote=1
+Engagement: like=29 repost=6 reply=1 quote=1
 
 --- 63/123 | post | 2026-12-17T16:25:39.555Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4uvftazps26
@@ -1048,7 +1048,7 @@ Created: 2026-12-17T15:49:07.019Z
 9 Years of Shadows (Switch EU Import) Standard/Collector's Edition up for preorder at VGP ($45/$76 US Dollars) buff.ly/PryO3JL #ad
 Link: https://buff.ly/PryO3JL
 Image description: [no alt text supplied; image omitted]
-Engagement: like=17 repost=0 reply=0 quote=0
+Engagement: like=18 repost=0 reply=0 quote=0
 
 --- 74/123 | post | 2026-12-17T15:41:06.874Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4usw6g5242d
@@ -1184,7 +1184,7 @@ Link: https://buff.ly/ebAJPZc
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=47 repost=5 reply=1 quote=2
+Engagement: like=48 repost=6 reply=1 quote=2
 
 --- 85/123 | post | 2026-12-17T15:06:21.070Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4uqxzae4u2d
@@ -1252,7 +1252,7 @@ ArtPlay Presents - Episode 1 - Bloodstained: The Scarlet Engagement - Story and 
 Link: https://www.youtube.com/watch?v=1fdSk6uOTVw
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=142 repost=36 reply=4 quote=3
+Engagement: like=143 repost=36 reply=4 quote=4
 
 --- 90/123 | post | 2026-12-17T14:14:19.892Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4uo2ymubk2g
@@ -1304,7 +1304,7 @@ Link: https://store.playstation.com/en-us/product/JP0177-PPSA41114_00-DEMO000000
 Link: https://www.xbox.com/en-us/games/store/stranger-than-heaven-prologue-demo/9mt8c1gjksp0
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=86 repost=21 reply=8 quote=25
+Engagement: like=86 repost=20 reply=8 quote=25
 
 --- 93/123 | post | 2026-12-17T14:00:48.022Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4uncsep7s2k
@@ -1333,7 +1333,7 @@ Steam buff.ly/hJGT5QU
 Link: https://buff.ly/LPdbdFy
 Link: https://buff.ly/hJGT5QU
 Image description: [no alt text supplied; image omitted]
-Engagement: like=706 repost=98 reply=14 quote=23
+Engagement: like=707 repost=98 reply=14 quote=23
 
 --- 95/123 | post | 2026-12-17T13:47:16.214Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4umkm6kv522
@@ -1507,7 +1507,7 @@ Created: 2026-12-17T06:01:30.379Z
 MARVEL Tōkon: Fighting Souls (PS5) is $29.99 on Best Buy DOTD buff.ly/9BUQ6OM #ad
 Link: https://buff.ly/9BUQ6OM
 Image description: [no alt text supplied; image omitted]
-Engagement: like=39 repost=3 reply=0 quote=0
+Engagement: like=40 repost=3 reply=0 quote=0
 
 --- 110/123 | post | 2026-12-17T06:00:52.120Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4tsimi4py2t
@@ -1528,7 +1528,7 @@ The Legend of Heroes: Trails in the Sky the 3rd and The Legend of Heroes: Trails
 Link: https://www.gematsu.com/2026/12/the-legend-of-heroes-trails-in-the-sky-the-3rd-and-the-legend-of-heroes-trails-from-zero-remakes-announced
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=373 repost=111 reply=12 quote=102
+Engagement: like=375 repost=111 reply=12 quote=102
 
 --- 112/123 | post | 2026-12-17T05:10:43.518Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4tpoxafm72b
