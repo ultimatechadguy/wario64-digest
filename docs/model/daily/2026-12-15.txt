@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-15
-Updated: 2026-12-18T08:29:50.515303Z
+Updated: 2026-12-18T15:17:19.441117Z
 Timezone: America/Los_Angeles
 Count: 61
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -31,7 +31,7 @@ Link: https://store.steampowered.com/replay
 Link: https://steamcommunity.com/games/593110/announcements/detail/685272339021037993
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=211 repost=33 reply=9 quote=12
+Engagement: like=212 repost=33 reply=10 quote=12
 
 --- 3/61 | post | 2026-12-15T22:33:07.116Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4qiz2k5te2d
@@ -443,7 +443,7 @@ Created: 2026-12-15T13:53:27.164Z
 Metroid Ravenous Direct announced for January 7th - 6 AM PT (approx 15 minutes long)
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=732 repost=178 reply=19 quote=97
+Engagement: like=732 repost=177 reply=19 quote=97
 
 --- 38/61 | post | 2026-12-15T13:52:19.897Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4plvsuapc2f
