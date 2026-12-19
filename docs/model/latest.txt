@@ -1,5 +1,5 @@
 Wario64 latest completed digest 2026-12-18
-Updated: 2026-12-19T02:22:50.110889Z
+Updated: 2026-12-19T08:30:32.037047Z
 Timezone: America/Los_Angeles
 Count: 107
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -22,7 +22,7 @@ Quoted created: 2026-12-17T18:00:28.466Z
 Steam winter sale buff.ly/EiGgU2M
 Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
-Engagement: like=33 repost=7 reply=0 quote=0
+Engagement: like=45 repost=9 reply=0 quote=0
 
 --- 2/107 | post | 2026-12-18T23:11:26.274Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4y4kdkphs25
@@ -35,7 +35,7 @@ Link: https://amzn.to/4u6G0OU
 Link: https://buff.ly/u3VaNtP
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=49 repost=3 reply=1 quote=4
+Engagement: like=55 repost=3 reply=1 quote=5
 
 --- 3/107 | repost | 2026-12-18T23:10:27.052Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xe5hancv2d#repost:2026-12-18T23:10:27.052Z
@@ -51,7 +51,7 @@ Link: https://link.amazon/B0761dEie
 Link: https://buff.ly/sSLkgWe
 Link: https://buff.ly/VCK5kNj
 Image description: [no alt text supplied; image omitted]
-Engagement: like=30 repost=2 reply=0 quote=0
+Engagement: like=31 repost=2 reply=0 quote=0
 
 --- 4/107 | post | 2026-12-18T23:07:03.043Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4y4cinbr72z
@@ -74,7 +74,7 @@ Link: https://amzn.to/3XP334P
 Link: https://buff.ly/ruKSf8m
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=22 repost=3 reply=0 quote=0
+Engagement: like=23 repost=3 reply=0 quote=0
 
 --- 6/107 | post | 2026-12-18T22:43:53.934Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4y2z3rb7k25
@@ -93,7 +93,7 @@ Quoted created: 2026-12-17T18:00:28.466Z
 Steam winter sale buff.ly/EiGgU2M
 Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
-Engagement: like=88 repost=39 reply=0 quote=7
+Engagement: like=110 repost=46 reply=0 quote=11
 
 --- 7/107 | post | 2026-12-18T22:24:02.828Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xzvlugh22m
@@ -104,7 +104,7 @@ Numskull Quarter Arcades Burger Time Collector's Edition Mini Arcade - Retro 1/4
 Link: https://buff.ly/mP1FHZf
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=17 repost=0 reply=1 quote=1
+Engagement: like=18 repost=0 reply=1 quote=1
 
 --- 8/107 | post | 2026-12-18T22:13:24.681Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xzclaue225
@@ -121,7 +121,7 @@ Quoted created: 2026-12-17T18:00:28.466Z
 Steam winter sale buff.ly/EiGgU2M
 Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
-Engagement: like=33 repost=9 reply=0 quote=1
+Engagement: like=36 repost=10 reply=0 quote=2
 
 --- 9/107 | post | 2026-12-18T21:59:24.399Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xyjk2twz2r
@@ -131,7 +131,7 @@ Created: 2026-12-18T21:59:24.399Z
 GLORIOUS GMMK 3 HE 100% Keyboard (Black) - 8K Polling Rate, Hall Effect Fox Switches is $103.99 on Woot w/ code PCGAMING buff.ly/AAs7jzs #ad
 Link: https://buff.ly/AAs7jzs
 Image description: [no alt text supplied; image omitted]
-Engagement: like=9 repost=0 reply=0 quote=0
+Engagement: like=10 repost=0 reply=0 quote=0
 
 --- 10/107 | post | 2026-12-18T21:52:53.988Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xy5voye52p
@@ -181,7 +181,7 @@ Quoted created: 2026-12-17T18:00:28.466Z
 Steam winter sale buff.ly/EiGgU2M
 Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
-Engagement: like=27 repost=2 reply=0 quote=1
+Engagement: like=28 repost=2 reply=0 quote=1
 
 --- 13/107 | repost | 2026-12-18T21:34:40.652Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4wcxlr3tb2i#repost:2026-12-18T21:34:40.652Z
@@ -202,7 +202,7 @@ they both have digital code
 Languages: en
 Reply root: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4x5claxe225
 Reply parent: https://bsky.app/profile/did:plc:7ik5umsnvkxl2rki4c5sumhm/post/3n4xvugpijc2w
-Engagement: like=0 repost=0 reply=1 quote=0
+Engagement: like=1 repost=0 reply=1 quote=0
 
 --- 15/107 | post | 2026-12-18T21:19:20.767Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xwbvnea62z
@@ -228,7 +228,7 @@ Link: https://buff.ly/f1KNJpG
 Link: https://buff.ly/ijVsU5h
 Link: https://buff.ly/3YoIFCq
 Image description: [no alt text supplied; image omitted]
-Engagement: like=28 repost=0 reply=0 quote=0
+Engagement: like=29 repost=0 reply=0 quote=0
 
 --- 17/107 | repost | 2026-12-18T21:11:28.048Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xhfvwbok25#repost:2026-12-18T21:11:28.048Z
@@ -239,7 +239,7 @@ Vampire Party (from poncle) is free to own on Steam (offer ends Dec 20) buff.ly/
 Link: https://buff.ly/qiZ7RT5
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=397 repost=164 reply=6 quote=31
+Engagement: like=417 repost=167 reply=6 quote=35
 
 --- 18/107 | post | 2026-12-18T20:50:05.673Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xunlwz2v2i
@@ -249,7 +249,7 @@ Created: 2026-12-18T20:50:05.673Z
 Command & Conquer Remastered Collection is $1.99 on Steam buff.ly/tyUycIh
 Link: https://buff.ly/tyUycIh
 Image description: [no alt text supplied; image omitted]
-Engagement: like=57 repost=14 reply=1 quote=5
+Engagement: like=60 repost=14 reply=1 quote=5
 
 --- 19/107 | post | 2026-12-18T20:39:03.394Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xtzue64s2z
@@ -259,7 +259,7 @@ Created: 2026-12-18T20:39:03.394Z
 MEGATON MUSASHI W: WIRED is $24.99 on Steam buff.ly/6ZDZL5v
 Link: https://buff.ly/6ZDZL5v
 Image description: [no alt text supplied; image omitted]
-Engagement: like=32 repost=2 reply=3 quote=0
+Engagement: like=35 repost=2 reply=3 quote=0
 
 --- 20/107 | post | 2026-12-18T20:33:05.147Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xtp6lb6k25
@@ -276,7 +276,7 @@ Link: https://amzn.to/4ANgZuC
 Link: https://buff.ly/WLvIL63
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=52 repost=8 reply=1 quote=6
+Engagement: like=55 repost=9 reply=1 quote=6
 
 --- 21/107 | post | 2026-12-18T20:28:01.769Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xtg5ep622n
@@ -286,7 +286,7 @@ Created: 2026-12-18T20:28:01.769Z
 Final Fantasy - Bird Attack t-shirt (by Pop Culture Wizard) is $24 at The Yetee (today only) buff.ly/hmZYWXQ #ad
 Link: https://buff.ly/hmZYWXQ
 Image description: [no alt text supplied; image omitted]
-Engagement: like=95 repost=25 reply=0 quote=2
+Engagement: like=105 repost=25 reply=0 quote=2
 
 --- 22/107 | post | 2026-12-18T20:10:21.869Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xsgki6ob2i
@@ -312,7 +312,7 @@ Link: https://amzn.to/4zOa2Zb
 Link: https://buff.ly/1boGln8
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=25 repost=1 reply=0 quote=3
+Engagement: like=28 repost=1 reply=0 quote=3
 
 --- 24/107 | post | 2026-12-18T19:41:05.276Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xqs7e5il2z
@@ -326,7 +326,7 @@ Link: https://buff.ly/PJYzNW3
 Link: https://buff.ly/zM6FcbW
 Link: https://buff.ly/Oci5MG7
 Image description: [no alt text supplied; image omitted]
-Engagement: like=14 repost=0 reply=0 quote=0
+Engagement: like=15 repost=0 reply=0 quote=0
 
 --- 25/107 | post | 2026-12-18T19:38:36.606Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xqnrhfk225
@@ -347,7 +347,7 @@ Created: 2026-12-18T19:19:04.639Z
 Natsu-Mon: 20th Century Summer Kid is $13.99 on Steam buff.ly/jpGrCx3
 Link: https://buff.ly/jpGrCx3
 Image description: [no alt text supplied; image omitted]
-Engagement: like=46 repost=6 reply=0 quote=1
+Engagement: like=52 repost=6 reply=0 quote=1
 
 --- 27/107 | post | 2026-12-18T19:07:44.896Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xowlnbjs2i
@@ -359,7 +359,7 @@ Deluxe $18.74 Xbox buff.ly/BajflDr
 Link: https://buff.ly/G6YO75G
 Link: https://buff.ly/BajflDr
 Image description: [no alt text supplied; image omitted]
-Engagement: like=46 repost=12 reply=1 quote=3
+Engagement: like=49 repost=12 reply=1 quote=3
 
 --- 28/107 | post | 2026-12-18T18:55:47.193Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xob76vhh2s
@@ -374,7 +374,7 @@ Xbox Disc to Digital eligible
 Link: https://buff.ly/OC918PW
 Link: https://buff.ly/B2wm2B6
 Image description: [no alt text supplied; image omitted]
-Engagement: like=15 repost=2 reply=0 quote=0
+Engagement: like=16 repost=2 reply=0 quote=0
 
 --- 29/107 | post | 2026-12-18T18:42:03.395Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xninkbhp2a
@@ -384,7 +384,7 @@ Created: 2026-12-18T18:42:03.395Z
 Beyond: Two Souls is $0.99 on Steam buff.ly/xX1Lqt8
 Link: https://buff.ly/xX1Lqt8
 Image description: [no alt text supplied; image omitted]
-Engagement: like=34 repost=4 reply=7 quote=5
+Engagement: like=35 repost=4 reply=7 quote=5
 
 --- 30/107 | post | 2026-12-18T18:39:16.748Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xndoms6o2i
@@ -404,7 +404,7 @@ Created: 2026-12-18T18:34:15.448Z
 FANTAVISION 202X is $8.99 on Steam buff.ly/FgvdLyC
 Link: https://buff.ly/FgvdLyC
 Image description: [no alt text supplied; image omitted]
-Engagement: like=21 repost=4 reply=0 quote=1
+Engagement: like=23 repost=4 reply=0 quote=1
 
 --- 32/107 | post | 2026-12-18T18:15:14.136Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xlyoqvjr2a
@@ -433,7 +433,7 @@ Quoted created: 2026-12-17T18:00:28.466Z
 Steam winter sale buff.ly/EiGgU2M
 Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
-Engagement: like=34 repost=3 reply=0 quote=4
+Engagement: like=35 repost=3 reply=0 quote=4
 
 --- 34/107 | post | 2026-12-18T18:06:08.472Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xligex7n2d
@@ -476,7 +476,7 @@ Created: 2026-12-18T17:41:07.991Z
 Final Fantasy - Black Mage Tactics t-shirt (by Tee Twist) is $24 at The Yetee (today only) buff.ly/hmZYWXQ #ad
 Link: https://buff.ly/hmZYWXQ
 Image description: [no alt text supplied; image omitted]
-Engagement: like=99 repost=13 reply=0 quote=1
+Engagement: like=100 repost=13 reply=0 quote=1
 
 --- 38/107 | post | 2026-12-18T17:40:12.598Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xk22nt5o2z
@@ -491,7 +491,7 @@ Link: https://buff.ly/WTKmCcz
 Link: https://buff.ly/O8ejYnK
 Link: https://buff.ly/JTp9CSf
 Image description: [no alt text supplied; image omitted]
-Engagement: like=31 repost=12 reply=0 quote=4
+Engagement: like=33 repost=12 reply=0 quote=4
 
 --- 39/107 | post | 2026-12-18T16:58:56.188Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xhqav37d2n
@@ -515,7 +515,7 @@ Vampire Party (from poncle) is free to own on Steam (offer ends Dec 20) buff.ly/
 Link: https://buff.ly/qiZ7RT5
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=397 repost=164 reply=6 quote=31
+Engagement: like=417 repost=167 reply=6 quote=35
 
 --- 41/107 | post | 2026-12-18T16:50:35.457Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xhbddx432n
@@ -526,7 +526,7 @@ Doki Doki Literature Club! Pop Up Parade Yuri/Natsuki up for preorder at BBTS ($
 Link: https://buff.ly/ivoWhDA
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=48 repost=5 reply=1 quote=0
+Engagement: like=51 repost=5 reply=1 quote=0
 
 --- 42/107 | post | 2026-12-18T16:39:48.242Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xgo23nmkez
@@ -543,7 +543,7 @@ Quoted created: 2026-12-18T15:56:35.262Z
 Link: https://link.amazon/B0hjhBNOp
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=47 repost=13 reply=14 quote=2
+Engagement: like=48 repost=13 reply=14 quote=2
 
 --- 43/107 | post | 2026-12-18T16:24:22.146Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xfsgyzck2z
@@ -558,7 +558,7 @@ Link: https://buff.ly/ihlav1q
 Link: https://buff.ly/8XbEXrh
 Link: https://buff.ly/uguvWpI
 Image description: [no alt text supplied; image omitted]
-Engagement: like=15 repost=2 reply=1 quote=0
+Engagement: like=16 repost=2 reply=1 quote=0
 
 --- 44/107 | post | 2026-12-18T16:13:53.940Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xf7psx3b2x
@@ -597,7 +597,7 @@ Created: 2026-12-18T16:06:19.928Z
 Grand Theft Auto VI Sports Trading Card Collection going up on IGN in ~55 minutes (9 AM PT) buff.ly/IofCbbW #ad
 Link: https://buff.ly/IofCbbW
 Image description: [no alt text supplied; image omitted]
-Engagement: like=16 repost=1 reply=10 quote=5
+Engagement: like=15 repost=1 reply=10 quote=5
 
 --- 48/107 | post | 2026-12-18T16:00:28.275Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xehpkvhw2s
@@ -607,7 +607,7 @@ Created: 2026-12-18T16:00:28.275Z
 PlateUp! is free on Epic Games Store for the next 24 hours. Another mystery title tomorrow buff.ly/RKcEC5B
 Link: https://buff.ly/RKcEC5B
 Image description: [no alt text supplied; image omitted]
-Engagement: like=34 repost=3 reply=2 quote=3
+Engagement: like=36 repost=4 reply=2 quote=3
 
 --- 49/107 | post | 2026-12-18T15:56:35.262Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xeara6lk25
@@ -634,7 +634,7 @@ Link: https://link.amazon/B0761dEie
 Link: https://buff.ly/sSLkgWe
 Link: https://buff.ly/VCK5kNj
 Image description: [no alt text supplied; image omitted]
-Engagement: like=30 repost=2 reply=0 quote=0
+Engagement: like=31 repost=2 reply=0 quote=0
 
 --- 51/107 | repost | 2026-12-18T15:38:41.949Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mct6yxy22e#repost:2026-12-18T15:38:41.949Z
@@ -673,7 +673,7 @@ Or check from member offers page: buff.ly/WgYdWJQ #ad
 Link: https://buff.ly/8cpBEXO
 Link: https://buff.ly/WgYdWJQ
 Image description: [no alt text supplied; image omitted]
-Engagement: like=60 repost=3 reply=23 quote=1
+Engagement: like=62 repost=3 reply=23 quote=1
 
 --- 54/107 | post | 2026-12-18T15:08:19.655Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xbkhuvsd2z
@@ -706,7 +706,7 @@ Link: https://buff.ly/LooZJOD
 Link: https://buff.ly/1WRfLPe
 Link: https://buff.ly/peBiHpr
 Image description: [no alt text supplied; image omitted]
-Engagement: like=77 repost=54 reply=0 quote=8
+Engagement: like=79 repost=54 reply=0 quote=8
 
 --- 56/107 | post | 2026-12-18T14:37:14.827Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4x7svgqsk2u
@@ -716,7 +716,7 @@ Created: 2026-12-18T14:37:14.827Z
 Holiday sale early access on US PS+ buff.ly/aq5HjLX
 Link: https://buff.ly/aq5HjLX
 Image description: [no alt text supplied; image omitted]
-Engagement: like=25 repost=1 reply=1 quote=1
+Engagement: like=26 repost=1 reply=1 quote=1
 
 --- 57/107 | post | 2026-12-18T14:35:59.084Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4x7qn4ktq2i
@@ -752,7 +752,7 @@ Created: 2026-12-18T14:29:27.276Z
 Psychonauts / Psychonauts 2 (PS4) reprints in-stock at VGP ($28 US Dollars each) buff.ly/AuA3Bwm #ad
 Link: https://buff.ly/AuA3Bwm
 Image description: [no alt text supplied; image omitted]
-Engagement: like=38 repost=2 reply=2 quote=2
+Engagement: like=40 repost=2 reply=2 quote=2
 
 --- 60/107 | post | 2026-12-18T14:14:17.232Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4x6jtkdos25
@@ -763,7 +763,7 @@ Created: 2026-12-18T14:14:17.232Z
 Link: https://ioi.dk/007firstlightgame/news/2026/007-first-light-sequel-announced
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=494 repost=83 reply=25 quote=90
+Engagement: like=499 repost=83 reply=25 quote=90
 
 --- 61/107 | post | 2026-12-18T14:06:27.321Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4x63tfsa225
@@ -776,7 +776,7 @@ www.youtube.com/watch?v=vCSX...
 Link: https://www.youtube.com/watch?v=vCSXGgZgC1g
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=886 repost=264 reply=18 quote=174
+Engagement: like=904 repost=270 reply=18 quote=175
 
 --- 62/107 | post | 2026-12-18T14:02:28.525Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4x5uprwca2c
@@ -789,7 +789,7 @@ Direct link to redeem on GOG (must be logged in) buff.ly/3NLY1O8
 Link: https://buff.ly/gHbfH7x
 Link: https://buff.ly/3NLY1O8
 Image description: [no alt text supplied; image omitted]
-Engagement: like=40 repost=12 reply=0 quote=0
+Engagement: like=42 repost=12 reply=0 quote=0
 
 --- 63/107 | post | 2026-12-18T14:01:23.639Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4x5srsapc25
@@ -803,7 +803,7 @@ Link: https://amzn.to/3WxUY48
 Link: https://buff.ly/6yAksIs
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=27 repost=6 reply=0 quote=2
+Engagement: like=28 repost=6 reply=0 quote=2
 
 --- 64/107 | post | 2026-12-18T14:00:52.858Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4x5rukl6a2d
@@ -835,7 +835,7 @@ Gladiator II [4K UHD + Blu-Ray + Digital] is $12.59 on Amazon amzn.to/4a3uiv7 #a
 Link: https://amzn.to/4a3uiv7
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=13 repost=0 reply=2 quote=2
+Engagement: like=14 repost=0 reply=2 quote=2
 
 --- 67/107 | post | 2026-12-18T13:53:42.260Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4x5ezs2cc25
@@ -846,7 +846,7 @@ Disney Epic Mickey: Rebrushed (PS4) is $16.99 on Amazon amzn.to/4D0JsP4 #ad
 Link: https://amzn.to/4D0JsP4
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=10 repost=0 reply=1 quote=0
+Engagement: like=11 repost=0 reply=1 quote=0
 
 --- 68/107 | post | 2026-12-18T13:52:19.913Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4x5claxe225
@@ -864,7 +864,7 @@ Link: https://buff.ly/jOAOEdp
 Link: https://buff.ly/zs1Kak2
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=13 repost=0 reply=4 quote=0
+Engagement: like=14 repost=0 reply=4 quote=0
 
 --- 69/107 | post | 2026-12-18T13:49:58.414Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4x56ehrtk2d
@@ -894,7 +894,7 @@ Link: https://buff.ly/yx7GbJV
 Link: https://buff.ly/TRHg8Sl
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=18 repost=1 reply=1 quote=0
+Engagement: like=19 repost=1 reply=1 quote=0
 
 --- 71/107 | post | 2026-12-18T13:46:22.418Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4x4xwd63225
@@ -929,7 +929,7 @@ Berserk Complete 1997 TV Series [Blu-ray] is $36.55 on Amazon amzn.to/3Yj9Svz #a
 Link: https://amzn.to/3Yj9Svz
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=58 repost=11 reply=0 quote=4
+Engagement: like=59 repost=11 reply=0 quote=4
 
 --- 74/107 | post | 2026-12-18T13:39:09.396Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4x4kzjd262d
@@ -958,7 +958,7 @@ Link: https://link.amazon/B0761dEie
 Link: https://buff.ly/sSLkgWe
 Link: https://buff.ly/ltqQan6
 Image description: [no alt text supplied; image omitted]
-Engagement: like=27 repost=2 reply=2 quote=2
+Engagement: like=28 repost=2 reply=2 quote=3
 
 --- 76/107 | post | 2026-12-18T13:36:01.124Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4x4ffwood2c
@@ -1027,7 +1027,7 @@ Or check from member offers page: buff.ly/WgYdWJQ #ad
 Link: https://buff.ly/8cpBEXO
 Link: https://buff.ly/WgYdWJQ
 Image description: [no alt text supplied; image omitted]
-Engagement: like=60 repost=3 reply=23 quote=1
+Engagement: like=62 repost=3 reply=23 quote=1
 
 --- 81/107 | post | 2026-12-18T06:45:36.688Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4wfhk4qrk2w
@@ -1073,7 +1073,7 @@ XBOX Wireless Gaming Headset | Forza Horizon 6 Limited Edition is $64.67 on Amaz
 Link: https://amzn.to/3VTuCt7
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=30 repost=1 reply=1 quote=1
+Engagement: like=29 repost=1 reply=1 quote=1
 
 --- 85/107 | post | 2026-12-18T06:11:16.139Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4wdk55cs42z
@@ -1116,7 +1116,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=13 repost=0 reply=0 quote=0
+Engagement: like=14 repost=0 reply=0 quote=0
 
 --- 89/107 | post | 2026-12-18T06:03:56.434Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4wd4zsfms2x
@@ -1194,7 +1194,7 @@ Created: 2026-12-18T02:42:38.432Z
 Retroid Pocket Flip 3 announced
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=144 repost=7 reply=12 quote=7
+Engagement: like=146 repost=7 reply=12 quote=7
 
 --- 96/107 | post | 2026-12-18T02:37:08.013Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4vxla3xws2x
@@ -1274,7 +1274,7 @@ LEGO Animal Crossing Timmy & Tommy's Fun Day Out is $44.99 on Amazon amzn.to/4eC
 Link: https://amzn.to/4eCxUqJ
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=52 repost=4 reply=0 quote=3
+Engagement: like=53 repost=4 reply=0 quote=3
 
 --- 101/107 | post | 2026-12-18T01:33:29.266Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4vtzgaxvc2w

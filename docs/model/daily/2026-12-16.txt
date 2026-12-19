@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-16
-Updated: 2026-12-19T02:22:50.110889Z
+Updated: 2026-12-19T08:30:32.037047Z
 Timezone: America/Los_Angeles
 Count: 103
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -1178,7 +1178,7 @@ Created: 2026-12-16T02:15:47.547Z
 Pragmata has sold more than 3 million units
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=1576 repost=306 reply=13 quote=59
+Engagement: like=1579 repost=306 reply=13 quote=59
 
 --- 96/103 | post | 2026-12-16T02:05:28.163Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4quurdyw522
