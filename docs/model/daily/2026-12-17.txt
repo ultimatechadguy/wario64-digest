@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-17
-Updated: 2026-12-20T10:59:36.334778Z
+Updated: 2026-12-20T16:04:38.994184Z
 Timezone: America/Los_Angeles
 Count: 123
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -697,7 +697,7 @@ Link: https://buff.ly/UTO6jwo
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=35 repost=9 reply=3 quote=6
+Engagement: like=35 repost=8 reply=3 quote=6
 
 --- 45/123 | post | 2026-12-17T18:04:45.508Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4v2wzr4h22w
@@ -943,7 +943,7 @@ French's Classic Yellow Mustard Packets, 500 count is $7.57 on Amazon ($4.54 wit
 Link: https://amzn.to/4fGWIOU
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=160 repost=41 reply=19 quote=30
+Engagement: like=161 repost=41 reply=19 quote=30
 
 --- 65/123 | post | 2026-12-17T16:16:23.124Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4uuvam43224
@@ -1252,7 +1252,7 @@ ArtPlay Presents - Episode 1 - Bloodstained: The Scarlet Engagement - Story and 
 Link: https://www.youtube.com/watch?v=1fdSk6uOTVw
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=143 repost=36 reply=4 quote=4
+Engagement: like=144 repost=37 reply=4 quote=4
 
 --- 90/123 | post | 2026-12-17T14:14:19.892Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4uo2ymubk2g
