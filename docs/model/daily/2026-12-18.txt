@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-18
-Updated: 2026-12-20T00:11:11.260583Z
+Updated: 2026-12-20T05:21:37.817860Z
 Timezone: America/Los_Angeles
 Count: 107
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -35,7 +35,7 @@ Link: https://amzn.to/4u6G0OU
 Link: https://buff.ly/u3VaNtP
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=59 repost=3 reply=1 quote=5
+Engagement: like=60 repost=3 reply=1 quote=6
 
 --- 3/107 | repost | 2026-12-18T23:10:27.052Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xe5hancv2d#repost:2026-12-18T23:10:27.052Z
@@ -93,7 +93,7 @@ Quoted created: 2026-12-17T18:00:28.466Z
 Steam winter sale buff.ly/EiGgU2M
 Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
-Engagement: like=126 repost=53 reply=0 quote=11
+Engagement: like=129 repost=54 reply=0 quote=11
 
 --- 7/107 | post | 2026-12-18T22:24:02.828Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xzvlugh22m
@@ -286,7 +286,7 @@ Created: 2026-12-18T20:28:01.769Z
 Final Fantasy - Bird Attack t-shirt (by Pop Culture Wizard) is $24 at The Yetee (today only) buff.ly/hmZYWXQ #ad
 Link: https://buff.ly/hmZYWXQ
 Image description: [no alt text supplied; image omitted]
-Engagement: like=112 repost=28 reply=0 quote=2
+Engagement: like=113 repost=28 reply=0 quote=2
 
 --- 22/107 | post | 2026-12-18T20:10:21.869Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xsgki6ob2i
@@ -347,7 +347,7 @@ Created: 2026-12-18T19:19:04.639Z
 Natsu-Mon: 20th Century Summer Kid is $13.99 on Steam buff.ly/jpGrCx3
 Link: https://buff.ly/jpGrCx3
 Image description: [no alt text supplied; image omitted]
-Engagement: like=55 repost=6 reply=0 quote=1
+Engagement: like=57 repost=7 reply=0 quote=1
 
 --- 27/107 | post | 2026-12-18T19:07:44.896Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xowlnbjs2i
@@ -543,7 +543,7 @@ Quoted created: 2026-12-18T15:56:35.262Z
 Link: https://link.amazon/B0hjhBNOp
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=50 repost=13 reply=14 quote=2
+Engagement: like=50 repost=13 reply=15 quote=2
 
 --- 43/107 | post | 2026-12-18T16:24:22.146Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xfsgyzck2z
@@ -776,7 +776,7 @@ www.youtube.com/watch?v=vCSX...
 Link: https://www.youtube.com/watch?v=vCSXGgZgC1g
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=915 repost=273 reply=18 quote=175
+Engagement: like=919 repost=277 reply=18 quote=177
 
 --- 62/107 | post | 2026-12-18T14:02:28.525Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4x5uprwca2c
@@ -803,7 +803,7 @@ Link: https://amzn.to/3WxUY48
 Link: https://buff.ly/6yAksIs
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=30 repost=5 reply=0 quote=2
+Engagement: like=29 repost=5 reply=0 quote=2
 
 --- 64/107 | post | 2026-12-18T14:00:52.858Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4x5rukl6a2d
@@ -929,7 +929,7 @@ Berserk Complete 1997 TV Series [Blu-ray] is $36.55 on Amazon amzn.to/3Yj9Svz #a
 Link: https://amzn.to/3Yj9Svz
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=60 repost=11 reply=0 quote=4
+Engagement: like=60 repost=10 reply=0 quote=4
 
 --- 74/107 | post | 2026-12-18T13:39:09.396Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4x4kzjd262d
@@ -1001,7 +1001,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=70 repost=7 reply=1 quote=4
+Engagement: like=71 repost=8 reply=1 quote=4
 
 --- 79/107 | post | 2026-12-18T08:02:45.009Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4wjrhzrls2w
@@ -1228,7 +1228,7 @@ Link: https://buff.ly/RT4mClT
 Link: https://link.amazon/B0dfbj0yj
 Link: https://buff.ly/3lt7TTR
 Image description: [no alt text supplied; image omitted]
-Engagement: like=145 repost=61 reply=5 quote=15
+Engagement: like=145 repost=60 reply=5 quote=15
 
 --- 97/107 | post | 2026-12-18T02:06:05.541Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4vvtq3pmj2s
