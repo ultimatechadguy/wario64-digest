@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-17
-Updated: 2026-12-20T05:21:37.817860Z
+Updated: 2026-12-20T10:59:36.334778Z
 Timezone: America/Los_Angeles
 Count: 123
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -39,7 +39,7 @@ Train Simulator Classic - The Holiday Express is free to own on Steam (offer end
 "PLEASE NOTE: Train Simulator is not required to play this game"
 Link: https://buff.ly/ILAQrEl
 Image description: [no alt text supplied; image omitted]
-Engagement: like=50 repost=10 reply=2 quote=1
+Engagement: like=51 repost=11 reply=2 quote=1
 
 --- 4/123 | post | 2026-12-17T22:58:17.162Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4vldvk4dc2w
@@ -615,7 +615,7 @@ Quoted created: 2026-12-17T18:00:28.466Z
 Steam winter sale buff.ly/EiGgU2M
 Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
-Engagement: like=77 repost=33 reply=0 quote=4
+Engagement: like=78 repost=33 reply=0 quote=4
 
 --- 40/123 | post | 2026-12-17T18:15:28.171Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4v3k6nm2k2w
@@ -1184,7 +1184,7 @@ Link: https://buff.ly/ebAJPZc
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=49 repost=7 reply=1 quote=2
+Engagement: like=49 repost=6 reply=1 quote=2
 
 --- 85/123 | post | 2026-12-17T15:06:21.070Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4uqxzae4u2d
