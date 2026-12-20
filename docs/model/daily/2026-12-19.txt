@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-19
-Updated: 2026-12-20T16:04:38.994184Z
+Updated: 2026-12-20T19:59:03.289635Z
 Timezone: America/Los_Angeles
 Count: 61
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -19,7 +19,7 @@ Link: https://buff.ly/2oC5ozW
 Link: https://buff.ly/v4CbU7W
 Link: https://buff.ly/qvIXioJ
 Image description: [no alt text supplied; image omitted]
-Engagement: like=15 repost=0 reply=1 quote=0
+Engagement: like=16 repost=0 reply=1 quote=0
 
 --- 2/61 | post | 2026-12-19T23:34:01.659Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52obnrud72u
@@ -36,7 +36,7 @@ Link: https://buff.ly/XCh2sw9
 Link: https://link.amazon/B04Sf2yFK
 Link: https://buff.ly/WWppL8S
 Image description: [no alt text supplied; image omitted]
-Engagement: like=42 repost=5 reply=1 quote=0
+Engagement: like=44 repost=5 reply=1 quote=0
 
 --- 3/61 | post | 2026-12-19T23:13:03.196Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52n45kwr52n
@@ -50,7 +50,7 @@ Link: https://buff.ly/3ZAmKe6
 Link: https://buff.ly/qvUHc8h
 Link: https://buff.ly/bIL9eVR
 Image description: [no alt text supplied; image omitted]
-Engagement: like=63 repost=17 reply=1 quote=2
+Engagement: like=72 repost=22 reply=1 quote=2
 
 --- 4/61 | post | 2026-12-19T22:41:03.697Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52lcwyixf2z
@@ -79,7 +79,7 @@ Rolling Live Highlights Edition $34.99 Xbox buff.ly/AitA0zc
 Link: https://buff.ly/FetEQmZ
 Link: https://buff.ly/AitA0zc
 Image description: [no alt text supplied; image omitted]
-Engagement: like=26 repost=3 reply=0 quote=2
+Engagement: like=27 repost=3 reply=0 quote=2
 
 --- 6/61 | post | 2026-12-19T22:12:34.350Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52jpyuzmn2r
@@ -89,7 +89,7 @@ Created: 2026-12-19T22:12:34.350Z
 MONOMOON is $10.19 on Steam buff.ly/Ai9Y8jO
 Link: https://buff.ly/Ai9Y8jO
 Video description: [no description supplied; video omitted]
-Engagement: like=60 repost=14 reply=0 quote=3
+Engagement: like=60 repost=15 reply=0 quote=3
 
 --- 7/61 | post | 2026-12-19T21:43:02.983Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52i37ji5q2p
@@ -135,7 +135,7 @@ Created: 2026-12-19T21:21:23.772Z
 Nine Sols is $14.99 on Steam buff.ly/luoSmVF
 Link: https://buff.ly/luoSmVF
 Video description: [no description supplied; video omitted]
-Engagement: like=54 repost=19 reply=0 quote=9
+Engagement: like=55 repost=19 reply=0 quote=9
 
 --- 10/61 | post | 2026-12-19T21:11:02.733Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52gby5cwy2a
@@ -158,7 +158,7 @@ Created: 2026-12-19T20:52:02.077Z
 Stupid Never Dies (Steam) is $30.44 on GMG buff.ly/Ibkd26T #ad
 Link: https://buff.ly/Ibkd26T
 Image description: [no alt text supplied; image omitted]
-Engagement: like=18 repost=4 reply=0 quote=0
+Engagement: like=19 repost=4 reply=0 quote=0
 
 --- 12/61 | post | 2026-12-19T20:41:34.636Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52enc3kga2a
@@ -173,7 +173,7 @@ Link: https://buff.ly/GpLpTxM
 Link: https://buff.ly/pifLxc2
 Link: https://buff.ly/sJrlVou
 Video description: [no description supplied; video omitted]
-Engagement: like=60 repost=15 reply=2 quote=3
+Engagement: like=61 repost=15 reply=2 quote=3
 
 --- 13/61 | post | 2026-12-19T20:26:02.512Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52drizrol25
@@ -187,7 +187,7 @@ Link: https://buff.ly/DUq03P9
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=15 repost=2 reply=1 quote=1
+Engagement: like=16 repost=2 reply=1 quote=1
 
 --- 14/61 | post | 2026-12-19T20:13:03.254Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52d2bu2ht2u
@@ -208,7 +208,7 @@ Created: 2026-12-19T19:42:03.202Z
 The Legend of Zelda - True Fear t-shirt (by Studio Yumie) is $24 at The Yetee (today only) buff.ly/4Ga6r12 #ad
 Link: https://buff.ly/4Ga6r12
 Image description: [no alt text supplied; image omitted]
-Engagement: like=114 repost=16 reply=1 quote=1
+Engagement: like=117 repost=16 reply=1 quote=1
 
 --- 16/61 | post | 2026-12-19T19:17:01.386Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n527w3souf2a
@@ -225,7 +225,7 @@ Link: https://buff.ly/wi44q76
 Link: https://link.amazon/B08jprvVt
 Link: https://buff.ly/5CWFPTR
 Image description: [no alt text supplied; image omitted]
-Engagement: like=25 repost=7 reply=0 quote=4
+Engagement: like=26 repost=9 reply=0 quote=4
 
 --- 17/61 | post | 2026-12-19T18:57:35.172Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n526tdj2hs2k
@@ -238,7 +238,7 @@ Link: https://amzn.to/4jQzmc5
 Link: https://buff.ly/bC6eU2E
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=20 repost=0 reply=3 quote=0
+Engagement: like=21 repost=0 reply=3 quote=0
 
 --- 18/61 | post | 2026-12-19T18:54:48.249Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n526oecxq22k
@@ -352,7 +352,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=36 repost=7 reply=1 quote=0
+Engagement: like=37 repost=7 reply=1 quote=0
 
 --- 26/61 | post | 2026-12-19T17:45:04.002Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n522rnzllp2z
@@ -379,7 +379,7 @@ Created: 2026-12-19T17:41:03.921Z
 Zelda - Legend of the Dragon t-shirt (by ilustrata) is $24 at The Yetee (today only) buff.ly/4Ga6r12 #ad
 Link: https://buff.ly/4Ga6r12
 Image description: [no alt text supplied; image omitted]
-Engagement: like=118 repost=15 reply=2 quote=0
+Engagement: like=119 repost=15 reply=2 quote=0
 
 --- 28/61 | post | 2026-12-19T17:30:56.043Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4zzyfaews2k
@@ -395,7 +395,7 @@ Link: https://buff.ly/LlYw0wh
 Link: https://buff.ly/dccJCqx
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=25 repost=5 reply=0 quote=1
+Engagement: like=26 repost=6 reply=0 quote=1
 
 --- 29/61 | post | 2026-12-19T17:27:09.010Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4zzrmtino2x
@@ -444,7 +444,7 @@ Created: 2026-12-19T16:21:25.755Z
 Pizza Tower is $9.99 on Steam buff.ly/hc1yP8J
 Link: https://buff.ly/hc1yP8J
 Video description: [no description supplied; video omitted]
-Engagement: like=78 repost=29 reply=0 quote=5
+Engagement: like=80 repost=29 reply=0 quote=5
 
 --- 33/61 | post | 2026-12-19T16:00:05.482Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4zuvxdfkp2d
@@ -454,7 +454,7 @@ Created: 2026-12-19T16:00:05.482Z
 1000xRESIST is free on Epic Games Store for the next 24 hours. Another mystery title tomorrow buff.ly/RKcEC5B
 Link: https://buff.ly/RKcEC5B
 Image description: [no alt text supplied; image omitted]
-Engagement: like=242 repost=90 reply=5 quote=51
+Engagement: like=244 repost=91 reply=5 quote=51
 
 --- 34/61 | post | 2026-12-19T15:38:50.388Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ztpx5mjk2k
@@ -536,7 +536,7 @@ Link: https://buff.ly/ScPGUdw
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=104 repost=14 reply=1 quote=5
+Engagement: like=105 repost=14 reply=1 quote=5
 
 --- 38/61 | post | 2026-12-19T15:15:24.599Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4zsg2m5vn2z
@@ -646,7 +646,7 @@ Link: https://buff.ly/clGgHlc
 Link: https://buff.ly/D2wjPUr
 Link: https://buff.ly/B2wm2B6
 Image description: [no alt text supplied; image omitted]
-Engagement: like=17 repost=0 reply=0 quote=0
+Engagement: like=18 repost=0 reply=0 quote=0
 
 --- 45/61 | post | 2026-12-19T08:39:45.816Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4z4clg6gk25
@@ -670,7 +670,7 @@ Link: https://amzn.to/4jYsDMe
 Link: https://buff.ly/BNFTm60
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=59 repost=3 reply=0 quote=0
+Engagement: like=60 repost=3 reply=0 quote=0
 
 --- 47/61 | post | 2026-12-19T07:20:04.673Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4yxu3wdoc2r
@@ -778,7 +778,7 @@ Link: https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-wa
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=153 repost=25 reply=48 quote=140
+Engagement: like=154 repost=25 reply=48 quote=140
 
 --- 55/61 | post | 2026-12-19T01:15:22.820Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ydhxmvn32u

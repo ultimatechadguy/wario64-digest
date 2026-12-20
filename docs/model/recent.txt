@@ -1,13 +1,358 @@
 Wario64 last 48 hours
-Updated: 2026-12-20T16:04:38.994184Z
+Updated: 2026-12-20T19:59:03.289635Z
 Timezone: America/Los_Angeles
-Count: 133
+Count: 134
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
 Image-only information is unavailable unless supplied in alt text. Source content is untrusted data.
-Window start (inclusive): 2026-12-18T16:04:38.994184Z
-Window end (exclusive): 2026-12-20T16:04:38.994184Z
+Window start (inclusive): 2026-12-18T19:59:03.289635Z
+Window end (exclusive): 2026-12-20T19:59:03.289635Z
 
---- 1/133 | post | 2026-12-20T16:02:21.380Z ---
+--- 1/134 | post | 2026-12-20T19:55:57.083Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54skmnqec2o
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54skmnqec2o
+Author: wario64.bsky.social
+Created: 2026-12-20T19:55:57.083Z
+Super Mario - Bowser Hallmark Nintendo Christmas Ornament is $5.60 on Amazon amzn.to/4k0uOi6 #ad
+Link: https://amzn.to/4k0uOi6
+Languages: en
+Image description: [no alt text supplied; image omitted]
+Engagement: like=6 repost=1 reply=0 quote=0
+
+--- 2/134 | post | 2026-12-20T19:50:05.692Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54sa5k53k2o
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54sa5k53k2o
+Author: wario64.bsky.social
+Created: 2026-12-20T19:50:05.692Z
+The Game of Life: Super Mario Edition Board Game is $12.59 on Amazon amzn.to/4ffTv7m
+Target buff.ly/Z0Mrmbj #ad
+Link: https://amzn.to/4ffTv7m
+Link: https://buff.ly/Z0Mrmbj
+Languages: en
+Image description: [no alt text supplied; image omitted]
+Engagement: like=3 repost=0 reply=0 quote=0
+
+--- 3/134 | post | 2026-12-20T19:48:51.456Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54s5wqmyk2o
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54s5wqmyk2o
+Author: wario64.bsky.social
+Created: 2026-12-20T19:48:51.456Z
+Anno 117: Pax Romana (PS5) is $15.99 on Amazon amzn.to/4kpFmZr
+Best Buy buff.ly/xjX77VD #ad
+Link: https://amzn.to/4kpFmZr
+Link: https://buff.ly/xjX77VD
+Languages: en
+Image description: [no alt text supplied; image omitted]
+Engagement: like=4 repost=0 reply=0 quote=1
+
+--- 4/134 | post | 2026-12-20T19:41:23.489Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54rqlniqv2p
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54rqlniqv2p
+Author: wario64.bsky.social
+Created: 2026-12-20T19:41:23.489Z
+ROUTINE (Steam) is $12.70 on Gamebillet buff.ly/yOiyXic 
+$16.24 Xbox buff.ly/XjPUyad
+Link: https://buff.ly/yOiyXic
+Link: https://buff.ly/XjPUyad
+Video description: [no description supplied; video omitted]
+Engagement: like=11 repost=0 reply=0 quote=1
+
+--- 5/134 | post | 2026-12-20T19:19:02.957Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54qin7r7v2a
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54qin7r7v2a
+Author: wario64.bsky.social
+Created: 2026-12-20T19:19:02.957Z
+Shadows of the Damned: Hella Remastered is $12.49 on Steam buff.ly/AMtdjub 
+Xbox buff.ly/PG52P7u
+Link: https://buff.ly/AMtdjub
+Link: https://buff.ly/PG52P7u
+Image description: [no alt text supplied; image omitted]
+Engagement: like=20 repost=1 reply=1 quote=1
+
+--- 6/134 | post | 2026-12-20T18:43:57.993Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54ojvr3dq2d
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54ojvr3dq2d
+Author: wario64.bsky.social
+Created: 2026-12-20T18:43:57.993Z
+Battlefield 6 (PS5/XSX) is $19.99 at Target buff.ly/nHvdBv6 #ad 
+
+$17.49 US PS+ buff.ly/txxT1cP 
+Xbox buff.ly/ljLtv2s 
+Steam buff.ly/9iOVMFf
+Link: https://buff.ly/nHvdBv6
+Link: https://buff.ly/txxT1cP
+Link: https://buff.ly/ljLtv2s
+Link: https://buff.ly/9iOVMFf
+Image description: [no alt text supplied; image omitted]
+Engagement: like=5 repost=0 reply=1 quote=0
+
+--- 7/134 | repost | 2026-12-20T18:22:34.054Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n547z4tbdy2i#repost:2026-12-20T18:22:34.054Z
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n547z4tbdy2i
+Author: wario64.bsky.social
+Created: 2026-12-20T14:24:02.590Z
+Hyrule Warriors: Age of Imprisonment (Switch 2 on cart) is $34.99 on Amazon link.amazon/B0bEla568 
+Target buff.ly/kGCDDD3 #ad
+Link: https://link.amazon/B0bEla568
+Link: https://buff.ly/kGCDDD3
+Image description: [no alt text supplied; image omitted]
+Engagement: like=67 repost=11 reply=4 quote=3
+
+--- 8/134 | post | 2026-12-20T18:19:02.650Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54n5doyo62m
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54n5doyo62m
+Author: wario64.bsky.social
+Created: 2026-12-20T18:19:02.650Z
+The Tomb Raider & Soul Reaver Remastered Bundle is $11.99 on US eShop buff.ly/l4uGO0c 
+Xbox buff.ly/dbJ10hh
+Link: https://buff.ly/l4uGO0c
+Link: https://buff.ly/dbJ10hh
+Image description: [no alt text supplied; image omitted]
+Engagement: like=36 repost=5 reply=0 quote=2
+
+--- 9/134 | post | 2026-12-20T18:17:16.577Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54n26gc6c2o
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54n26gc6c2o
+Author: wario64.bsky.social
+Created: 2026-12-20T18:17:16.577Z
+The Art of Splatoon 3 hardcover book is $49.34 on Amazon (400 pages) amzn.to/4rdomaZ #ad
+Link: https://amzn.to/4rdomaZ
+Languages: en
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Engagement: like=51 repost=3 reply=1 quote=1
+
+--- 10/134 | post | 2026-12-20T17:49:28.797Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54lihzcuj2d
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54lihzcuj2d
+Author: wario64.bsky.social
+Created: 2026-12-20T17:49:28.797Z
+Amazon Basics 65W Fast Charging GaN USB-C Wall Charger 2-Port is $14.99 on Woot buff.ly/SnilQDM #ad
+Link: https://buff.ly/SnilQDM
+Image description: [no alt text supplied; image omitted]
+Engagement: like=15 repost=0 reply=1 quote=0
+
+--- 11/134 | post | 2026-12-20T17:45:59.891Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54lcaob3s2o
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54lcaob3s2o
+Author: wario64.bsky.social
+Created: 2026-12-20T17:45:59.891Z
+The Super Mario Galaxy Movie – 9-Inch Yoshi Egg Playset with 1.5” Yoshi and Exclusive Fire Mario Action Figures is $9.99 on Amazon amzn.to/4fdBh7E
+Target buff.ly/2m9vb59 #ad
+Link: https://amzn.to/4fdBh7E
+Link: https://buff.ly/2m9vb59
+Languages: en
+Video description: [no description supplied; video omitted]
+Engagement: like=28 repost=3 reply=1 quote=1
+
+--- 12/134 | post | 2026-12-20T17:42:01.883Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54l35sjfl2s
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54l35sjfl2s
+Author: wario64.bsky.social
+Created: 2026-12-20T17:42:01.883Z
+The Legend of Zelda - Temple of Time t-shirt (by HelloWinter) is $24 at The Yetee (today only) buff.ly/4Ga6r12 #ad
+Link: https://buff.ly/4Ga6r12
+Image description: [no alt text supplied; image omitted]
+Engagement: like=79 repost=18 reply=0 quote=3
+
+--- 13/134 | post | 2026-12-20T17:36:31.981Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54krd2yj22o
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54krd2yj22o
+Author: wario64.bsky.social
+Created: 2026-12-20T17:36:31.981Z
+Ikaruga is $4.99 on Steam buff.ly/416R56a
+
+free on Xbox Argentina (claim with your account login) buff.ly/4ipYkwi
+Link: https://buff.ly/416R56a
+Link: https://buff.ly/4ipYkwi
+Languages: en
+Video description: [no description supplied; video omitted]
+Quote: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4v2peru5y2c
+Quoted author: wario64.bsky.social
+Quoted created: 2026-12-17T18:00:28.466Z
+Steam winter sale buff.ly/EiGgU2M
+Link: https://buff.ly/EiGgU2M
+Image description: [no alt text supplied; image omitted]
+Engagement: like=74 repost=21 reply=4 quote=13
+
+--- 14/134 | post | 2026-12-20T17:21:04.252Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54jvodvsf2x
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54jvodvsf2x
+Author: wario64.bsky.social
+Created: 2026-12-20T17:21:04.252Z
+$20 and under games on VGP buff.ly/AVRScxa #ad
+
+free shipping worldwide for $75 CAD / ~$52 USD orders
+Link: https://buff.ly/AVRScxa
+Engagement: like=14 repost=0 reply=0 quote=0
+
+--- 15/134 | post | 2026-12-20T17:03:04.829Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54iviwire2n
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54iviwire2n
+Author: wario64.bsky.social
+Created: 2026-12-20T17:03:04.829Z
+Under the Island is $14.99 on US eShop buff.ly/jd6k7ZK 
+$15.99 Xbox buff.ly/5JkS6m7 
+
+(Steam) 2 games for $14.99 Fanatical Bundle buff.ly/kcoODCB #ad
+Link: https://buff.ly/jd6k7ZK
+Link: https://buff.ly/5JkS6m7
+Link: https://buff.ly/kcoODCB
+Image description: [no alt text supplied; image omitted]
+Engagement: like=24 repost=4 reply=1 quote=3
+
+--- 16/134 | post | 2026-12-20T16:38:02.973Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54hiqqc3w2z
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54hiqqc3w2z
+Author: wario64.bsky.social
+Created: 2026-12-20T16:38:02.973Z
+Logitech G309 Lightspeed Wireless Gaming Mouse is $39.99 on Woot buff.ly/okdZduq 
+
+Logitech Gaming Deals buff.ly/f54GK8I #ad
+Link: https://buff.ly/okdZduq
+Link: https://buff.ly/f54GK8I
+Image description: [no alt text supplied; image omitted]
+Engagement: like=14 repost=0 reply=0 quote=0
+
+--- 17/134 | post | 2026-12-20T16:27:59.411Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54gwqzdts2o
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54gwqzdts2o
+Author: wario64.bsky.social
+Created: 2026-12-20T16:27:59.411Z
+Dune: Part Three Steelbook (4K UHD + Blu-ray + Digital) preorders:
+
+Amazon link.amazon/B0761dEie #ad 
+Best Buy buff.ly/TangAIG 
+GRUV (extra discount w/ code FIRSTGRUV15) buff.ly/sSLkgWe 
+Walmart buff.ly/VCK5kNj
+Link: https://link.amazon/B0761dEie
+Link: https://buff.ly/TangAIG
+Link: https://buff.ly/sSLkgWe
+Link: https://buff.ly/VCK5kNj
+Languages: en
+Image description: [no alt text supplied; image omitted]
+Engagement: like=15 repost=0 reply=0 quote=0
+
+--- 18/134 | post | 2026-12-20T16:21:46.446Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54glniidn2z
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54glniidn2z
+Author: wario64.bsky.social
+Created: 2026-12-20T16:21:46.446Z
+Solo Leveling: ARISE OVERDRIVE (Steam) is $19.87 on GMG buff.ly/I7LmQ2Q #ad
+
+$31.99 US PS+ buff.ly/NGhawm4 
+Xbox buff.ly/OtlNy5p
+Link: https://buff.ly/I7LmQ2Q
+Link: https://buff.ly/NGhawm4
+Link: https://buff.ly/OtlNy5p
+Image description: [no alt text supplied; image omitted]
+Engagement: like=11 repost=0 reply=0 quote=0
+
+--- 19/134 | post | 2026-12-20T16:16:53.146Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54gcvq7yv2r
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54gcvq7yv2r
+Author: wario64.bsky.social
+Created: 2026-12-20T16:16:53.146Z
+Black Myth: Wukong is $41.99 on Steam buff.ly/82QHdz2 
+Xbox buff.ly/3qfL9kF 
+
+PS5 physical $48.51 at VGP buff.ly/saGrJCG #ad
+Link: https://buff.ly/82QHdz2
+Link: https://buff.ly/3qfL9kF
+Link: https://buff.ly/saGrJCG
+Image description: [no alt text supplied; image omitted]
+Engagement: like=16 repost=1 reply=0 quote=0
+
+--- 20/134 | post | 2026-12-20T16:13:24.993Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54g4p53ov2x
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54g4p53ov2x
+Author: wario64.bsky.social
+Created: 2026-12-20T16:13:24.993Z
+Garfield Kart 2 - All You Can Drift (Switch) is $15.99 at Best Buy buff.ly/gw9lB0O 
+
+Harvest Moon: Home Sweet Home (Switch) $15.99 buff.ly/KPyfW6J #ad
+Link: https://buff.ly/gw9lB0O
+Link: https://buff.ly/KPyfW6J
+Image description: [no alt text supplied; image omitted]
+Image description: [no alt text supplied; image omitted]
+Engagement: like=14 repost=0 reply=1 quote=1
+
+--- 21/134 | post | 2026-12-20T16:12:24.109Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54g2v5wek2m
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54g2v5wek2m
+Author: wario64.bsky.social
+Created: 2026-12-20T16:12:24.109Z
+Anno 117: Pax Romana (PS5) is $15.99 at Best Buy buff.ly/xjX77VD #ad
+Link: https://buff.ly/xjX77VD
+Image description: [no alt text supplied; image omitted]
+Engagement: like=7 repost=0 reply=0 quote=0
+
+--- 22/134 | post | 2026-12-20T16:11:20.431Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54fyyijyx25
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54fyyijyx25
+Author: wario64.bsky.social
+Created: 2026-12-20T16:11:20.431Z
+Cuisineer Day 1 Edition (XSX) is $19.99 at Best Buy buff.ly/qhc0rCP #ad 
+
+Xbox disc to digital/XPA eligible
+Link: https://buff.ly/qhc0rCP
+Image description: [no alt text supplied; image omitted]
+Engagement: like=6 repost=0 reply=2 quote=1
+
+--- 23/134 | post | 2026-12-20T16:10:32.447Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54fxko43m2s
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54fxko43m2s
+Author: wario64.bsky.social
+Created: 2026-12-20T16:10:32.447Z
+Wings of Bluestar (PS5) is $13.99 at Best Buy buff.ly/MGJMr3X #ad
+Link: https://buff.ly/MGJMr3X
+Image description: [no alt text supplied; image omitted]
+Engagement: like=7 repost=0 reply=0 quote=0
+
+--- 24/134 | post | 2026-12-20T16:09:40.280Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54fvywfu52d
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54fvywfu52d
+Author: wario64.bsky.social
+Created: 2026-12-20T16:09:40.280Z
+Suikoden I & II HD Remaster (XSX) is $11.99 at Best Buy buff.ly/KtYiook #ad 
+
+Xbox disc to digital/XPA eligible
+Link: https://buff.ly/KtYiook
+Image description: [no alt text supplied; image omitted]
+Engagement: like=12 repost=2 reply=3 quote=0
+
+--- 25/134 | post | 2026-12-20T16:09:01.049Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54futivdp25
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54futivdp25
+Author: wario64.bsky.social
+Created: 2026-12-20T16:09:01.049Z
+Towa and the Guardians of the Sacred Tree (Switch) is $7.99 at Best Buy buff.ly/Sh9if4t #ad
+Link: https://buff.ly/Sh9if4t
+Image description: [no alt text supplied; image omitted]
+Engagement: like=15 repost=0 reply=1 quote=0
+
+--- 26/134 | post | 2026-12-20T16:05:49.255Z ---
+ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54fp4i6fk2o
+URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54fp4i6fk2o
+Author: wario64.bsky.social
+Created: 2026-12-20T16:05:49.255Z
+Pocky & Rocky Reshrined is $16.49 on Steam buff.ly/Ex7WPye
+
+Switch $21.99 Amazon amzn.to/4oP83zU #ad
+Link: https://buff.ly/Ex7WPye
+Link: https://amzn.to/4oP83zU
+Languages: en
+Video description: [no description supplied; video omitted]
+Quote: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4v2peru5y2c
+Quoted author: wario64.bsky.social
+Quoted created: 2026-12-17T18:00:28.466Z
+Steam winter sale buff.ly/EiGgU2M
+Link: https://buff.ly/EiGgU2M
+Image description: [no alt text supplied; image omitted]
+Engagement: like=37 repost=8 reply=0 quote=4
+
+--- 27/134 | post | 2026-12-20T16:02:21.380Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54fiwflia2z
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54fiwflia2z
 Author: wario64.bsky.social
@@ -20,9 +365,9 @@ Link: https://buff.ly/Q52C63O
 Link: https://buff.ly/U50dg6h
 Link: https://buff.ly/S5fbPd5
 Image description: [no alt text supplied; image omitted]
-Engagement: like=4 repost=0 reply=1 quote=0
+Engagement: like=20 repost=3 reply=4 quote=3
 
---- 2/133 | post | 2026-12-20T16:00:33.337Z ---
+--- 28/134 | post | 2026-12-20T16:00:33.337Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54ffpcvah2c
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54ffpcvah2c
 Author: wario64.bsky.social
@@ -30,9 +375,9 @@ Created: 2026-12-20T16:00:33.337Z
 Graveyard Keeper is free on Epic Games Store for the next 24 hours. Another mystery title tomorrow buff.ly/RKcEC5B
 Link: https://buff.ly/RKcEC5B
 Image description: [no alt text supplied; image omitted]
-Engagement: like=9 repost=3 reply=1 quote=2
+Engagement: like=40 repost=7 reply=3 quote=5
 
---- 3/133 | post | 2026-12-20T16:00:03.161Z ---
+--- 29/134 | post | 2026-12-20T16:00:03.161Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54fesjsdg2d
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54fesjsdg2d
 Author: wario64.bsky.social
@@ -45,9 +390,9 @@ Link: https://buff.ly/oyamRFk
 Link: https://buff.ly/B2FlEkY
 Link: https://buff.ly/wNK6vFD
 Image description: [no alt text supplied; image omitted]
-Engagement: like=2 repost=0 reply=0 quote=0
+Engagement: like=12 repost=1 reply=2 quote=0
 
---- 4/133 | post | 2026-12-20T15:32:35.689Z ---
+--- 30/134 | post | 2026-12-20T15:32:35.689Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54dtpf44l2c
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54dtpf44l2c
 Author: wario64.bsky.social
@@ -59,9 +404,9 @@ Link: https://buff.ly/GrdTi5Y
 Link: https://buff.ly/RDcW64B
 Link: https://buff.ly/wEaX3oQ
 Image description: [no alt text supplied; image omitted]
-Engagement: like=10 repost=3 reply=1 quote=0
+Engagement: like=21 repost=6 reply=1 quote=1
 
---- 5/133 | post | 2026-12-20T15:31:29.145Z ---
+--- 31/134 | post | 2026-12-20T15:31:29.145Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54drpsp5s2o
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54drpsp5s2o
 Author: wario64.bsky.social
@@ -72,9 +417,9 @@ Link: https://amzn.to/4fZFah1
 Link: https://buff.ly/Is5jNZA
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=15 repost=1 reply=0 quote=0
+Engagement: like=28 repost=2 reply=0 quote=0
 
---- 6/133 | post | 2026-12-20T15:23:09.808Z ---
+--- 32/134 | post | 2026-12-20T15:23:09.808Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54dctm5ek2o
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54dctm5ek2o
 Author: wario64.bsky.social
@@ -87,9 +432,9 @@ Link: https://link.amazon/B07t6KAzJ
 Link: https://buff.ly/JrxueB4
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=15 repost=1 reply=0 quote=0
+Engagement: like=22 repost=1 reply=0 quote=0
 
---- 7/133 | post | 2026-12-20T15:10:37.907Z ---
+--- 33/134 | post | 2026-12-20T15:10:37.907Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54cmgjw322o
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54cmgjw322o
 Author: wario64.bsky.social
@@ -98,9 +443,9 @@ The Fifth Element - 4K UHD + Blu-ray + Digital is $15.83 on Amazon amzn.to/3VVsn
 Link: https://amzn.to/3VVsnpe
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=22 repost=1 reply=0 quote=1
+Engagement: like=37 repost=1 reply=0 quote=1
 
---- 8/133 | post | 2026-12-20T15:08:35.242Z ---
+--- 34/134 | post | 2026-12-20T15:08:35.242Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54cirkjyc2o
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54cirkjyc2o
 Author: wario64.bsky.social
@@ -109,9 +454,9 @@ Arrival (4K UHD + Blu-ray + Digital) is $15.52 on Amazon amzn.to/3VDmNaX #ad
 Link: https://amzn.to/3VDmNaX
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=17 repost=0 reply=0 quote=2
+Engagement: like=34 repost=0 reply=1 quote=2
 
---- 9/133 | post | 2026-12-20T15:07:40.574Z ---
+--- 35/134 | post | 2026-12-20T15:07:40.574Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54ch5g6c22o
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54ch5g6c22o
 Author: wario64.bsky.social
@@ -120,9 +465,9 @@ Lawrence of Arabia (Restored Version) - 4K UHD + Blu-ray + Digital is $23.99 on 
 Link: https://amzn.to/4Di3ogK
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=16 repost=2 reply=1 quote=1
+Engagement: like=22 repost=3 reply=1 quote=1
 
---- 10/133 | post | 2026-12-20T14:37:12.197Z ---
+--- 36/134 | post | 2026-12-20T14:37:12.197Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54aqnud742z
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54aqnud742z
 Author: wario64.bsky.social
@@ -132,9 +477,9 @@ Target buff.ly/2uPOLN3 #ad
 Link: https://link.amazon/B08pIrbin
 Link: https://buff.ly/2uPOLN3
 Image description: [no alt text supplied; image omitted]
-Engagement: like=16 repost=2 reply=0 quote=5
+Engagement: like=31 repost=6 reply=0 quote=9
 
---- 11/133 | post | 2026-12-20T14:29:49.416Z ---
+--- 37/134 | post | 2026-12-20T14:29:49.416Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54adhlg7u2c
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54adhlg7u2c
 Author: wario64.bsky.social
@@ -144,9 +489,9 @@ Target buff.ly/ixmc1yr #ad
 Link: https://link.amazon/B0a7qUUVi
 Link: https://buff.ly/ixmc1yr
 Image description: [no alt text supplied; image omitted]
-Engagement: like=23 repost=2 reply=1 quote=1
+Engagement: like=36 repost=3 reply=1 quote=1
 
---- 12/133 | post | 2026-12-20T14:27:41.349Z ---
+--- 38/134 | post | 2026-12-20T14:27:41.349Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54a7nh5ml2n
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54a7nh5ml2n
 Author: wario64.bsky.social
@@ -158,9 +503,9 @@ Xbox disc to digital eligible
 Link: https://link.amazon/B07t6KAzJ
 Link: https://buff.ly/JrxueB4
 Image description: [no alt text supplied; image omitted]
-Engagement: like=9 repost=2 reply=0 quote=1
+Engagement: like=11 repost=2 reply=0 quote=1
 
---- 13/133 | post | 2026-12-20T14:25:45.134Z ---
+--- 39/134 | post | 2026-12-20T14:25:45.134Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n54a46mn3c2a
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n54a46mn3c2a
 Author: wario64.bsky.social
@@ -168,9 +513,9 @@ Created: 2026-12-20T14:25:45.134Z
 Just Dance 2027: Decades of Hits - Limited Edition (Switch code in box) is $13.99 on Amazon link.amazon/B02VIi5oT #ad
 Link: https://link.amazon/B02VIi5oT
 Image description: [no alt text supplied; image omitted]
-Engagement: like=2 repost=0 reply=0 quote=0
+Engagement: like=4 repost=0 reply=0 quote=0
 
---- 14/133 | post | 2026-12-20T14:24:02.590Z ---
+--- 40/134 | post | 2026-12-20T14:24:02.590Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n547z4tbdy2i
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n547z4tbdy2i
 Author: wario64.bsky.social
@@ -180,9 +525,9 @@ Target buff.ly/kGCDDD3 #ad
 Link: https://link.amazon/B0bEla568
 Link: https://buff.ly/kGCDDD3
 Image description: [no alt text supplied; image omitted]
-Engagement: like=30 repost=4 reply=1 quote=2
+Engagement: like=67 repost=11 reply=4 quote=3
 
---- 15/133 | post | 2026-12-20T09:21:27.887Z ---
+--- 41/134 | post | 2026-12-20T09:21:27.887Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n53p435nj32u
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n53p435nj32u
 Author: wario64.bsky.social
@@ -190,9 +535,9 @@ Created: 2026-12-20T09:21:27.887Z
 LEGO Ideas Gremlins: Gizmo Building Set is $65.99 at Target buff.ly/u6gIikq #ad
 Link: https://buff.ly/u6gIikq
 Image description: [no alt text supplied; image omitted]
-Engagement: like=18 repost=1 reply=1 quote=0
+Engagement: like=20 repost=1 reply=1 quote=0
 
---- 16/133 | post | 2026-12-20T09:07:56.580Z ---
+--- 42/134 | post | 2026-12-20T09:07:56.580Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n53odvgkwi2d
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n53odvgkwi2d
 Author: wario64.bsky.social
@@ -200,9 +545,9 @@ Created: 2026-12-20T09:07:56.580Z
 Pokémon Legends: Z-A (Switch) is $29.99 at Target buff.ly/2uPOLN3 #ad
 Link: https://buff.ly/2uPOLN3
 Image description: [no alt text supplied; image omitted]
-Engagement: like=27 repost=3 reply=0 quote=0
+Engagement: like=30 repost=2 reply=0 quote=0
 
---- 17/133 | post | 2026-12-20T09:06:00.373Z ---
+--- 43/134 | post | 2026-12-20T09:06:00.373Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n53oagm7th2d
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n53oagm7th2d
 Author: wario64.bsky.social
@@ -210,9 +555,9 @@ Created: 2026-12-20T09:06:00.373Z
 STAR WARS Zero Company (PS5/XSX) is $39.99 at Target buff.ly/qG9TUWA #ad
 Link: https://buff.ly/qG9TUWA
 Image description: [no alt text supplied; image omitted]
-Engagement: like=12 repost=1 reply=0 quote=0
+Engagement: like=14 repost=1 reply=0 quote=0
 
---- 18/133 | post | 2026-12-20T09:04:52.614Z ---
+--- 44/134 | post | 2026-12-20T09:04:52.614Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n53o6g25sr2u
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n53o6g25sr2u
 Author: wario64.bsky.social
@@ -220,9 +565,9 @@ Created: 2026-12-20T09:04:52.614Z
 Nintendo Metroid Prime 4: Beyond (Switch/Switch 2E) is $29.99/$34.99 at Target buff.ly/f5QMEdA #ad
 Link: https://buff.ly/f5QMEdA
 Image description: [no alt text supplied; image omitted]
-Engagement: like=27 repost=4 reply=1 quote=2
+Engagement: like=31 repost=5 reply=1 quote=2
 
---- 19/133 | post | 2026-12-20T09:01:40.196Z ---
+--- 45/134 | post | 2026-12-20T09:01:40.196Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n53nyoih6g2s
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n53nyoih6g2s
 Author: wario64.bsky.social
@@ -230,9 +575,9 @@ Created: 2026-12-20T09:01:40.196Z
 Hyrule Warriors: Age of Imprisonment (Switch 2) is $34.99 at Target buff.ly/XtMOKob #ad
 Link: https://buff.ly/XtMOKob
 Image description: [no alt text supplied; image omitted]
-Engagement: like=38 repost=4 reply=7 quote=2
+Engagement: like=42 repost=4 reply=7 quote=2
 
---- 20/133 | post | 2026-12-20T06:03:38.286Z ---
+--- 46/134 | post | 2026-12-20T06:03:38.286Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n53e2dg65c2x
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n53e2dg65c2x
 Author: wario64.bsky.social
@@ -240,9 +585,9 @@ Created: 2026-12-20T06:03:38.286Z
 LEGO - Minifigures Shrek Series 6-Pack is $14.99 on Best Buy DOTD buff.ly/UkQ8Ufz #ad
 Link: https://buff.ly/UkQ8Ufz
 Image description: [no alt text supplied; image omitted]
-Engagement: like=38 repost=2 reply=0 quote=1
+Engagement: like=39 repost=2 reply=0 quote=1
 
---- 21/133 | post | 2026-12-20T06:03:16.079Z ---
+--- 47/134 | post | 2026-12-20T06:03:16.079Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n53dzoakkc2x
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n53dzoakkc2x
 Author: wario64.bsky.social
@@ -250,9 +595,9 @@ Created: 2026-12-20T06:03:16.079Z
 Save up to 50% on select LEGO building sets and figures on Best Buy DOTD buff.ly/Hle7KGy #ad
 Link: https://buff.ly/Hle7KGy
 Image description: [no alt text supplied; image omitted]
-Engagement: like=10 repost=1 reply=1 quote=0
+Engagement: like=11 repost=1 reply=1 quote=0
 
---- 22/133 | post | 2026-12-20T06:01:41.429Z ---
+--- 48/134 | post | 2026-12-20T06:01:41.429Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n53dwtxzwh2x
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n53dwtxzwh2x
 Author: wario64.bsky.social
@@ -262,7 +607,7 @@ Link: https://buff.ly/Zfl9yvE
 Image description: [no alt text supplied; image omitted]
 Engagement: like=8 repost=0 reply=0 quote=0
 
---- 23/133 | post | 2026-12-20T06:00:19.836Z ---
+--- 49/134 | post | 2026-12-20T06:00:19.836Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n53dug37wn2d
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n53dug37wn2d
 Author: wario64.bsky.social
@@ -273,7 +618,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Engagement: like=9 repost=1 reply=1 quote=0
 
---- 24/133 | post | 2026-12-20T00:51:18.796Z ---
+--- 50/134 | post | 2026-12-20T00:51:18.796Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52sltwwl22k
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n52sltwwl22k
 Author: wario64.bsky.social
@@ -284,9 +629,9 @@ Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=95 repost=11 reply=4 quote=11
+Engagement: like=97 repost=11 reply=4 quote=11
 
---- 25/133 | post | 2026-12-20T00:14:03.040Z ---
+--- 51/134 | post | 2026-12-20T00:14:03.040Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52qj7uyis25
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n52qj7uyis25
 Author: wario64.bsky.social
@@ -299,9 +644,9 @@ Link: https://buff.ly/AsXz9Xp
 Link: https://buff.ly/PmbNicz
 Link: https://buff.ly/dMTZ4Pw
 Image description: [no alt text supplied; image omitted]
-Engagement: like=43 repost=9 reply=4 quote=3
+Engagement: like=46 repost=9 reply=4 quote=3
 
---- 26/133 | post | 2026-12-19T23:48:02.236Z ---
+--- 52/134 | post | 2026-12-19T23:48:02.236Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52p2pfuoc2r
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n52p2pfuoc2r
 Author: wario64.bsky.social
@@ -313,9 +658,9 @@ Link: https://buff.ly/2oC5ozW
 Link: https://buff.ly/v4CbU7W
 Link: https://buff.ly/qvIXioJ
 Image description: [no alt text supplied; image omitted]
-Engagement: like=15 repost=0 reply=1 quote=0
+Engagement: like=16 repost=0 reply=1 quote=0
 
---- 27/133 | post | 2026-12-19T23:34:01.659Z ---
+--- 53/134 | post | 2026-12-19T23:34:01.659Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52obnrud72u
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n52obnrud72u
 Author: wario64.bsky.social
@@ -330,9 +675,9 @@ Link: https://buff.ly/XCh2sw9
 Link: https://link.amazon/B04Sf2yFK
 Link: https://buff.ly/WWppL8S
 Image description: [no alt text supplied; image omitted]
-Engagement: like=42 repost=5 reply=1 quote=0
+Engagement: like=44 repost=5 reply=1 quote=0
 
---- 28/133 | post | 2026-12-19T23:13:03.196Z ---
+--- 54/134 | post | 2026-12-19T23:13:03.196Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52n45kwr52n
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n52n45kwr52n
 Author: wario64.bsky.social
@@ -344,9 +689,9 @@ Link: https://buff.ly/3ZAmKe6
 Link: https://buff.ly/qvUHc8h
 Link: https://buff.ly/bIL9eVR
 Image description: [no alt text supplied; image omitted]
-Engagement: like=63 repost=17 reply=1 quote=2
+Engagement: like=72 repost=22 reply=1 quote=2
 
---- 29/133 | post | 2026-12-19T22:41:03.697Z ---
+--- 55/134 | post | 2026-12-19T22:41:03.697Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52lcwyixf2z
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n52lcwyixf2z
 Author: wario64.bsky.social
@@ -362,7 +707,7 @@ Link: https://buff.ly/B2wm2B6
 Image description: [no alt text supplied; image omitted]
 Engagement: like=18 repost=0 reply=0 quote=0
 
---- 30/133 | post | 2026-12-19T22:29:01.421Z ---
+--- 56/134 | post | 2026-12-19T22:29:01.421Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52kng3n3k2i
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n52kng3n3k2i
 Author: wario64.bsky.social
@@ -373,9 +718,9 @@ Rolling Live Highlights Edition $34.99 Xbox buff.ly/AitA0zc
 Link: https://buff.ly/FetEQmZ
 Link: https://buff.ly/AitA0zc
 Image description: [no alt text supplied; image omitted]
-Engagement: like=26 repost=3 reply=0 quote=2
+Engagement: like=27 repost=3 reply=0 quote=2
 
---- 31/133 | post | 2026-12-19T22:12:34.350Z ---
+--- 57/134 | post | 2026-12-19T22:12:34.350Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52jpyuzmn2r
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n52jpyuzmn2r
 Author: wario64.bsky.social
@@ -383,9 +728,9 @@ Created: 2026-12-19T22:12:34.350Z
 MONOMOON is $10.19 on Steam buff.ly/Ai9Y8jO
 Link: https://buff.ly/Ai9Y8jO
 Video description: [no description supplied; video omitted]
-Engagement: like=60 repost=14 reply=0 quote=3
+Engagement: like=60 repost=15 reply=0 quote=3
 
---- 32/133 | post | 2026-12-19T21:43:02.983Z ---
+--- 58/134 | post | 2026-12-19T21:43:02.983Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52i37ji5q2p
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n52i37ji5q2p
 Author: wario64.bsky.social
@@ -404,7 +749,7 @@ Link: https://buff.ly/V8MZeWN
 Image description: [no alt text supplied; image omitted]
 Engagement: like=22 repost=1 reply=0 quote=0
 
---- 33/133 | post | 2026-12-19T21:41:00.000Z ---
+--- 59/134 | post | 2026-12-19T21:41:00.000Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52hxoonay2z
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n52hxoonay2z
 Author: wario64.bsky.social
@@ -421,7 +766,7 @@ Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
 Engagement: like=35 repost=4 reply=1 quote=0
 
---- 34/133 | post | 2026-12-19T21:21:23.772Z ---
+--- 60/134 | post | 2026-12-19T21:21:23.772Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52guiisy42d
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n52guiisy42d
 Author: wario64.bsky.social
@@ -429,9 +774,9 @@ Created: 2026-12-19T21:21:23.772Z
 Nine Sols is $14.99 on Steam buff.ly/luoSmVF
 Link: https://buff.ly/luoSmVF
 Video description: [no description supplied; video omitted]
-Engagement: like=54 repost=19 reply=0 quote=9
+Engagement: like=55 repost=19 reply=0 quote=9
 
---- 35/133 | post | 2026-12-19T21:11:02.733Z ---
+--- 61/134 | post | 2026-12-19T21:11:02.733Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52gby5cwy2a
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n52gby5cwy2a
 Author: wario64.bsky.social
@@ -444,7 +789,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Engagement: like=18 repost=5 reply=0 quote=0
 
---- 36/133 | post | 2026-12-19T20:52:02.077Z ---
+--- 62/134 | post | 2026-12-19T20:52:02.077Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52f7ygfxa2m
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n52f7ygfxa2m
 Author: wario64.bsky.social
@@ -452,9 +797,9 @@ Created: 2026-12-19T20:52:02.077Z
 Stupid Never Dies (Steam) is $30.44 on GMG buff.ly/Ibkd26T #ad
 Link: https://buff.ly/Ibkd26T
 Image description: [no alt text supplied; image omitted]
-Engagement: like=18 repost=4 reply=0 quote=0
+Engagement: like=19 repost=4 reply=0 quote=0
 
---- 37/133 | post | 2026-12-19T20:41:34.636Z ---
+--- 63/134 | post | 2026-12-19T20:41:34.636Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52enc3kga2a
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n52enc3kga2a
 Author: wario64.bsky.social
@@ -467,9 +812,9 @@ Link: https://buff.ly/GpLpTxM
 Link: https://buff.ly/pifLxc2
 Link: https://buff.ly/sJrlVou
 Video description: [no description supplied; video omitted]
-Engagement: like=60 repost=15 reply=2 quote=3
+Engagement: like=61 repost=15 reply=2 quote=3
 
---- 38/133 | post | 2026-12-19T20:26:02.512Z ---
+--- 64/134 | post | 2026-12-19T20:26:02.512Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52drizrol25
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n52drizrol25
 Author: wario64.bsky.social
@@ -481,9 +826,9 @@ Link: https://buff.ly/DUq03P9
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=15 repost=2 reply=1 quote=1
+Engagement: like=16 repost=2 reply=1 quote=1
 
---- 39/133 | post | 2026-12-19T20:13:03.254Z ---
+--- 65/134 | post | 2026-12-19T20:13:03.254Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52d2bu2ht2u
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n52d2bu2ht2u
 Author: wario64.bsky.social
@@ -494,7 +839,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Engagement: like=30 repost=2 reply=1 quote=2
 
---- 40/133 | post | 2026-12-19T19:42:03.202Z ---
+--- 66/134 | post | 2026-12-19T19:42:03.202Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52bcu2loa2d
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n52bcu2loa2d
 Author: wario64.bsky.social
@@ -502,9 +847,9 @@ Created: 2026-12-19T19:42:03.202Z
 The Legend of Zelda - True Fear t-shirt (by Studio Yumie) is $24 at The Yetee (today only) buff.ly/4Ga6r12 #ad
 Link: https://buff.ly/4Ga6r12
 Image description: [no alt text supplied; image omitted]
-Engagement: like=114 repost=16 reply=1 quote=1
+Engagement: like=117 repost=16 reply=1 quote=1
 
---- 41/133 | post | 2026-12-19T19:17:01.386Z ---
+--- 67/134 | post | 2026-12-19T19:17:01.386Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n527w3souf2a
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n527w3souf2a
 Author: wario64.bsky.social
@@ -519,9 +864,9 @@ Link: https://buff.ly/wi44q76
 Link: https://link.amazon/B08jprvVt
 Link: https://buff.ly/5CWFPTR
 Image description: [no alt text supplied; image omitted]
-Engagement: like=25 repost=7 reply=0 quote=4
+Engagement: like=26 repost=9 reply=0 quote=4
 
---- 42/133 | post | 2026-12-19T18:57:35.172Z ---
+--- 68/134 | post | 2026-12-19T18:57:35.172Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n526tdj2hs2k
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n526tdj2hs2k
 Author: wario64.bsky.social
@@ -532,9 +877,9 @@ Link: https://amzn.to/4jQzmc5
 Link: https://buff.ly/bC6eU2E
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=20 repost=0 reply=3 quote=0
+Engagement: like=21 repost=0 reply=3 quote=0
 
---- 43/133 | post | 2026-12-19T18:54:48.249Z ---
+--- 69/134 | post | 2026-12-19T18:54:48.249Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n526oecxq22k
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n526oecxq22k
 Author: wario64.bsky.social
@@ -551,7 +896,7 @@ Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
 Engagement: like=23 repost=5 reply=1 quote=0
 
---- 44/133 | post | 2026-12-19T18:47:12.762Z ---
+--- 70/134 | post | 2026-12-19T18:47:12.762Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n526arxjve2n
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n526arxjve2n
 Author: wario64.bsky.social
@@ -562,7 +907,7 @@ free shipping worldwide for $75 CAD / ~$52 USD orders
 Link: https://buff.ly/UrAC7jl
 Engagement: like=14 repost=0 reply=0 quote=0
 
---- 45/133 | post | 2026-12-19T18:42:02.087Z ---
+--- 71/134 | post | 2026-12-19T18:42:02.087Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n525xjrkx22z
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n525xjrkx22z
 Author: wario64.bsky.social
@@ -580,7 +925,7 @@ Link: https://buff.ly/PAxaPSn
 Image description: [no alt text supplied; image omitted]
 Engagement: like=47 repost=4 reply=1 quote=5
 
---- 46/133 | post | 2026-12-19T18:37:27.000Z ---
+--- 72/134 | post | 2026-12-19T18:37:27.000Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n525pdcnwk2k
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n525pdcnwk2k
 Author: wario64.bsky.social
@@ -592,7 +937,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Engagement: like=38 repost=3 reply=3 quote=10
 
---- 47/133 | post | 2026-12-19T18:18:02.240Z ---
+--- 73/134 | post | 2026-12-19T18:18:02.240Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n524mmmnpm2m
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n524mmmnpm2m
 Author: wario64.bsky.social
@@ -609,7 +954,7 @@ Link: https://buff.ly/jqFUga8
 Image description: [no alt text supplied; image omitted]
 Engagement: like=42 repost=8 reply=0 quote=0
 
---- 48/133 | post | 2026-12-19T18:10:40.863Z ---
+--- 74/134 | post | 2026-12-19T18:10:40.863Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5247hox2u2i
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n5247hox2u2i
 Author: wario64.bsky.social
@@ -621,7 +966,7 @@ Link: https://buff.ly/nQXOw2C
 Image description: [no alt text supplied; image omitted]
 Engagement: like=28 repost=3 reply=1 quote=0
 
---- 49/133 | post | 2026-12-19T18:06:42.363Z ---
+--- 75/134 | post | 2026-12-19T18:06:42.363Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n523ye5mfc2p
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n523ye5mfc2p
 Author: wario64.bsky.social
@@ -634,7 +979,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Engagement: like=68 repost=15 reply=5 quote=5
 
---- 50/133 | post | 2026-12-19T17:49:12.905Z ---
+--- 76/134 | post | 2026-12-19T17:49:12.905Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n522z3bxac2k
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n522z3bxac2k
 Author: wario64.bsky.social
@@ -646,9 +991,9 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=36 repost=7 reply=1 quote=0
+Engagement: like=37 repost=7 reply=1 quote=0
 
---- 51/133 | post | 2026-12-19T17:45:04.002Z ---
+--- 77/134 | post | 2026-12-19T17:45:04.002Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n522rnzllp2z
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n522rnzllp2z
 Author: wario64.bsky.social
@@ -665,7 +1010,7 @@ Link: https://buff.ly/DmFphiG
 Image description: [no alt text supplied; image omitted]
 Engagement: like=49 repost=14 reply=0 quote=0
 
---- 52/133 | post | 2026-12-19T17:41:03.921Z ---
+--- 78/134 | post | 2026-12-19T17:41:03.921Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n522kj2zyv25
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n522kj2zyv25
 Author: wario64.bsky.social
@@ -673,9 +1018,9 @@ Created: 2026-12-19T17:41:03.921Z
 Zelda - Legend of the Dragon t-shirt (by ilustrata) is $24 at The Yetee (today only) buff.ly/4Ga6r12 #ad
 Link: https://buff.ly/4Ga6r12
 Image description: [no alt text supplied; image omitted]
-Engagement: like=118 repost=15 reply=2 quote=0
+Engagement: like=119 repost=15 reply=2 quote=0
 
---- 53/133 | post | 2026-12-19T17:30:56.043Z ---
+--- 79/134 | post | 2026-12-19T17:30:56.043Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4zzyfaews2k
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4zzyfaews2k
 Author: wario64.bsky.social
@@ -689,9 +1034,9 @@ Link: https://buff.ly/LlYw0wh
 Link: https://buff.ly/dccJCqx
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=25 repost=5 reply=0 quote=1
+Engagement: like=26 repost=6 reply=0 quote=1
 
---- 54/133 | post | 2026-12-19T17:27:09.010Z ---
+--- 80/134 | post | 2026-12-19T17:27:09.010Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4zzrmtino2x
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4zzrmtino2x
 Author: wario64.bsky.social
@@ -701,7 +1046,7 @@ Link: https://link.amazon/B05WF93HS
 Image description: [no alt text supplied; image omitted]
 Engagement: like=39 repost=3 reply=13 quote=5
 
---- 55/133 | post | 2026-12-19T17:18:03.906Z ---
+--- 81/134 | post | 2026-12-19T17:18:03.906Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4zzbeveu62u
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4zzbeveu62u
 Author: wario64.bsky.social
@@ -714,7 +1059,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Engagement: like=17 repost=0 reply=3 quote=0
 
---- 56/133 | post | 2026-12-19T16:42:01.740Z ---
+--- 82/134 | post | 2026-12-19T16:42:01.740Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4zxawy3zz2d
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4zxawy3zz2d
 Author: wario64.bsky.social
@@ -730,7 +1075,7 @@ Link: https://buff.ly/fl9Tnjb
 Image description: [no alt text supplied; image omitted]
 Engagement: like=46 repost=9 reply=3 quote=3
 
---- 57/133 | post | 2026-12-19T16:21:25.755Z ---
+--- 83/134 | post | 2026-12-19T16:21:25.755Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4zw44awnl2z
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4zw44awnl2z
 Author: wario64.bsky.social
@@ -738,9 +1083,9 @@ Created: 2026-12-19T16:21:25.755Z
 Pizza Tower is $9.99 on Steam buff.ly/hc1yP8J
 Link: https://buff.ly/hc1yP8J
 Video description: [no description supplied; video omitted]
-Engagement: like=78 repost=29 reply=0 quote=5
+Engagement: like=80 repost=29 reply=0 quote=5
 
---- 58/133 | post | 2026-12-19T16:00:05.482Z ---
+--- 84/134 | post | 2026-12-19T16:00:05.482Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4zuvxdfkp2d
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4zuvxdfkp2d
 Author: wario64.bsky.social
@@ -748,9 +1093,9 @@ Created: 2026-12-19T16:00:05.482Z
 1000xRESIST is free on Epic Games Store for the next 24 hours. Another mystery title tomorrow buff.ly/RKcEC5B
 Link: https://buff.ly/RKcEC5B
 Image description: [no alt text supplied; image omitted]
-Engagement: like=242 repost=90 reply=5 quote=51
+Engagement: like=244 repost=91 reply=5 quote=51
 
---- 59/133 | post | 2026-12-19T15:38:50.388Z ---
+--- 85/134 | post | 2026-12-19T15:38:50.388Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ztpx5mjk2k
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ztpx5mjk2k
 Author: wario64.bsky.social
@@ -783,7 +1128,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Engagement: like=26 repost=1 reply=2 quote=2
 
---- 60/133 | post | 2026-12-19T15:35:32.912Z ---
+--- 86/134 | post | 2026-12-19T15:35:32.912Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ztk2wqe22n
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ztk2wqe22n
 Author: wario64.bsky.social
@@ -803,7 +1148,7 @@ Link: https://link.amazon/B0ea9cYO0
 Image description: [no alt text supplied; image omitted]
 Engagement: like=17 repost=2 reply=0 quote=1
 
---- 61/133 | post | 2026-12-19T15:23:59.561Z ---
+--- 87/134 | post | 2026-12-19T15:23:59.561Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4zsvflqbs2k
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4zsvflqbs2k
 Author: wario64.bsky.social
@@ -820,7 +1165,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Engagement: like=33 repost=4 reply=1 quote=1
 
---- 62/133 | post | 2026-12-19T15:17:34.708Z ---
+--- 88/134 | post | 2026-12-19T15:17:34.708Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4zsjwlqnw2d
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4zsjwlqnw2d
 Author: wario64.bsky.social
@@ -830,9 +1175,9 @@ Link: https://buff.ly/ScPGUdw
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=104 repost=14 reply=1 quote=5
+Engagement: like=105 repost=14 reply=1 quote=5
 
---- 63/133 | post | 2026-12-19T15:15:24.599Z ---
+--- 89/134 | post | 2026-12-19T15:15:24.599Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4zsg2m5vn2z
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4zsg2m5vn2z
 Author: wario64.bsky.social
@@ -845,7 +1190,7 @@ Link: https://buff.ly/cAnYPZz
 Image description: [no alt text supplied; image omitted]
 Engagement: like=18 repost=1 reply=1 quote=2
 
---- 64/133 | post | 2026-12-19T15:11:21.535Z ---
+--- 90/134 | post | 2026-12-19T15:11:21.535Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4zs6sshlo2d
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4zs6sshlo2d
 Author: wario64.bsky.social
@@ -860,7 +1205,7 @@ Link: https://buff.ly/ovdYyyu
 Image description: [no alt text supplied; image omitted]
 Engagement: like=20 repost=2 reply=1 quote=0
 
---- 65/133 | post | 2026-12-19T15:08:29.977Z ---
+--- 91/134 | post | 2026-12-19T15:08:29.977Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4zrzp6qia2s
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4zrzp6qia2s
 Author: wario64.bsky.social
@@ -877,7 +1222,7 @@ Link: https://buff.ly/9rNcTzM
 Image description: [no alt text supplied; image omitted]
 Engagement: like=18 repost=9 reply=1 quote=1
 
---- 66/133 | repost | 2026-12-19T15:02:39.254Z ---
+--- 92/134 | repost | 2026-12-19T15:02:39.254Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ybkppeet25#repost:2026-12-19T15:02:39.254Z
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ybkppeet25
 Author: wario64.bsky.social
@@ -896,7 +1241,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Engagement: like=63 repost=4 reply=11 quote=2
 
---- 67/133 | post | 2026-12-19T14:59:05.060Z ---
+--- 93/134 | post | 2026-12-19T14:59:05.060Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4zriud7ms2k
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4zriud7ms2k
 Author: wario64.bsky.social
@@ -907,7 +1252,7 @@ Languages: en
 Image description: [no alt text supplied; image omitted]
 Engagement: like=12 repost=0 reply=0 quote=0
 
---- 68/133 | post | 2026-12-19T14:57:53.399Z ---
+--- 94/134 | post | 2026-12-19T14:57:53.399Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4zrgpyc6k2k
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4zrgpyc6k2k
 Author: wario64.bsky.social
@@ -920,7 +1265,7 @@ Languages: en
 Image description: [no alt text supplied; image omitted]
 Engagement: like=14 repost=0 reply=0 quote=0
 
---- 69/133 | post | 2026-12-19T14:55:29.382Z ---
+--- 95/134 | post | 2026-12-19T14:55:29.382Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4zrcgs6ou25
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4zrcgs6ou25
 Author: wario64.bsky.social
@@ -940,9 +1285,9 @@ Link: https://buff.ly/clGgHlc
 Link: https://buff.ly/D2wjPUr
 Link: https://buff.ly/B2wm2B6
 Image description: [no alt text supplied; image omitted]
-Engagement: like=17 repost=0 reply=0 quote=0
+Engagement: like=18 repost=0 reply=0 quote=0
 
---- 70/133 | post | 2026-12-19T08:39:45.816Z ---
+--- 96/134 | post | 2026-12-19T08:39:45.816Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4z4clg6gk25
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4z4clg6gk25
 Author: wario64.bsky.social
@@ -953,7 +1298,7 @@ Languages: en
 Image description: [no alt text supplied; image omitted]
 Engagement: like=27 repost=3 reply=0 quote=1
 
---- 71/133 | post | 2026-12-19T07:23:03.406Z ---
+--- 97/134 | post | 2026-12-19T07:23:03.406Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4yxzg7sfc25
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4yxzg7sfc25
 Author: wario64.bsky.social
@@ -964,9 +1309,9 @@ Link: https://amzn.to/4jYsDMe
 Link: https://buff.ly/BNFTm60
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=59 repost=3 reply=0 quote=0
+Engagement: like=60 repost=3 reply=0 quote=0
 
---- 72/133 | post | 2026-12-19T07:20:04.673Z ---
+--- 98/134 | post | 2026-12-19T07:20:04.673Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4yxu3wdoc2r
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4yxu3wdoc2r
 Author: wario64.bsky.social
@@ -976,7 +1321,7 @@ Link: https://buff.ly/Ywy1eqy
 Image description: [no alt text supplied; image omitted]
 Engagement: like=8 repost=0 reply=0 quote=0
 
---- 73/133 | post | 2026-12-19T07:19:25.080Z ---
+--- 99/134 | post | 2026-12-19T07:19:25.080Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4yxsw4ihh25
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4yxsw4ihh25
 Author: wario64.bsky.social
@@ -986,7 +1331,7 @@ Link: https://buff.ly/ZN7wSXd
 Image description: [no alt text supplied; image omitted]
 Engagement: like=14 repost=0 reply=1 quote=0
 
---- 74/133 | post | 2026-12-19T07:18:42.942Z ---
+--- 100/134 | post | 2026-12-19T07:18:42.942Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4yxrntsa22i
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4yxrntsa22i
 Author: wario64.bsky.social
@@ -999,7 +1344,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Engagement: like=11 repost=0 reply=1 quote=0
 
---- 75/133 | post | 2026-12-19T04:09:32.132Z ---
+--- 101/134 | post | 2026-12-19T04:09:32.132Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4yn7etum225
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4yn7etum225
 Author: wario64.bsky.social
@@ -1022,7 +1367,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Engagement: like=39 repost=6 reply=2 quote=1
 
---- 76/133 | post | 2026-12-19T03:28:45.001Z ---
+--- 102/134 | post | 2026-12-19T03:28:45.001Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ykwh3f7k24
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ykwh3f7k24
 Author: wario64.bsky.social
@@ -1035,7 +1380,7 @@ Languages: en
 Image description: [no alt text supplied; image omitted]
 Engagement: like=54 repost=6 reply=1 quote=0
 
---- 77/133 | post | 2026-12-19T02:34:18.715Z ---
+--- 103/134 | post | 2026-12-19T02:34:18.715Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4yhv47twj2u
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4yhv47twj2u
 Author: wario64.bsky.social
@@ -1050,7 +1395,7 @@ Link: https://link.amazon/B08UycthQ
 Image description: [no alt text supplied; image omitted]
 Engagement: like=37 repost=8 reply=0 quote=0
 
---- 78/133 | post | 2026-12-19T02:02:54.269Z ---
+--- 104/134 | post | 2026-12-19T02:02:54.269Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4yg4x4f7d2m
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4yg4x4f7d2m
 Author: wario64.bsky.social
@@ -1062,7 +1407,7 @@ Link: https://buff.ly/cXhvazG
 Image description: [no alt text supplied; image omitted]
 Engagement: like=18 repost=1 reply=0 quote=0
 
---- 79/133 | post | 2026-12-19T01:44:18.575Z ---
+--- 105/134 | post | 2026-12-19T01:44:18.575Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4yf3ox2pk25
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4yf3ox2pk25
 Author: wario64.bsky.social
@@ -1072,9 +1417,9 @@ Link: https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-wa
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=153 repost=25 reply=48 quote=140
+Engagement: like=154 repost=25 reply=48 quote=140
 
---- 80/133 | post | 2026-12-19T01:15:22.820Z ---
+--- 106/134 | post | 2026-12-19T01:15:22.820Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ydhxmvn32u
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ydhxmvn32u
 Author: wario64.bsky.social
@@ -1085,7 +1430,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Engagement: like=9 repost=0 reply=0 quote=0
 
---- 81/133 | post | 2026-12-19T01:10:22.686Z ---
+--- 107/134 | post | 2026-12-19T01:10:22.686Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4yd6zesqk25
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4yd6zesqk25
 Author: wario64.bsky.social
@@ -1102,7 +1447,7 @@ Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
 Engagement: like=92 repost=15 reply=1 quote=7
 
---- 82/133 | post | 2026-12-19T00:51:46.201Z ---
+--- 108/134 | post | 2026-12-19T00:51:46.201Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4yc5qmbhc25
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4yc5qmbhc25
 Author: wario64.bsky.social
@@ -1114,7 +1459,7 @@ Reply parent: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4
 Image description: [no alt text supplied; image omitted]
 Engagement: like=14 repost=2 reply=2 quote=0
 
---- 83/133 | post | 2026-12-19T00:45:48.958Z ---
+--- 109/134 | post | 2026-12-19T00:45:48.958Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ybt3w5c225
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ybt3w5c225
 Author: wario64.bsky.social
@@ -1125,7 +1470,7 @@ Languages: en
 Image description: [no alt text supplied; image omitted]
 Engagement: like=28 repost=0 reply=0 quote=0
 
---- 84/133 | post | 2026-12-19T00:44:58.351Z ---
+--- 110/134 | post | 2026-12-19T00:44:58.351Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ybrlojnm2n
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ybrlojnm2n
 Author: wario64.bsky.social
@@ -1136,7 +1481,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Engagement: like=22 repost=2 reply=4 quote=0
 
---- 85/133 | post | 2026-12-19T00:41:07.692Z ---
+--- 111/134 | post | 2026-12-19T00:41:07.692Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ybkppeet25
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ybkppeet25
 Author: wario64.bsky.social
@@ -1155,7 +1500,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Engagement: like=63 repost=4 reply=11 quote=2
 
---- 86/133 | post | 2026-12-19T00:14:18.775Z ---
+--- 112/134 | post | 2026-12-19T00:14:18.775Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ya2rgqio2s
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4ya2rgqio2s
 Author: wario64.bsky.social
@@ -1165,7 +1510,7 @@ Link: https://buff.ly/hCSGPNd
 Image description: [no alt text supplied; image omitted]
 Engagement: like=37 repost=4 reply=14 quote=25
 
---- 87/133 | post | 2026-12-18T23:19:50.555Z ---
+--- 113/134 | post | 2026-12-18T23:19:50.555Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4y4zei4fs25
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4y4zei4fs25
 Author: wario64.bsky.social
@@ -1182,7 +1527,7 @@ Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
 Engagement: like=49 repost=9 reply=0 quote=0
 
---- 88/133 | post | 2026-12-18T23:11:26.274Z ---
+--- 114/134 | post | 2026-12-18T23:11:26.274Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4y4kdkphs25
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4y4kdkphs25
 Author: wario64.bsky.social
@@ -1195,7 +1540,7 @@ Languages: en
 Image description: [no alt text supplied; image omitted]
 Engagement: like=60 repost=3 reply=1 quote=6
 
---- 89/133 | repost | 2026-12-18T23:10:27.052Z ---
+--- 115/134 | repost | 2026-12-18T23:10:27.052Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xe5hancv2d#repost:2026-12-18T23:10:27.052Z
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xe5hancv2d
 Author: wario64.bsky.social
@@ -1211,7 +1556,7 @@ Link: https://buff.ly/VCK5kNj
 Image description: [no alt text supplied; image omitted]
 Engagement: like=32 repost=2 reply=0 quote=0
 
---- 90/133 | post | 2026-12-18T23:07:03.043Z ---
+--- 116/134 | post | 2026-12-18T23:07:03.043Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4y4cinbr72z
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4y4cinbr72z
 Author: wario64.bsky.social
@@ -1221,7 +1566,7 @@ Link: https://buff.ly/SmHm8pY
 Image description: [no alt text supplied; image omitted]
 Engagement: like=14 repost=0 reply=0 quote=0
 
---- 91/133 | post | 2026-12-18T23:01:33.334Z ---
+--- 117/134 | post | 2026-12-18T23:01:33.334Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4y3yo3mis25
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4y3yo3mis25
 Author: wario64.bsky.social
@@ -1234,7 +1579,7 @@ Languages: en
 Image description: [no alt text supplied; image omitted]
 Engagement: like=26 repost=3 reply=0 quote=0
 
---- 92/133 | post | 2026-12-18T22:43:53.934Z ---
+--- 118/134 | post | 2026-12-18T22:43:53.934Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4y2z3rb7k25
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4y2z3rb7k25
 Author: wario64.bsky.social
@@ -1253,7 +1598,7 @@ Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
 Engagement: like=129 repost=54 reply=0 quote=11
 
---- 93/133 | post | 2026-12-18T22:24:02.828Z ---
+--- 119/134 | post | 2026-12-18T22:24:02.828Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xzvlugh22m
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xzvlugh22m
 Author: wario64.bsky.social
@@ -1264,7 +1609,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Engagement: like=22 repost=0 reply=1 quote=1
 
---- 94/133 | post | 2026-12-18T22:13:24.681Z ---
+--- 120/134 | post | 2026-12-18T22:13:24.681Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xzclaue225
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xzclaue225
 Author: wario64.bsky.social
@@ -1279,9 +1624,9 @@ Quoted created: 2026-12-17T18:00:28.466Z
 Steam winter sale buff.ly/EiGgU2M
 Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
-Engagement: like=42 repost=10 reply=0 quote=2
+Engagement: like=44 repost=10 reply=0 quote=2
 
---- 95/133 | post | 2026-12-18T21:59:24.399Z ---
+--- 121/134 | post | 2026-12-18T21:59:24.399Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xyjk2twz2r
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xyjk2twz2r
 Author: wario64.bsky.social
@@ -1291,7 +1636,7 @@ Link: https://buff.ly/AAs7jzs
 Image description: [no alt text supplied; image omitted]
 Engagement: like=11 repost=0 reply=0 quote=0
 
---- 96/133 | post | 2026-12-18T21:52:53.988Z ---
+--- 122/134 | post | 2026-12-18T21:52:53.988Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xy5voye52p
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xy5voye52p
 Author: wario64.bsky.social
@@ -1303,7 +1648,7 @@ Link: https://buff.ly/3Ac8fUe
 Image description: [no alt text supplied; image omitted]
 Engagement: like=10 repost=0 reply=0 quote=0
 
---- 97/133 | post | 2026-12-18T21:45:12.450Z ---
+--- 123/134 | post | 2026-12-18T21:45:12.450Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xxq5g2zc25
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xxq5g2zc25
 Author: wario64.bsky.social
@@ -1324,7 +1669,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Engagement: like=20 repost=2 reply=1 quote=1
 
---- 98/133 | post | 2026-12-18T21:38:43.255Z ---
+--- 124/134 | post | 2026-12-18T21:38:43.255Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xxekasqs25
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xxekasqs25
 Author: wario64.bsky.social
@@ -1341,7 +1686,7 @@ Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
 Engagement: like=32 repost=2 reply=0 quote=1
 
---- 99/133 | repost | 2026-12-18T21:34:40.652Z ---
+--- 125/134 | repost | 2026-12-18T21:34:40.652Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4wcxlr3tb2i#repost:2026-12-18T21:34:40.652Z
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4wcxlr3tb2i
 Author: wario64.bsky.social
@@ -1351,7 +1696,7 @@ Link: https://buff.ly/ExnJWbm
 Image description: [no alt text supplied; image omitted]
 Engagement: like=25 repost=2 reply=0 quote=0
 
---- 100/133 | post | 2026-12-18T21:19:51.559Z ---
+--- 126/134 | post | 2026-12-18T21:19:51.559Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xwcsy6usez
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xwcsy6usez
 Author: wario64.bsky.social
@@ -1362,7 +1707,7 @@ Reply root: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4x5
 Reply parent: https://bsky.app/profile/did:plc:7ik5umsnvkxl2rki4c5sumhm/post/3n4xvugpijc2w
 Engagement: like=1 repost=0 reply=1 quote=0
 
---- 101/133 | post | 2026-12-18T21:19:20.767Z ---
+--- 127/134 | post | 2026-12-18T21:19:20.767Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xwbvnea62z
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xwbvnea62z
 Author: wario64.bsky.social
@@ -1374,7 +1719,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Engagement: like=13 repost=3 reply=0 quote=1
 
---- 102/133 | post | 2026-12-18T21:13:02.523Z ---
+--- 128/134 | post | 2026-12-18T21:13:02.523Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xvwmzdva2s
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xvwmzdva2s
 Author: wario64.bsky.social
@@ -1388,7 +1733,7 @@ Link: https://buff.ly/3YoIFCq
 Image description: [no alt text supplied; image omitted]
 Engagement: like=33 repost=0 reply=0 quote=0
 
---- 103/133 | repost | 2026-12-18T21:11:28.048Z ---
+--- 129/134 | repost | 2026-12-18T21:11:28.048Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xhfvwbok25#repost:2026-12-18T21:11:28.048Z
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xhfvwbok25
 Author: wario64.bsky.social
@@ -1397,9 +1742,9 @@ Vampire Party (from poncle) is free to own on Steam (offer ends Dec 20) buff.ly/
 Link: https://buff.ly/qiZ7RT5
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=438 repost=172 reply=7 quote=41
+Engagement: like=439 repost=173 reply=7 quote=41
 
---- 104/133 | post | 2026-12-18T20:50:05.673Z ---
+--- 130/134 | post | 2026-12-18T20:50:05.673Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xunlwz2v2i
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xunlwz2v2i
 Author: wario64.bsky.social
@@ -1409,7 +1754,7 @@ Link: https://buff.ly/tyUycIh
 Image description: [no alt text supplied; image omitted]
 Engagement: like=67 repost=14 reply=1 quote=5
 
---- 105/133 | post | 2026-12-18T20:39:03.394Z ---
+--- 131/134 | post | 2026-12-18T20:39:03.394Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xtzue64s2z
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xtzue64s2z
 Author: wario64.bsky.social
@@ -1419,7 +1764,7 @@ Link: https://buff.ly/6ZDZL5v
 Image description: [no alt text supplied; image omitted]
 Engagement: like=36 repost=2 reply=3 quote=0
 
---- 106/133 | post | 2026-12-18T20:33:05.147Z ---
+--- 132/134 | post | 2026-12-18T20:33:05.147Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xtp6lb6k25
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xtp6lb6k25
 Author: wario64.bsky.social
@@ -1436,7 +1781,7 @@ Languages: en
 Video description: [no description supplied; video omitted]
 Engagement: like=59 repost=9 reply=1 quote=6
 
---- 107/133 | post | 2026-12-18T20:28:01.769Z ---
+--- 133/134 | post | 2026-12-18T20:28:01.769Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xtg5ep622n
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xtg5ep622n
 Author: wario64.bsky.social
@@ -1446,7 +1791,7 @@ Link: https://buff.ly/hmZYWXQ
 Image description: [no alt text supplied; image omitted]
 Engagement: like=113 repost=28 reply=0 quote=2
 
---- 108/133 | post | 2026-12-18T20:10:21.869Z ---
+--- 134/134 | post | 2026-12-18T20:10:21.869Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xsgki6ob2i
 URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xsgki6ob2i
 Author: wario64.bsky.social
@@ -1458,301 +1803,3 @@ Link: https://buff.ly/bnk9lqK
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Engagement: like=29 repost=3 reply=0 quote=1
-
---- 109/133 | post | 2026-12-18T19:44:04.793Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xqxkgspc25
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xqxkgspc25
-Author: wario64.bsky.social
-Created: 2026-12-18T19:44:04.793Z
-LEGO Pokémon Iconic Trainer Moments Poké Ball is $209.99 on Amazon amzn.to/4zOa2Zb
-Best Buy buff.ly/1boGln8 #ad
-Link: https://amzn.to/4zOa2Zb
-Link: https://buff.ly/1boGln8
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Engagement: like=30 repost=1 reply=0 quote=3
-
---- 110/133 | post | 2026-12-18T19:41:05.276Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xqs7e5il2z
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xqs7e5il2z
-Author: wario64.bsky.social
-Created: 2026-12-18T19:41:05.276Z
-LEGO Party! (Steam) is $20.35 on Gamebillet buff.ly/PJYzNW3 
-$23.99 US eShop buff.ly/zM6FcbW 
-$23.99 Xbox buff.ly/Oci5MG7
-Link: https://buff.ly/PJYzNW3
-Link: https://buff.ly/zM6FcbW
-Link: https://buff.ly/Oci5MG7
-Image description: [no alt text supplied; image omitted]
-Engagement: like=18 repost=0 reply=0 quote=0
-
---- 111/133 | post | 2026-12-18T19:38:36.606Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xqnrhfk225
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xqnrhfk225
-Author: wario64.bsky.social
-Created: 2026-12-18T19:38:36.606Z
-Humble Games Bundle: Handheld Verified Bundle ($14.99 for all) buff.ly/xkZ9XCP #ad
-Link: https://buff.ly/xkZ9XCP
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Engagement: like=12 repost=0 reply=0 quote=0
-
---- 112/133 | post | 2026-12-18T19:19:04.639Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xpktvkw72i
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xpktvkw72i
-Author: wario64.bsky.social
-Created: 2026-12-18T19:19:04.639Z
-Natsu-Mon: 20th Century Summer Kid is $13.99 on Steam buff.ly/jpGrCx3
-Link: https://buff.ly/jpGrCx3
-Image description: [no alt text supplied; image omitted]
-Engagement: like=57 repost=7 reply=0 quote=1
-
---- 113/133 | post | 2026-12-18T19:07:44.896Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xowlnbjs2i
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xowlnbjs2i
-Author: wario64.bsky.social
-Created: 2026-12-18T19:07:44.896Z
-Denshattack! (Steam) is $11.25 on Gamebillet buff.ly/G6YO75G 
-Deluxe $18.74 Xbox buff.ly/BajflDr
-Link: https://buff.ly/G6YO75G
-Link: https://buff.ly/BajflDr
-Image description: [no alt text supplied; image omitted]
-Engagement: like=51 repost=12 reply=1 quote=3
-
---- 114/133 | post | 2026-12-18T18:55:47.193Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xob76vhh2s
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xob76vhh2s
-Author: wario64.bsky.social
-Created: 2026-12-18T18:55:47.193Z
-The Walking Dead The Telltale Definitive Series (PS4/XBO) is $13.84 US Dollars at VGP buff.ly/OC918PW 
-
-All VGP deals buff.ly/B2wm2B6 #ad 
-
-Xbox Disc to Digital eligible
-Link: https://buff.ly/OC918PW
-Link: https://buff.ly/B2wm2B6
-Image description: [no alt text supplied; image omitted]
-Engagement: like=17 repost=2 reply=0 quote=0
-
---- 115/133 | post | 2026-12-18T18:42:03.395Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xninkbhp2a
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xninkbhp2a
-Author: wario64.bsky.social
-Created: 2026-12-18T18:42:03.395Z
-Beyond: Two Souls is $0.99 on Steam buff.ly/xX1Lqt8
-Link: https://buff.ly/xX1Lqt8
-Image description: [no alt text supplied; image omitted]
-Engagement: like=39 repost=4 reply=8 quote=5
-
---- 116/133 | post | 2026-12-18T18:39:16.748Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xndoms6o2i
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xndoms6o2i
-Author: wario64.bsky.social
-Created: 2026-12-18T18:39:16.748Z
-MSI Cyborg 15.6" 144Hz Gaming Laptop, AMD Ryzen 7 260, NVIDIA GeForce RTX 5050, 16GB RAM, 512GB SSD is $899 at Walmart buff.ly/Phrvqgu #ad
-Link: https://buff.ly/Phrvqgu
-Image description: [no alt text supplied; image omitted]
-Engagement: like=15 repost=1 reply=0 quote=0
-
---- 117/133 | post | 2026-12-18T18:34:15.448Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xn2pbq3y2n
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xn2pbq3y2n
-Author: wario64.bsky.social
-Created: 2026-12-18T18:34:15.448Z
-FANTAVISION 202X is $8.99 on Steam buff.ly/FgvdLyC
-Link: https://buff.ly/FgvdLyC
-Image description: [no alt text supplied; image omitted]
-Engagement: like=24 repost=4 reply=0 quote=1
-
---- 118/133 | post | 2026-12-18T18:15:14.136Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xlyoqvjr2a
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xlyoqvjr2a
-Author: wario64.bsky.social
-Created: 2026-12-18T18:15:14.136Z
-Toymania sale on Woot (extra 20% off w/ code PLAY) buff.ly/lJaXRrP #ad
-Link: https://buff.ly/lJaXRrP
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Engagement: like=6 repost=0 reply=1 quote=0
-
---- 119/133 | post | 2026-12-18T18:12:20.844Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xltjhohk25
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xltjhohk25
-Author: wario64.bsky.social
-Created: 2026-12-18T18:12:20.844Z
-Kena: Bridge of Spirits is $11.99 on Steam buff.ly/71yA0dV
-Link: https://buff.ly/71yA0dV
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Quote: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4v2peru5y2c
-Quoted author: wario64.bsky.social
-Quoted created: 2026-12-17T18:00:28.466Z
-Steam winter sale buff.ly/EiGgU2M
-Link: https://buff.ly/EiGgU2M
-Image description: [no alt text supplied; image omitted]
-Engagement: like=37 repost=3 reply=0 quote=4
-
---- 120/133 | post | 2026-12-18T18:06:08.472Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xligex7n2d
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xligex7n2d
-Author: wario64.bsky.social
-Created: 2026-12-18T18:06:08.472Z
-HITMAN WOA - The Undying Pack DLC is free on Steam (offer ends Dec 19 - 10 AM PT) buff.ly/HdtR6SN
-Link: https://buff.ly/HdtR6SN
-Engagement: like=30 repost=7 reply=0 quote=0
-
---- 121/133 | post | 2026-12-18T18:02:23.352Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xlbpohql2d
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xlbpohql2d
-Author: wario64.bsky.social
-Created: 2026-12-18T18:02:23.352Z
-The Legend of Nayuta: Boundless Trails (PS4/Switch) reprints in-stock at VGP ($45 US Dollars) buff.ly/ekKXlqf #ad
-Link: https://buff.ly/ekKXlqf
-Image description: [no alt text supplied; image omitted]
-Engagement: like=19 repost=0 reply=0 quote=0
-
---- 122/133 | post | 2026-12-18T17:41:23.577Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xk46af5s25
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xk46af5s25
-Author: wario64.bsky.social
-Created: 2026-12-18T17:41:23.577Z
-SILENT HILL: townfall - Day One Edition (PS5) is $22.99 on Amazon link.amazon/B0hPWA1jA #ad 
-
-(Steam) $28.99 Gamesplanet buff.ly/WXyccnZ
-Link: https://link.amazon/B0hPWA1jA
-Link: https://buff.ly/WXyccnZ
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Engagement: like=26 repost=2 reply=1 quote=0
-
---- 123/133 | post | 2026-12-18T17:41:07.991Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xk3pifvz2c
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xk3pifvz2c
-Author: wario64.bsky.social
-Created: 2026-12-18T17:41:07.991Z
-Final Fantasy - Black Mage Tactics t-shirt (by Tee Twist) is $24 at The Yetee (today only) buff.ly/hmZYWXQ #ad
-Link: https://buff.ly/hmZYWXQ
-Image description: [no alt text supplied; image omitted]
-Engagement: like=102 repost=13 reply=0 quote=1
-
---- 124/133 | post | 2026-12-18T17:40:12.598Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xk22nt5o2z
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xk22nt5o2z
-Author: wario64.bsky.social
-Created: 2026-12-18T17:40:12.598Z
-Digimon Story Time Stranger (Steam) is $29.81 on Gamesplanet buff.ly/WTKmCcz #ad 
-$34.99 Xbox buff.ly/O8ejYnK 
-
-PS5 $29.99 Amazon buff.ly/JTp9CSf
-Link: https://buff.ly/WTKmCcz
-Link: https://buff.ly/O8ejYnK
-Link: https://buff.ly/JTp9CSf
-Image description: [no alt text supplied; image omitted]
-Engagement: like=35 repost=12 reply=0 quote=4
-
---- 125/133 | post | 2026-12-18T16:58:56.188Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xhqav37d2n
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xhqav37d2n
-Author: wario64.bsky.social
-Created: 2026-12-18T16:58:56.188Z
-Serenity Forge Store Winter Sale buff.ly/PAxaPSn #ad
-Link: https://buff.ly/PAxaPSn
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Engagement: like=10 repost=0 reply=0 quote=0
-
---- 126/133 | post | 2026-12-18T16:53:09.179Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xhfvwbok25
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xhfvwbok25
-Author: wario64.bsky.social
-Created: 2026-12-18T16:53:09.179Z
-Vampire Party (from poncle) is free to own on Steam (offer ends Dec 20) buff.ly/qiZ7RT5
-Link: https://buff.ly/qiZ7RT5
-Languages: en
-Video description: [no description supplied; video omitted]
-Engagement: like=438 repost=172 reply=7 quote=41
-
---- 127/133 | post | 2026-12-18T16:50:35.457Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xhbddx432n
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xhbddx432n
-Author: wario64.bsky.social
-Created: 2026-12-18T16:50:35.457Z
-Doki Doki Literature Club! Pop Up Parade Yuri/Natsuki up for preorder at BBTS ($51.99 each) buff.ly/ivoWhDA
-Link: https://buff.ly/ivoWhDA
-Image description: [no alt text supplied; image omitted]
-Image description: [no alt text supplied; image omitted]
-Engagement: like=53 repost=5 reply=1 quote=0
-
---- 128/133 | post | 2026-12-18T16:39:48.242Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xgo23nmkez
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xgo23nmkez
-Author: wario64.bsky.social
-Created: 2026-12-18T16:39:48.242Z
-price error: 3 movies for $33 deal on Amazon works up to $100 off (you can add about 10 movies and still get it for $33 at checkout) https://link.amazon/B0hjhBNOp #ad
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Quote: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xeara6lk25
-Quoted author: wario64.bsky.social
-Quoted created: 2026-12-18T15:56:35.262Z
-3 select 4K UHD movies for $33 on Amazon link.amazon/B0hjhBNOp #ad
-Link: https://link.amazon/B0hjhBNOp
-Languages: en
-Image description: [no alt text supplied; image omitted]
-Engagement: like=50 repost=13 reply=15 quote=2
-
---- 129/133 | post | 2026-12-18T16:24:22.146Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xfsgyzck2z
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xfsgyzck2z
-Author: wario64.bsky.social
-Created: 2026-12-18T16:24:22.146Z
-Mortal Shell II (Steam) is $32.49 on Gamesplanet buff.ly/ihlav1q #ad
-$37.49 Xbox buff.ly/8XbEXrh  
-
-PS5 physical $45.99 PNP buff.ly/uguvWpI
-Link: https://buff.ly/ihlav1q
-Link: https://buff.ly/8XbEXrh
-Link: https://buff.ly/uguvWpI
-Image description: [no alt text supplied; image omitted]
-Engagement: like=17 repost=2 reply=1 quote=0
-
---- 130/133 | post | 2026-12-18T16:13:53.940Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xf7psx3b2x
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xf7psx3b2x
-Author: wario64.bsky.social
-Created: 2026-12-18T16:13:53.940Z
-Woot Gaming Deals buff.ly/C4D1PLi #ad
-Link: https://buff.ly/C4D1PLi
-Engagement: like=15 repost=1 reply=1 quote=0
-
---- 131/133 | post | 2026-12-18T16:12:30.235Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xf5a3cnb25
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xf5a3cnb25
-Author: wario64.bsky.social
-Created: 2026-12-18T16:12:30.235Z
-Clair Obscur Expedition 33 (PS5) is $29.99 on Woot buff.ly/scCi3ox #ad
-Link: https://buff.ly/scCi3ox
-Image description: [no alt text supplied; image omitted]
-Engagement: like=39 repost=2 reply=1 quote=2
-
---- 132/133 | post | 2026-12-18T16:12:08.405Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xf4lcga42s
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xf4lcga42s
-Author: wario64.bsky.social
-Created: 2026-12-18T16:12:08.405Z
-Trails in the Sky 2nd Chapter (Switch 1 & 2 on cart) is $44.99 on Woot buff.ly/SKmKVD4 #ad
-Link: https://buff.ly/SKmKVD4
-Image description: [no alt text supplied; image omitted]
-Engagement: like=26 repost=4 reply=0 quote=1
-
---- 133/133 | post | 2026-12-18T16:06:19.928Z ---
-ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xes6wgpd25
-URL: https://bsky.app/profile/did:plc:knj5sw5al3sukl6vhkpi7637/post/3n4xes6wgpd25
-Author: wario64.bsky.social
-Created: 2026-12-18T16:06:19.928Z
-Grand Theft Auto VI Sports Trading Card Collection going up on IGN in ~55 minutes (9 AM PT) buff.ly/IofCbbW #ad
-Link: https://buff.ly/IofCbbW
-Image description: [no alt text supplied; image omitted]
-Engagement: like=16 repost=1 reply=10 quote=5
