@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-19
-Updated: 2026-12-20T19:59:03.289635Z
+Updated: 2026-12-20T23:26:20.213126Z
 Timezone: America/Los_Angeles
 Count: 61
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -50,7 +50,7 @@ Link: https://buff.ly/3ZAmKe6
 Link: https://buff.ly/qvUHc8h
 Link: https://buff.ly/bIL9eVR
 Image description: [no alt text supplied; image omitted]
-Engagement: like=72 repost=22 reply=1 quote=2
+Engagement: like=75 repost=23 reply=1 quote=2
 
 --- 4/61 | post | 2026-12-19T22:41:03.697Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52lcwyixf2z
@@ -66,7 +66,7 @@ Link: https://buff.ly/kAbDOcm
 Link: https://buff.ly/eLPSiU0
 Link: https://buff.ly/B2wm2B6
 Image description: [no alt text supplied; image omitted]
-Engagement: like=18 repost=0 reply=0 quote=0
+Engagement: like=19 repost=0 reply=0 quote=0
 
 --- 5/61 | post | 2026-12-19T22:29:01.421Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52kng3n3k2i
@@ -108,7 +108,7 @@ Link: https://buff.ly/vOfH04n
 Link: https://buff.ly/6Y6uVeC
 Link: https://buff.ly/V8MZeWN
 Image description: [no alt text supplied; image omitted]
-Engagement: like=22 repost=1 reply=0 quote=0
+Engagement: like=23 repost=1 reply=0 quote=0
 
 --- 8/61 | post | 2026-12-19T21:41:00.000Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n52hxoonay2z
@@ -379,7 +379,7 @@ Created: 2026-12-19T17:41:03.921Z
 Zelda - Legend of the Dragon t-shirt (by ilustrata) is $24 at The Yetee (today only) buff.ly/4Ga6r12 #ad
 Link: https://buff.ly/4Ga6r12
 Image description: [no alt text supplied; image omitted]
-Engagement: like=119 repost=15 reply=2 quote=0
+Engagement: like=120 repost=15 reply=2 quote=0
 
 --- 28/61 | post | 2026-12-19T17:30:56.043Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4zzyfaews2k
@@ -454,7 +454,7 @@ Created: 2026-12-19T16:00:05.482Z
 1000xRESIST is free on Epic Games Store for the next 24 hours. Another mystery title tomorrow buff.ly/RKcEC5B
 Link: https://buff.ly/RKcEC5B
 Image description: [no alt text supplied; image omitted]
-Engagement: like=244 repost=91 reply=5 quote=51
+Engagement: like=244 repost=90 reply=5 quote=51
 
 --- 34/61 | post | 2026-12-19T15:38:50.388Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ztpx5mjk2k
@@ -581,7 +581,7 @@ Link: https://buff.ly/AKLa8JY
 Link: https://buff.ly/wK6XKMu
 Link: https://buff.ly/9rNcTzM
 Image description: [no alt text supplied; image omitted]
-Engagement: like=18 repost=9 reply=1 quote=1
+Engagement: like=18 repost=9 reply=1 quote=2
 
 --- 41/61 | repost | 2026-12-19T15:02:39.254Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4ybkppeet25#repost:2026-12-19T15:02:39.254Z
