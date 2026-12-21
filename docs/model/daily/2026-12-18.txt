@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-18
-Updated: 2026-12-21T02:37:15.434654Z
+Updated: 2026-12-21T09:40:38.727275Z
 Timezone: America/Los_Angeles
 Count: 107
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -51,7 +51,7 @@ Link: https://link.amazon/B0761dEie
 Link: https://buff.ly/sSLkgWe
 Link: https://buff.ly/VCK5kNj
 Image description: [no alt text supplied; image omitted]
-Engagement: like=32 repost=2 reply=0 quote=0
+Engagement: like=33 repost=2 reply=0 quote=0
 
 --- 4/107 | post | 2026-12-18T23:07:03.043Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4y4cinbr72z
@@ -276,7 +276,7 @@ Link: https://amzn.to/4ANgZuC
 Link: https://buff.ly/WLvIL63
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=59 repost=9 reply=1 quote=6
+Engagement: like=60 repost=9 reply=1 quote=6
 
 --- 21/107 | post | 2026-12-18T20:28:01.769Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xtg5ep622n
@@ -491,7 +491,7 @@ Link: https://buff.ly/WTKmCcz
 Link: https://buff.ly/O8ejYnK
 Link: https://buff.ly/JTp9CSf
 Image description: [no alt text supplied; image omitted]
-Engagement: like=35 repost=12 reply=0 quote=4
+Engagement: like=36 repost=12 reply=0 quote=4
 
 --- 39/107 | post | 2026-12-18T16:58:56.188Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4xhqav37d2n
@@ -634,7 +634,7 @@ Link: https://link.amazon/B0761dEie
 Link: https://buff.ly/sSLkgWe
 Link: https://buff.ly/VCK5kNj
 Image description: [no alt text supplied; image omitted]
-Engagement: like=32 repost=2 reply=0 quote=0
+Engagement: like=33 repost=2 reply=0 quote=0
 
 --- 51/107 | repost | 2026-12-18T15:38:41.949Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4mct6yxy22e#repost:2026-12-18T15:38:41.949Z
@@ -776,7 +776,7 @@ www.youtube.com/watch?v=vCSX...
 Link: https://www.youtube.com/watch?v=vCSXGgZgC1g
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=932 repost=282 reply=19 quote=181
+Engagement: like=935 repost=283 reply=19 quote=181
 
 --- 62/107 | post | 2026-12-18T14:02:28.525Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n4x5uprwca2c
