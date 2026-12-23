@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-21
-Updated: 2026-12-23T01:43:04.195506Z
+Updated: 2026-12-23T07:56:24.417134Z
 Timezone: America/Los_Angeles
 Count: 56
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -17,7 +17,7 @@ PEAK is $7.99 on US PSN buff.ly/Xic2IxT
 Link: https://buff.ly/Xic2IxT
 Link: https://buff.ly/362eD0t
 Image description: [no alt text supplied; image omitted]
-Engagement: like=41 repost=10 reply=1 quote=0
+Engagement: like=42 repost=10 reply=1 quote=0
 
 --- 2/56 | post | 2026-12-21T22:58:47.727Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n57nainofz2a
@@ -31,7 +31,7 @@ Link: https://buff.ly/SbkNEmp
 Link: https://buff.ly/z2viPeq
 Link: https://buff.ly/EvzgUPh
 Image description: [no alt text supplied; image omitted]
-Engagement: like=85 repost=43 reply=0 quote=5
+Engagement: like=87 repost=44 reply=0 quote=5
 
 --- 3/56 | post | 2026-12-21T22:45:16.243Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n57micrcjg2z
@@ -57,7 +57,7 @@ Marvel's Guardians of the Galaxy is $5.99 on US PS+ buff.ly/HWJMIyl
 Link: https://buff.ly/HWJMIyl
 Link: https://buff.ly/negV4RG
 Image description: [no alt text supplied; image omitted]
-Engagement: like=44 repost=8 reply=2 quote=6
+Engagement: like=45 repost=8 reply=2 quote=6
 
 --- 5/56 | post | 2026-12-21T22:11:22.947Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n57klpnvyw2x
@@ -276,7 +276,7 @@ Link: https://buff.ly/HnM7rxu
 Link: https://buff.ly/emL3Exz
 Link: https://buff.ly/DMWBr71
 Image description: [no alt text supplied; image omitted]
-Engagement: like=44 repost=11 reply=0 quote=1
+Engagement: like=45 repost=11 reply=0 quote=1
 
 --- 21/56 | post | 2026-12-21T17:42:26.315Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n573kskwvj2d
@@ -697,7 +697,7 @@ Bandai Namco sale on VGP buff.ly/uDwQ6E1
 PNP buff.ly/Du9mZXJ #ad
 Link: https://buff.ly/uDwQ6E1
 Link: https://buff.ly/Du9mZXJ
-Engagement: like=10 repost=0 reply=1 quote=0
+Engagement: like=11 repost=0 reply=1 quote=0
 
 --- 56/56 | post | 2026-12-21T00:03:46.961Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n55afrs3ha2n
@@ -709,4 +709,4 @@ $19.79 GOG buff.ly/L9I8Ljy
 Link: https://buff.ly/UgVdbeb
 Link: https://buff.ly/L9I8Ljy
 Image description: [no alt text supplied; image omitted]
-Engagement: like=24 repost=0 reply=0 quote=0
+Engagement: like=25 repost=0 reply=0 quote=0
