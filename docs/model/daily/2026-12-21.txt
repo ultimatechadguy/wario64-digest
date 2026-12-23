@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-21
-Updated: 2026-12-23T15:44:02.417610Z
+Updated: 2026-12-23T20:56:37.112069Z
 Timezone: America/Los_Angeles
 Count: 56
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -77,7 +77,7 @@ Created: 2026-12-21T21:41:24.555Z
 Endacopia is $12.37 on Steam buff.ly/UrETMfu
 Link: https://buff.ly/UrETMfu
 Video description: [no description supplied; video omitted]
-Engagement: like=74 repost=29 reply=1 quote=2
+Engagement: like=73 repost=29 reply=1 quote=2
 
 --- 7/56 | post | 2026-12-21T21:12:03.366Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n57hbmy4uh2c
@@ -91,7 +91,7 @@ Link: https://buff.ly/7qM3cbT
 Link: https://buff.ly/RGHZwOD
 Link: https://buff.ly/A5HSlH0
 Image description: [no alt text supplied; image omitted]
-Engagement: like=55 repost=10 reply=1 quote=0
+Engagement: like=54 repost=10 reply=1 quote=0
 
 --- 8/56 | post | 2026-12-21T20:39:01.804Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n57fgl7nju2m
@@ -131,7 +131,7 @@ Link: https://buff.ly/p853cEn
 Link: https://buff.ly/kSQ3EHF
 Link: https://buff.ly/FIMso7k
 Image description: [no alt text supplied; image omitted]
-Engagement: like=36 repost=8 reply=2 quote=0
+Engagement: like=37 repost=8 reply=2 quote=0
 
 --- 10/56 | post | 2026-12-21T20:11:03.369Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n57dukgzs72a
@@ -511,7 +511,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=30 repost=1 reply=0 quote=1
+Engagement: like=31 repost=1 reply=0 quote=1
 
 --- 40/56 | post | 2026-12-21T14:05:04.723Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n56pg4zh2c2l
