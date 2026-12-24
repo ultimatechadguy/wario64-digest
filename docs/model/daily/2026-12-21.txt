@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-21
-Updated: 2026-12-23T20:56:37.112069Z
+Updated: 2026-12-24T01:22:58.650464Z
 Timezone: America/Los_Angeles
 Count: 56
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -31,7 +31,7 @@ Link: https://buff.ly/SbkNEmp
 Link: https://buff.ly/z2viPeq
 Link: https://buff.ly/EvzgUPh
 Image description: [no alt text supplied; image omitted]
-Engagement: like=87 repost=44 reply=0 quote=5
+Engagement: like=89 repost=44 reply=0 quote=7
 
 --- 3/56 | post | 2026-12-21T22:45:16.243Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n57micrcjg2z
@@ -162,7 +162,7 @@ Created: 2026-12-21T19:41:55.332Z
 Towers of Babble is $6.74 on Steam buff.ly/E4mBqW4
 Link: https://buff.ly/E4mBqW4
 Video description: [no description supplied; video omitted]
-Engagement: like=23 repost=3 reply=0 quote=2
+Engagement: like=23 repost=4 reply=0 quote=2
 
 --- 13/56 | post | 2026-12-21T19:28:03.819Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n57bhoibiz2s
@@ -362,7 +362,7 @@ Link: https://buff.ly/Bsz3SzZ
 Link: https://buff.ly/xLp8vVU
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=24 repost=3 reply=6 quote=2
+Engagement: like=24 repost=3 reply=7 quote=2
 
 --- 28/56 | post | 2026-12-21T16:37:57.664Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n56xxj4zem2d
@@ -571,7 +571,7 @@ Created: 2026-12-21T06:03:13.732Z
 Woot Daily Deals buff.ly/MSWYnY0 #ad
 Link: https://buff.ly/MSWYnY0
 Image description: [no alt text supplied; image omitted]
-Engagement: like=15 repost=0 reply=1 quote=0
+Engagement: like=15 repost=0 reply=2 quote=0
 
 --- 45/56 | post | 2026-12-21T06:02:48.241Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n55uhr5rmq2z

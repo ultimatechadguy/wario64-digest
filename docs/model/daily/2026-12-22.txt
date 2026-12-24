@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-22
-Updated: 2026-12-23T20:56:37.112069Z
+Updated: 2026-12-24T01:22:58.650464Z
 Timezone: America/Los_Angeles
 Count: 67
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -59,7 +59,7 @@ Link: https://buff.ly/fVC0y30
 Link: https://buff.ly/rjGEpTN
 Link: https://buff.ly/Taf8IlO
 Image description: [no alt text supplied; image omitted]
-Engagement: like=43 repost=8 reply=0 quote=3
+Engagement: like=44 repost=8 reply=0 quote=3
 
 --- 5/67 | post | 2026-12-22T23:03:06.934Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5c5x5cmbv2g
@@ -108,7 +108,7 @@ Link: https://buff.ly/UTO6jwo
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=28 repost=9 reply=1 quote=5
+Engagement: like=28 repost=9 reply=1 quote=6
 
 --- 8/67 | post | 2026-12-22T22:13:00.000Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5c35o732w2g
@@ -186,7 +186,7 @@ Created: 2026-12-22T21:00:41.168Z
 Link: https://amzn.to/4u4vurB
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=22 repost=1 reply=0 quote=0
+Engagement: like=23 repost=1 reply=0 quote=0
 
 --- 14/67 | post | 2026-12-22T20:41:03.858Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5bvz52urw2t
@@ -217,7 +217,7 @@ Created: 2026-12-22T20:29:35.823Z
 OneShot: The Pancake Episode available on Steam (free) buff.ly/RCi02U0
 Link: https://buff.ly/RCi02U0
 Image description: [no alt text supplied; image omitted]
-Engagement: like=138 repost=45 reply=2 quote=2
+Engagement: like=139 repost=45 reply=2 quote=2
 
 --- 17/67 | post | 2026-12-22T20:16:52.437Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5bunuwxyj2p
@@ -238,7 +238,7 @@ Antonblast (Steam) w/ 6 more games is $15 on Humble Choctopus' Platformer Peril 
 Link: https://buff.ly/znnEeT7
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=61 repost=16 reply=2 quote=3
+Engagement: like=64 repost=17 reply=2 quote=3
 
 --- 19/67 | post | 2026-12-22T19:53:00.000Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5btddemxu2t
@@ -249,7 +249,7 @@ Final Fantasy XIV - Meow and Forever t-shirt (by HelloWinter) is $24 at The Yete
 Link: https://buff.ly/4Ga6r12
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=89 repost=25 reply=0 quote=0
+Engagement: like=90 repost=25 reply=0 quote=0
 
 --- 20/67 | post | 2026-12-22T19:37:03.414Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5bsgolvly2m
@@ -262,7 +262,7 @@ Switch physical $20.99 at PNP buff.ly/Wf47w7g #ad
 Link: https://buff.ly/HoTbn3I
 Link: https://buff.ly/Wf47w7g
 Image description: [no alt text supplied; image omitted]
-Engagement: like=33 repost=7 reply=0 quote=1
+Engagement: like=34 repost=7 reply=0 quote=1
 
 --- 21/67 | post | 2026-12-22T19:19:00.000Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5brgka5pr2s
@@ -286,7 +286,7 @@ Quoted created: 2026-12-17T18:00:28.466Z
 Steam winter sale buff.ly/EiGgU2M
 Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
-Engagement: like=27 repost=7 reply=0 quote=2
+Engagement: like=28 repost=7 reply=0 quote=2
 
 --- 22/67 | post | 2026-12-22T19:06:50.917Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5bqqnw4mb2t
@@ -378,7 +378,7 @@ Portal 1 + 2 bundle is $2.98 on Steam buff.ly/S1AgFAO
 Link: https://buff.ly/S2vQ0O3
 Link: https://buff.ly/S1AgFAO
 Image description: [no alt text supplied; image omitted]
-Engagement: like=86 repost=22 reply=2 quote=3
+Engagement: like=87 repost=22 reply=2 quote=3
 
 --- 30/67 | post | 2026-12-22T17:20:08.290Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5bkrtyhph25
@@ -413,7 +413,7 @@ Created: 2026-12-22T17:05:41.888Z
 Link: https://gameinformer.com/exclusive/2026/12/21/castlevania-artist-ayami-kojima-is-re-teaming-with-koji-igarashi-for
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=1389 repost=501 reply=13 quote=55
+Engagement: like=1401 repost=504 reply=13 quote=55
 
 --- 33/67 | post | 2026-12-22T16:33:51.907Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5bi747xgj2d
@@ -423,7 +423,7 @@ Created: 2026-12-22T16:33:51.907Z
 Golf Story is $1.99 on US eShop buff.ly/qMgIJue
 Link: https://buff.ly/qMgIJue
 Image description: [no alt text supplied; image omitted]
-Engagement: like=97 repost=17 reply=5 quote=14
+Engagement: like=98 repost=17 reply=5 quote=14
 
 --- 34/67 | post | 2026-12-22T16:32:17.028Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5bi4bn3nc2b
@@ -543,7 +543,7 @@ Square Enix sale on GMG buff.ly/xSUd4x3 #ad
 GMG XP Signup to get extra discount buff.ly/plC26zr
 Link: https://buff.ly/xSUd4x3
 Link: https://buff.ly/plC26zr
-Engagement: like=26 repost=2 reply=1 quote=4
+Engagement: like=28 repost=2 reply=2 quote=4
 
 --- 43/67 | post | 2026-12-22T14:31:39.520Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5bbeljckc2m
@@ -632,7 +632,7 @@ The Legend of Zelda cast adds:
 -Sam Neill - King Rhoam
 -Simon Helberg - Beedle
 Languages: en
-Engagement: like=851 repost=185 reply=48 quote=220
+Engagement: like=852 repost=185 reply=48 quote=221
 
 --- 50/67 | post | 2026-12-22T14:03:22.884Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5b7s3vgm22r
@@ -703,7 +703,7 @@ Link: https://buff.ly/ZAISnlS
 Link: https://link.amazon/B00JS1wD4
 Link: https://buff.ly/FzZsaDS
 Image description: [no alt text supplied; image omitted]
-Engagement: like=27 repost=5 reply=3 quote=1
+Engagement: like=28 repost=5 reply=3 quote=1
 
 --- 55/67 | post | 2026-12-22T13:36:02.295Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5b6b4v7kf2d
