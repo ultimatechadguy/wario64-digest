@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-23
-Updated: 2026-12-26T06:48:23.125065Z
+Updated: 2026-12-26T13:50:05.972701Z
 Timezone: America/Los_Angeles
 Count: 76
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -79,7 +79,7 @@ $8.99 Xbox buff.ly/r0hkJcK
 Link: https://buff.ly/2RnKeY9
 Link: https://buff.ly/r0hkJcK
 Video description: [no description supplied; video omitted]
-Engagement: like=79 repost=10 reply=3 quote=2
+Engagement: like=80 repost=10 reply=3 quote=2
 
 --- 7/76 | post | 2026-12-23T21:37:41.795Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5ejnd2m4d27
@@ -511,7 +511,7 @@ Link: https://buff.ly/UBJosRi
 Link: https://buff.ly/0eEmopa
 Link: https://buff.ly/LU83A5N
 Image description: [no alt text supplied; image omitted]
-Engagement: like=77 repost=15 reply=6 quote=6
+Engagement: like=78 repost=15 reply=6 quote=6
 
 --- 38/76 | post | 2026-12-23T16:11:29.524Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5dxfzfhrd2s
