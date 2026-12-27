@@ -1,5 +1,5 @@
 Wario64 latest completed digest 2026-12-26
-Updated: 2026-12-27T08:42:23.917305Z
+Updated: 2026-12-27T15:44:52.702607Z
 Timezone: America/Los_Angeles
 Count: 47
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -19,7 +19,7 @@ Link: https://buff.ly/HC6oeBC
 Link: https://buff.ly/plC26zr
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=28 repost=7 reply=0 quote=0
+Engagement: like=30 repost=7 reply=0 quote=0
 
 --- 2/47 | post | 2026-12-26T22:54:02.051Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5m7cljg7x2g
@@ -37,7 +37,7 @@ Somnium Files: PS4/Switch physical available at VGP ($21/24) buff.ly/736maT4 #ad
 Link: https://buff.ly/5pDGxPE
 Link: https://buff.ly/736maT4
 Image description: [no alt text supplied; image omitted]
-Engagement: like=47 repost=12 reply=3 quote=3
+Engagement: like=50 repost=12 reply=3 quote=4
 
 --- 3/47 | post | 2026-12-26T22:31:14.393Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5m5zt3vxc2v
@@ -59,7 +59,7 @@ Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=62 repost=7 reply=1 quote=0
+Engagement: like=65 repost=7 reply=1 quote=0
 
 --- 4/47 | post | 2026-12-26T22:13:34.803Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5m52apoz32l
@@ -69,7 +69,7 @@ Created: 2026-12-26T22:13:34.803Z
 Manifold Garden is $4.99 on Steam buff.ly/75mGbtG
 Link: https://buff.ly/75mGbtG
 Video description: [no description supplied; video omitted]
-Engagement: like=18 repost=0 reply=0 quote=1
+Engagement: like=20 repost=0 reply=0 quote=1
 
 --- 5/47 | post | 2026-12-26T21:50:11.692Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5m3qgi7js2a
@@ -87,7 +87,7 @@ Link: https://buff.ly/wsj6kg7
 Link: https://buff.ly/VDk2DXr
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=31 repost=5 reply=0 quote=0
+Engagement: like=32 repost=5 reply=0 quote=0
 
 --- 6/47 | post | 2026-12-26T21:44:01.273Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5m3ffevxb2m
@@ -107,7 +107,7 @@ Link: https://buff.ly/XpI9okr
 Link: https://buff.ly/8SzQX7J
 Link: https://buff.ly/n80WqRX
 Image description: [no alt text supplied; image omitted]
-Engagement: like=26 repost=4 reply=0 quote=2
+Engagement: like=28 repost=4 reply=0 quote=2
 
 --- 7/47 | post | 2026-12-26T21:39:22.914Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5m353v4ld2k
@@ -117,7 +117,7 @@ Created: 2026-12-26T21:39:22.914Z
 Chorus is $1.24 on Steam buff.ly/HkisK5d
 Link: https://buff.ly/HkisK5d
 Video description: [no description supplied; video omitted]
-Engagement: like=41 repost=4 reply=6 quote=9
+Engagement: like=43 repost=4 reply=6 quote=9
 
 --- 8/47 | post | 2026-12-26T21:27:04.630Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5m2h3tkae2t
@@ -132,7 +132,7 @@ Link: https://buff.ly/Uvpgyvt
 Link: https://buff.ly/xfbsDdm
 Link: https://buff.ly/dmrFyA1
 Video description: [no description supplied; video omitted]
-Engagement: like=38 repost=8 reply=2 quote=2
+Engagement: like=37 repost=8 reply=2 quote=2
 
 --- 9/47 | post | 2026-12-26T21:13:02.226Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5lznyga4t2s
@@ -142,7 +142,7 @@ Created: 2026-12-26T21:13:02.226Z
 Papers, Please is $4.99 on Steam buff.ly/g3eJ9WY
 Link: https://buff.ly/g3eJ9WY
 Image description: [no alt text supplied; image omitted]
-Engagement: like=52 repost=12 reply=1 quote=1
+Engagement: like=54 repost=12 reply=1 quote=1
 
 --- 10/47 | post | 2026-12-26T20:42:00.000Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5lxwn6agd23
@@ -177,7 +177,7 @@ Link: https://buff.ly/TT4q6W7
 Link: https://buff.ly/msXtHZB
 Link: https://buff.ly/z0zdQrl
 Image description: [no alt text supplied; image omitted]
-Engagement: like=22 repost=2 reply=0 quote=0
+Engagement: like=23 repost=2 reply=0 quote=0
 
 --- 12/47 | post | 2026-12-26T20:12:01.838Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5lwavj3ty2r
@@ -188,7 +188,7 @@ GEX Trilogy (Steam) w/ 6 more games is $15 on Humble Choctopus' Platformer Peril
 Link: https://buff.ly/znnEeT7
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=28 repost=4 reply=1 quote=3
+Engagement: like=30 repost=4 reply=1 quote=3
 
 --- 13/47 | post | 2026-12-26T19:42:01.383Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5lulam5wp2m
@@ -198,7 +198,7 @@ Created: 2026-12-26T19:42:01.383Z
 Um Jammer Lammy - Got To Move On t-shirt (by John-Charles Holmes) is $24 at The Yetee (today only) buff.ly/aSAtPTP #ad
 Link: https://buff.ly/aSAtPTP
 Image description: [no alt text supplied; image omitted]
-Engagement: like=108 repost=20 reply=1 quote=1
+Engagement: like=109 repost=20 reply=1 quote=1
 
 --- 14/47 | post | 2026-12-26T19:32:26.241Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5lu242ph723
@@ -268,7 +268,7 @@ Square Enix sale on GMG buff.ly/xSUd4x3 #ad
 GMG XP Signup to get extra discount buff.ly/plC26zr
 Link: https://buff.ly/xSUd4x3
 Link: https://buff.ly/plC26zr
-Engagement: like=34 repost=8 reply=3 quote=2
+Engagement: like=35 repost=9 reply=3 quote=2
 
 --- 18/47 | post | 2026-12-26T19:06:59.225Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5lsmlrk7g24
@@ -293,7 +293,7 @@ Link: https://amzn.to/4AcUlMq
 Link: https://buff.ly/Gb4UXfY
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=108 repost=21 reply=2 quote=2
+Engagement: like=109 repost=21 reply=2 quote=2
 
 --- 20/47 | post | 2026-12-26T18:19:57.047Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5lpyi7sbk2a
@@ -317,7 +317,7 @@ Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=50 repost=6 reply=0 quote=0
+Engagement: like=52 repost=6 reply=0 quote=0
 
 --- 21/47 | post | 2026-12-26T18:05:09.439Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5lp5zvduk2r
@@ -354,7 +354,7 @@ Link: https://buff.ly/PgUTE9t
 Link: https://buff.ly/4bi4BOg
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=15 repost=1 reply=0 quote=0
+Engagement: like=16 repost=1 reply=0 quote=0
 
 --- 23/47 | post | 2026-12-26T17:41:01.959Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5lnsvggo72p
@@ -379,7 +379,7 @@ Link: https://buff.ly/lmNUKta
 Link: https://buff.ly/x5M15LM
 Link: https://buff.ly/j0nNH1i
 Image description: [no alt text supplied; image omitted]
-Engagement: like=24 repost=2 reply=0 quote=1
+Engagement: like=25 repost=2 reply=0 quote=1
 
 --- 25/47 | post | 2026-12-26T17:37:12.235Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5lnm2a3ws2a
@@ -399,7 +399,7 @@ Link: https://buff.ly/u3jgusR
 Link: https://buff.ly/bFxM4Bq
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=29 repost=4 reply=0 quote=1
+Engagement: like=30 repost=4 reply=0 quote=1
 
 --- 26/47 | post | 2026-12-26T17:05:18.527Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5llsz6aks2a
@@ -418,7 +418,7 @@ Square Enix sale on GMG buff.ly/xSUd4x3 #ad
 GMG XP Signup to get extra discount buff.ly/plC26zr
 Link: https://buff.ly/xSUd4x3
 Link: https://buff.ly/plC26zr
-Engagement: like=57 repost=7 reply=1 quote=1
+Engagement: like=58 repost=7 reply=1 quote=1
 
 --- 27/47 | post | 2026-12-26T16:43:40.166Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5lkmcxewc2a
@@ -439,7 +439,7 @@ Created: 2026-12-26T16:38:27.398Z
 Last chance to preorder Shadow of the Tomb Raider Definitive Edition (Switch 2) Standard/CE on LRG buff.ly/Twq1gOf #ad
 Link: https://buff.ly/Twq1gOf
 Image description: [no alt text supplied; image omitted]
-Engagement: like=39 repost=2 reply=3 quote=1
+Engagement: like=41 repost=2 reply=3 quote=1
 
 --- 29/47 | post | 2026-12-26T16:31:24.229Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5ljwf7zgq2o
@@ -449,7 +449,7 @@ Created: 2026-12-26T16:31:24.229Z
 SanDisk 1TB Portable SSD, Up to 800MB/s, USB-C, USB 3.2 Gen 2 (New Open Box) is $76.12 on Woot buff.ly/b6JKLXw #ad
 Link: https://buff.ly/b6JKLXw
 Image description: [no alt text supplied; image omitted]
-Engagement: like=53 repost=5 reply=2 quote=0
+Engagement: like=54 repost=5 reply=2 quote=0
 
 --- 30/47 | post | 2026-12-26T16:11:11.210Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5lisac2j22a
@@ -474,7 +474,7 @@ Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=47 repost=3 reply=0 quote=0
+Engagement: like=48 repost=3 reply=0 quote=0
 
 --- 31/47 | post | 2026-12-26T16:04:44.837Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5ligpwktq2t
@@ -496,7 +496,7 @@ Nintendo Switch Pro Controller - The Legend of Zelda: Tears of the Kingdom Editi
 not the Switch 2 Pro Controller
 Link: https://buff.ly/VvRwdiK
 Image description: [no alt text supplied; image omitted]
-Engagement: like=27 repost=1 reply=0 quote=1
+Engagement: like=29 repost=1 reply=0 quote=1
 
 --- 33/47 | post | 2026-12-26T16:03:37.845Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5lieq27vi2t
@@ -506,7 +506,7 @@ Created: 2026-12-26T16:03:37.845Z
 Nintendo Switch 2 Console (Grade A Refurbished) Open Box is $413.75 on Woot buff.ly/DwxqYlG #ad
 Link: https://buff.ly/DwxqYlG
 Image description: [no alt text supplied; image omitted]
-Engagement: like=23 repost=4 reply=0 quote=0
+Engagement: like=24 repost=4 reply=0 quote=0
 
 --- 34/47 | post | 2026-12-26T16:00:12.339Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5li6m2nsk2m
@@ -516,7 +516,7 @@ Created: 2026-12-26T16:00:12.339Z
 UNBEATABLE is free on Epic Games Store for the next 24 hours. Another mystery title tomorrow buff.ly/RKcEC5B
 Link: https://buff.ly/RKcEC5B
 Image description: [no alt text supplied; image omitted]
-Engagement: like=203 repost=61 reply=7 quote=53
+Engagement: like=205 repost=64 reply=7 quote=53
 
 --- 35/47 | post | 2026-12-26T16:00:03.586Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5li6drf3p24
@@ -540,7 +540,7 @@ Link: https://buff.ly/0rZFUwK
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=55 repost=5 reply=6 quote=2
+Engagement: like=56 repost=5 reply=6 quote=2
 
 --- 37/47 | post | 2026-12-26T15:51:42.275Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5lhpfivik2a
@@ -559,7 +559,7 @@ Quoted created: 2026-12-26T14:30:40.786Z
 What Remains of Edith Finch (PS4) restocked at VGP ($40 US Dollars) buff.ly/9BMQU7O #ad
 Link: https://buff.ly/9BMQU7O
 Image description: [no alt text supplied; image omitted]
-Engagement: like=13 repost=1 reply=2 quote=1
+Engagement: like=15 repost=1 reply=2 quote=1
 
 --- 38/47 | post | 2026-12-26T15:29:26.681Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5lghlrwf22a
@@ -570,7 +570,7 @@ Pokémon: Sun & Moon Complete Manga Box Set is $51.28 on Amazon amzn.to/3MDWL2L 
 Link: https://amzn.to/3MDWL2L
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=40 repost=6 reply=0 quote=0
+Engagement: like=41 repost=6 reply=0 quote=0
 
 --- 39/47 | post | 2026-12-26T15:25:17.914Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5lga6k3vs2a
@@ -643,7 +643,7 @@ All VGP deals buff.ly/B2wm2B6 #ad
 Link: https://buff.ly/gqEokK6
 Link: https://buff.ly/B2wm2B6
 Image description: [no alt text supplied; image omitted]
-Engagement: like=38 repost=5 reply=1 quote=1
+Engagement: like=41 repost=5 reply=1 quote=1
 
 --- 43/47 | post | 2026-12-26T14:40:43.487Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5ldqhz2s22m

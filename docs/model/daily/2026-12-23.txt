@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-23
-Updated: 2026-12-27T08:42:23.917305Z
+Updated: 2026-12-27T15:44:52.702607Z
 Timezone: America/Los_Angeles
 Count: 76
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -108,7 +108,7 @@ Link: https://buff.ly/mDoaKjJ
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=64 repost=9 reply=5 quote=9
+Engagement: like=63 repost=9 reply=5 quote=10
 
 --- 9/76 | post | 2026-12-23T21:12:02.589Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5ei7h7hre2k
@@ -125,7 +125,7 @@ Link: https://buff.ly/OOiGBrU
 Link: https://buff.ly/1wxOkGv
 Link: https://buff.ly/XjqPUGM
 Image description: [no alt text supplied; image omitted]
-Engagement: like=16 repost=3 reply=0 quote=1
+Engagement: like=15 repost=3 reply=0 quote=1
 
 --- 10/76 | post | 2026-12-23T20:42:00.000Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5egjuyotk23
