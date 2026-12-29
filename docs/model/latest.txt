@@ -1,5 +1,5 @@
 Wario64 latest completed digest 2026-12-28
-Updated: 2026-12-29T16:38:28.563334Z
+Updated: 2026-12-29T22:29:12.568005Z
 Timezone: America/Los_Angeles
 Count: 47
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -23,7 +23,7 @@ Link: https://buff.ly/lKby8k5
 Link: https://amzn.to/4BXBLbg
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=34 repost=7 reply=0 quote=0
+Engagement: like=36 repost=8 reply=0 quote=0
 
 --- 2/47 | post | 2026-12-28T23:22:04.175Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5rbskjdpk2y
@@ -53,7 +53,7 @@ Link: https://buff.ly/L1oHw3w
 Link: https://buff.ly/UxdSTHR
 Link: https://buff.ly/FKxCjJw
 Image description: [no alt text supplied; image omitted]
-Engagement: like=80 repost=20 reply=1 quote=9
+Engagement: like=88 repost=20 reply=2 quote=9
 
 --- 4/47 | post | 2026-12-28T23:01:43.617Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5rao6msle2t
@@ -63,7 +63,7 @@ Created: 2026-12-28T23:01:43.617Z
 1 month of Humble Choice is $8 w/ code NEWYEAR27 buff.ly/ZMbIpD0 #ad
 Link: https://buff.ly/ZMbIpD0
 Image description: [no alt text supplied; image omitted]
-Engagement: like=29 repost=2 reply=4 quote=3
+Engagement: like=30 repost=2 reply=4 quote=3
 
 --- 5/47 | post | 2026-12-28T22:21:35.451Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5r6gg3e372m
@@ -101,7 +101,7 @@ Square Enix sale on GMG buff.ly/xSUd4x3 #ad
 GMG XP Signup to get extra discount buff.ly/plC26zr
 Link: https://buff.ly/xSUd4x3
 Link: https://buff.ly/plC26zr
-Engagement: like=29 repost=11 reply=0 quote=1
+Engagement: like=28 repost=11 reply=0 quote=1
 
 --- 7/47 | post | 2026-12-28T21:19:05.599Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5r2wnwfmf2m
@@ -162,7 +162,7 @@ Phantom Breaker: Battle Grounds Ultimate (Steam) w/ 12 more games is $10 on Humb
 Link: https://buff.ly/MaqAKe8
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=14 repost=3 reply=0 quote=0
+Engagement: like=15 repost=3 reply=0 quote=0
 
 --- 12/47 | post | 2026-12-28T19:42:01.750Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5qvj3t5xp2s
@@ -172,7 +172,7 @@ Created: 2026-12-28T19:42:01.750Z
 PaRappa the Rapper - Stage Clear t-shirt (by ilustrata) is $24 at The Yetee (today only) buff.ly/GI6wFrB #ad
 Link: https://buff.ly/GI6wFrB
 Image description: [no alt text supplied; image omitted]
-Engagement: like=138 repost=22 reply=1 quote=1
+Engagement: like=142 repost=23 reply=1 quote=1
 
 --- 13/47 | post | 2026-12-28T19:24:50.694Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5qukegapk2d
@@ -219,7 +219,7 @@ Link: https://buff.ly/UTO6jwo
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=34 repost=10 reply=0 quote=1
+Engagement: like=36 repost=11 reply=0 quote=1
 
 --- 15/47 | post | 2026-12-28T18:47:57.248Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5qsifixks2y
@@ -268,7 +268,7 @@ Link: https://buff.ly/KsKA13A
 Languages: en
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=38 repost=5 reply=0 quote=2
+Engagement: like=39 repost=5 reply=0 quote=2
 
 --- 18/47 | post | 2026-12-28T18:18:04.398Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5qqsxtjsn2g
@@ -282,7 +282,7 @@ Link: https://buff.ly/d2MCqXC
 Link: https://buff.ly/OtJs6yh
 Link: https://buff.ly/SPAyCX0
 Image description: [no alt text supplied; image omitted]
-Engagement: like=33 repost=3 reply=1 quote=0
+Engagement: like=34 repost=3 reply=1 quote=0
 
 --- 19/47 | post | 2026-12-28T18:14:29.161Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5qqmkgz422y
@@ -299,7 +299,7 @@ Quoted created: 2026-12-17T18:00:28.466Z
 Steam winter sale buff.ly/EiGgU2M
 Link: https://buff.ly/EiGgU2M
 Image description: [no alt text supplied; image omitted]
-Engagement: like=16 repost=2 reply=0 quote=0
+Engagement: like=17 repost=2 reply=0 quote=0
 
 --- 20/47 | post | 2026-12-28T17:56:01.444Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5qplk7hwa2k
@@ -313,7 +313,7 @@ Link: https://buff.ly/CPAtZY0
 Link: https://buff.ly/JJewCjq
 Link: https://buff.ly/35A5z2Z
 Image description: [no alt text supplied; image omitted]
-Engagement: like=30 repost=2 reply=0 quote=2
+Engagement: like=31 repost=2 reply=0 quote=2
 
 --- 21/47 | post | 2026-12-28T17:41:02.274Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5qoqqniv22s
@@ -323,7 +323,7 @@ Created: 2026-12-28T17:41:02.274Z
 Pikmin/Ocarina - Little Melodies t-shirt (by Pop Culture Wizard) is $24 at The Yetee (today only) buff.ly/GI6wFrB #ad
 Link: https://buff.ly/GI6wFrB
 Image description: [no alt text supplied; image omitted]
-Engagement: like=168 repost=36 reply=0 quote=1
+Engagement: like=171 repost=36 reply=0 quote=1
 
 --- 22/47 | post | 2026-12-28T17:18:45.995Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5qniwbnjj2k
@@ -364,7 +364,7 @@ Square Enix sale on GMG buff.ly/xSUd4x3 #ad
 GMG XP Signup to get extra discount buff.ly/plC26zr
 Link: https://buff.ly/xSUd4x3
 Link: https://buff.ly/plC26zr
-Engagement: like=39 repost=8 reply=1 quote=2
+Engagement: like=40 repost=9 reply=1 quote=2
 
 --- 24/47 | post | 2026-12-28T16:53:06.170Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5qm2znx7c2y
@@ -438,7 +438,7 @@ Created: 2026-12-28T15:39:06.061Z
 Psychonauts 1 & 2 / What Remains of Edith Finch (PS4) up for order at VGP ($27.87/$38.33 US Dollars) buff.ly/zPqPMhz #ad
 Link: https://buff.ly/zPqPMhz
 Image description: [no alt text supplied; image omitted]
-Engagement: like=42 repost=1 reply=0 quote=3
+Engagement: like=43 repost=1 reply=0 quote=3
 
 --- 29/47 | post | 2026-12-28T15:37:44.027Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5qhub4yru2m
@@ -448,7 +448,7 @@ Created: 2026-12-28T15:37:44.027Z
 What Remains of Edith Finch (PS4) up for order at VGP ($38.33 US Dollars - backorder ETA Jan/Feb 2027) buff.ly/9BMQU7O #ad
 Link: https://buff.ly/9BMQU7O
 Image description: [no alt text supplied; image omitted]
-Engagement: like=20 repost=0 reply=0 quote=0
+Engagement: like=22 repost=0 reply=0 quote=0
 
 --- 30/47 | post | 2026-12-28T15:16:41.790Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5qgonaplkao
@@ -475,7 +475,7 @@ Created: 2026-12-28T14:45:36.326Z
 Echo Weaver (PS5/Switch 2 on cart) English/Asia import up for preorder on VGP ($38/$45 US Dollars) buff.ly/pRgClTx #ad
 Link: https://buff.ly/pRgClTx
 Image description: [no alt text supplied; image omitted]
-Engagement: like=24 repost=0 reply=1 quote=0
+Engagement: like=25 repost=0 reply=1 quote=0
 
 --- 32/47 | post | 2026-12-28T14:29:13.195Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5qdzqqmkz2l
@@ -495,7 +495,7 @@ Link: https://buff.ly/NWKsT0N
 Link: https://buff.ly/Lm3EiTn
 Link: https://buff.ly/GzHmQ6n
 Image description: [no alt text supplied; image omitted]
-Engagement: like=20 repost=0 reply=0 quote=0
+Engagement: like=21 repost=0 reply=0 quote=0
 
 --- 33/47 | post | 2026-12-28T14:25:52.442Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5qdtrdi2m2r
@@ -527,7 +527,7 @@ Link: https://buff.ly/rEF0WnA
 Link: https://buff.ly/P8hgG6x
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=22 repost=3 reply=0 quote=1
+Engagement: like=23 repost=3 reply=0 quote=1
 
 --- 35/47 | post | 2026-12-28T14:13:07.587Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5qd4xqjwc2y
@@ -550,7 +550,7 @@ Created: 2026-12-28T14:10:27.692Z
 Sony PlayStation Store $100 Gift Card Code is $86.86 on Newegg w/ code ACSF334 buff.ly/2YRD8V8 #ad
 Link: https://buff.ly/2YRD8V8
 Image description: [no alt text supplied; image omitted]
-Engagement: like=11 repost=0 reply=0 quote=0
+Engagement: like=12 repost=0 reply=0 quote=0
 
 --- 37/47 | post | 2026-12-28T14:09:03.013Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5qcvojqpw27
@@ -585,7 +585,7 @@ Link: https://buff.ly/otsBvep
 Link: https://buff.ly/E8TtsO7
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=14 repost=2 reply=0 quote=1
+Engagement: like=15 repost=2 reply=0 quote=1
 
 --- 39/47 | post | 2026-12-28T14:04:45.596Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5qcnz22tn2m
@@ -601,7 +601,7 @@ Wallet limit is $800
 Link: https://buff.ly/1mPSEbr
 Link: https://buff.ly/GaIVUhz
 Image description: [no alt text supplied; image omitted]
-Engagement: like=26 repost=2 reply=0 quote=0
+Engagement: like=27 repost=2 reply=0 quote=0
 
 --- 40/47 | post | 2026-12-28T14:03:01.546Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5qckvsmt52r
@@ -613,7 +613,7 @@ PNP buff.ly/7S48FTD #ad
 Link: https://buff.ly/W2NGUb0
 Link: https://buff.ly/7S48FTD
 Image description: [no alt text supplied; image omitted]
-Engagement: like=31 repost=6 reply=0 quote=2
+Engagement: like=32 repost=6 reply=0 quote=2
 
 --- 41/47 | post | 2026-12-28T06:04:58.538Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5phu3njx22s
@@ -692,4 +692,4 @@ Link: https://buff.ly/QMwBzZZ
 Link: https://buff.ly/PzzAeJm
 Link: https://buff.ly/Y4QUuTQ
 Image description: [no alt text supplied; image omitted]
-Engagement: like=37 repost=15 reply=0 quote=4
+Engagement: like=37 repost=15 reply=0 quote=5
