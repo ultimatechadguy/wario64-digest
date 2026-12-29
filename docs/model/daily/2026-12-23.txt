@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-23
-Updated: 2026-12-28T16:59:06.809700Z
+Updated: 2026-12-29T01:01:26.496444Z
 Timezone: America/Los_Angeles
 Count: 76
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -326,7 +326,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=32 repost=2 reply=1 quote=3
+Engagement: like=31 repost=2 reply=1 quote=2
 
 --- 24/76 | post | 2026-12-23T18:04:24.675Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5e5pwoqcz24
