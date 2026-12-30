@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-28
-Updated: 2026-12-30T10:35:25.962068Z
+Updated: 2026-12-30T18:01:28.462331Z
 Timezone: America/Los_Angeles
 Count: 47
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -23,7 +23,7 @@ Link: https://buff.ly/lKby8k5
 Link: https://amzn.to/4BXBLbg
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=36 repost=8 reply=0 quote=0
+Engagement: like=36 repost=9 reply=0 quote=0
 
 --- 2/47 | post | 2026-12-28T23:22:04.175Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5rbskjdpk2y
@@ -77,7 +77,7 @@ Link: https://buff.ly/1Vvi1ac
 Link: https://buff.ly/jCCoBBU
 Link: https://buff.ly/4bLbblr
 Image description: [no alt text supplied; image omitted]
-Engagement: like=21 repost=5 reply=3 quote=2
+Engagement: like=22 repost=5 reply=3 quote=2
 
 --- 6/47 | post | 2026-12-28T21:42:00.000Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5r47uupfp2r
@@ -172,7 +172,7 @@ Created: 2026-12-28T19:42:01.750Z
 PaRappa the Rapper - Stage Clear t-shirt (by ilustrata) is $24 at The Yetee (today only) buff.ly/GI6wFrB #ad
 Link: https://buff.ly/GI6wFrB
 Image description: [no alt text supplied; image omitted]
-Engagement: like=147 repost=23 reply=1 quote=1
+Engagement: like=148 repost=24 reply=1 quote=1
 
 --- 13/47 | post | 2026-12-28T19:24:50.694Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5qukegapk2d
@@ -323,7 +323,7 @@ Created: 2026-12-28T17:41:02.274Z
 Pikmin/Ocarina - Little Melodies t-shirt (by Pop Culture Wizard) is $24 at The Yetee (today only) buff.ly/GI6wFrB #ad
 Link: https://buff.ly/GI6wFrB
 Image description: [no alt text supplied; image omitted]
-Engagement: like=171 repost=36 reply=0 quote=1
+Engagement: like=172 repost=36 reply=0 quote=1
 
 --- 22/47 | post | 2026-12-28T17:18:45.995Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5qniwbnjj2k
