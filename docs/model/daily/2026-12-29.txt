@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-29
-Updated: 2026-12-31T03:51:21.324528Z
+Updated: 2026-12-31T11:50:32.970799Z
 Timezone: America/Los_Angeles
 Count: 66
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -98,7 +98,7 @@ Link: https://buff.ly/IB2LBbO
 Link: https://buff.ly/C9eTLcU
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=42 repost=12 reply=0 quote=4
+Engagement: like=43 repost=12 reply=0 quote=4
 
 --- 8/66 | post | 2026-12-29T21:05:35.179Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5tkngdrck2g
@@ -304,7 +304,7 @@ Phat! Atelier Ryza: Ever Darkness & The Secret Hideout: Ryza (Reisalin Stout) 1:
 Link: https://amzn.to/40WnRp1
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=152 repost=11 reply=2 quote=3
+Engagement: like=153 repost=11 reply=2 quote=3
 
 --- 25/66 | post | 2026-12-29T18:13:55.315Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5tb2hnyng2t
@@ -326,7 +326,7 @@ Steam Deck 1TB OLED - Valve Certified Refurbished showing available on Steam (US
 Link: https://store.steampowered.com/sale/steamdeckrefurbished/
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=65 repost=4 reply=8 quote=3
+Engagement: like=66 repost=4 reply=8 quote=3
 
 --- 27/66 | post | 2026-12-29T17:55:38.746Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5t7zrua7c2h
@@ -616,7 +616,7 @@ Link: https://buff.ly/tpgtkO2
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=69 repost=11 reply=1 quote=2
+Engagement: like=70 repost=11 reply=1 quote=2
 
 --- 48/66 | post | 2026-12-29T14:27:43.603Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5sufyqxhp2k
@@ -808,7 +808,7 @@ Created: 2026-12-29T06:02:36.262Z
 Final Fantasy apparel at The Yetee (available for 24 hours) buff.ly/GI6wFrB #ad
 Link: https://buff.ly/GI6wFrB
 Image description: [no alt text supplied; image omitted]
-Engagement: like=65 repost=30 reply=0 quote=4
+Engagement: like=66 repost=30 reply=0 quote=4
 
 --- 62/66 | post | 2026-12-29T06:02:16.564Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5ry66ovba23
