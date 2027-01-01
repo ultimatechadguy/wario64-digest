@@ -1,5 +1,5 @@
 Wario64 digest 2026-12-30
-Updated: 2027-01-01T00:49:20.693008Z
+Updated: 2027-01-01T07:45:05.987330Z
 Timezone: America/Los_Angeles
 Count: 41
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -99,7 +99,7 @@ Link: https://buff.ly/zn9v8GC
 Link: https://buff.ly/K4YDPIx
 Link: https://buff.ly/YmBxI14
 Image description: [no alt text supplied; image omitted]
-Engagement: like=41 repost=1 reply=0 quote=1
+Engagement: like=42 repost=1 reply=0 quote=1
 
 --- 8/41 | post | 2026-12-30T20:52:22.645Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5w2eq4evu2l
@@ -173,7 +173,7 @@ Created: 2026-12-30T19:43:01.836Z
 Kirby - I Don't t-shirt (by Lucia Sancho) is $24 at The Yetee (today only) buff.ly/GI6wFrB #ad
 Link: https://buff.ly/GI6wFrB
 Image description: [no alt text supplied; image omitted]
-Engagement: like=529 repost=101 reply=3 quote=8
+Engagement: like=531 repost=101 reply=3 quote=8
 
 --- 14/41 | post | 2026-12-30T19:38:25.054Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5vwai3pio2g
@@ -192,7 +192,7 @@ Link: https://buff.ly/rXnSnBh
 Link: https://buff.ly/HTg15VK
 Link: https://buff.ly/eMQjYnQ
 Image description: [no alt text supplied; image omitted]
-Engagement: like=52 repost=21 reply=0 quote=3
+Engagement: like=51 repost=21 reply=0 quote=3
 
 --- 15/41 | post | 2026-12-30T19:18:00.000Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5vv44sknp2g
@@ -261,7 +261,7 @@ Virtue and a Sledgehammer is $11.99 on Steam buff.ly/53ir0qz
 Link: https://buff.ly/53ir0qz
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=78 repost=23 reply=2 quote=3
+Engagement: like=84 repost=26 reply=2 quote=3
 
 --- 20/41 | post | 2026-12-30T18:24:01.286Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5vs3gyewc2e
@@ -450,7 +450,7 @@ $20.99 Steam buff.ly/iOCxBMC
 Link: https://buff.ly/WBfqWsP
 Link: https://buff.ly/iOCxBMC
 Image description: [no alt text supplied; image omitted]
-Engagement: like=22 repost=3 reply=1 quote=1
+Engagement: like=23 repost=3 reply=1 quote=1
 
 --- 36/41 | post | 2026-12-30T14:04:31.864Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5vdlgxcqx2o
@@ -463,7 +463,7 @@ Direct link to redeem on GOG (must be logged in) buff.ly/3NLY1O8
 Link: https://buff.ly/P1Lnlt4
 Link: https://buff.ly/3NLY1O8
 Image description: [no alt text supplied; image omitted]
-Engagement: like=51 repost=16 reply=0 quote=0
+Engagement: like=53 repost=16 reply=0 quote=0
 
 --- 37/41 | post | 2026-12-30T14:02:17.745Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5vdhgwgls2e
