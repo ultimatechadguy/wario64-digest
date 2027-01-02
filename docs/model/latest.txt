@@ -1,5 +1,5 @@
 Wario64 latest completed digest 2027-01-01
-Updated: 2027-01-02T02:47:24.716239Z
+Updated: 2027-01-02T09:40:28.901721Z
 Timezone: America/Los_Angeles
 Count: 60
 Format: complete post text and text metadata; no images, avatars, thumbnails or media downloads.
@@ -25,7 +25,7 @@ Link: https://buff.ly/UNX1Lyz
 Link: https://buff.ly/LlsT1K7
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=27 repost=10 reply=0 quote=1
+Engagement: like=35 repost=11 reply=0 quote=1
 
 --- 2/60 | repost | 2027-01-01T23:29:35.749Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62g57tj3w23#repost:2027-01-01T23:29:35.749Z
@@ -37,7 +37,7 @@ Target buff.ly/ej9urTo #ad
 Link: https://buff.ly/mGOpILB
 Link: https://buff.ly/ej9urTo
 Image description: [no alt text supplied; image omitted]
-Engagement: like=111 repost=9 reply=7 quote=11
+Engagement: like=116 repost=9 reply=7 quote=11
 
 --- 3/60 | post | 2027-01-01T23:07:01.835Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n63ctdxatx2m
@@ -47,7 +47,7 @@ Created: 2027-01-01T23:07:01.835Z
 5D Chess With Multiverse Time Travel is $5.51 on Steam buff.ly/rm7H7s5
 Link: https://buff.ly/rm7H7s5
 Image description: [no alt text supplied; image omitted]
-Engagement: like=45 repost=11 reply=0 quote=3
+Engagement: like=55 repost=13 reply=0 quote=3
 
 --- 4/60 | post | 2027-01-01T22:56:02.104Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n63c7onpqs2a
@@ -58,7 +58,7 @@ Far Far West (Steam early access) is $12.04 on Gamebillet buff.ly/jMuaDNO
 Link: https://buff.ly/jMuaDNO
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=16 repost=4 reply=0 quote=0
+Engagement: like=22 repost=5 reply=0 quote=0
 
 --- 5/60 | post | 2027-01-01T22:18:49.860Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n63a55x3fw2n
@@ -73,7 +73,7 @@ Link: https://buff.ly/LquPN1q
 Link: https://buff.ly/sIMvIXP
 Link: https://buff.ly/ho8zkE8
 Image description: [no alt text supplied; image omitted]
-Engagement: like=17 repost=1 reply=0 quote=0
+Engagement: like=21 repost=1 reply=0 quote=0
 
 --- 6/60 | repost | 2027-01-01T22:04:49.246Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62enmkznj2k#repost:2027-01-01T22:04:49.246Z
@@ -83,7 +83,7 @@ Created: 2027-01-01T14:06:57.293Z
 Sandisk 512GB GamePLAY microSD Express Card - Works with Nintendo Switch 2 is $69.99 at Costco buff.ly/4MdWQBU
 Link: https://buff.ly/4MdWQBU
 Image description: [no alt text supplied; image omitted]
-Engagement: like=100 repost=18 reply=1 quote=2
+Engagement: like=103 repost=18 reply=1 quote=3
 
 --- 7/60 | post | 2027-01-01T22:03:41.614Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n637c3nmws2f
@@ -94,7 +94,7 @@ KPop Demon Hunters (The Criterion Collection) [4K UHD + Blu-ray] is $30.78 on Am
 Link: https://amzn.to/4iChRdL
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=31 repost=0 reply=0 quote=0
+Engagement: like=34 repost=0 reply=0 quote=0
 
 --- 8/60 | post | 2027-01-01T21:56:45.759Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n636vp2rjc2f
@@ -107,7 +107,7 @@ Link: https://amzn.to/4C1mgil
 Link: https://buff.ly/vNLJ8aW
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=30 repost=6 reply=3 quote=8
+Engagement: like=35 repost=6 reply=4 quote=8
 
 --- 9/60 | post | 2027-01-01T21:54:27.942Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n636rlo57f27
@@ -119,7 +119,7 @@ Link: https://buff.ly/zmYPcDf
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=30 repost=1 reply=0 quote=1
+Engagement: like=39 repost=2 reply=0 quote=1
 
 --- 10/60 | post | 2027-01-01T21:46:46.281Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n636dtfcie2r
@@ -128,7 +128,7 @@ Author: wario64.bsky.social
 Created: 2027-01-01T21:46:46.281Z
 Sonic the Hedgehog 4 figures available to order at Walmart buff.ly/ikGvSaL #ad
 Link: https://buff.ly/ikGvSaL
-Engagement: like=38 repost=2 reply=0 quote=4
+Engagement: like=43 repost=3 reply=0 quote=4
 
 --- 11/60 | post | 2027-01-01T21:41:34.189Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n6362jtrko2g
@@ -144,7 +144,7 @@ Link: https://buff.ly/FllC5j8
 Link: https://buff.ly/em5fyPk
 Link: https://buff.ly/DkbpBYh
 Image description: [no alt text supplied; image omitted]
-Engagement: like=14 repost=0 reply=0 quote=1
+Engagement: like=17 repost=0 reply=0 quote=1
 
 --- 12/60 | post | 2027-01-01T21:19:04.108Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n634sccptf23
@@ -160,7 +160,7 @@ Link: https://buff.ly/vdxWEZU
 Link: https://buff.ly/fCXtyX8
 Link: https://buff.ly/MtrcZ8x
 Image description: [no alt text supplied; image omitted]
-Engagement: like=32 repost=2 reply=0 quote=0
+Engagement: like=35 repost=2 reply=0 quote=0
 
 --- 13/60 | post | 2027-01-01T21:05:38.676Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n6342c6um52m
@@ -170,7 +170,7 @@ Created: 2027-01-01T21:05:38.676Z
 Megabonk is $5.49 on Steam buff.ly/e5of9hB
 Link: https://buff.ly/e5of9hB
 Image description: [no alt text supplied; image omitted]
-Engagement: like=44 repost=4 reply=2 quote=3
+Engagement: like=49 repost=4 reply=2 quote=3
 
 --- 14/60 | post | 2027-01-01T20:56:48.344Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n633kicewk2f
@@ -183,7 +183,7 @@ Link: https://amzn.to/3OmJlpv
 Link: https://buff.ly/xdO8M5T
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=38 repost=2 reply=1 quote=1
+Engagement: like=43 repost=3 reply=1 quote=1
 
 --- 15/60 | post | 2027-01-01T20:32:28.170Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n6326xrctc2f
@@ -196,7 +196,7 @@ Link: https://buff.ly/w03zvEk
 Link: https://buff.ly/V8o40cm
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=33 repost=7 reply=0 quote=1
+Engagement: like=38 repost=8 reply=0 quote=1
 
 --- 16/60 | post | 2027-01-01T20:11:05.710Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62yyqqzdk2g
@@ -209,7 +209,7 @@ add more games to save more ($7.50 or less per game)
 Link: https://buff.ly/f7YGAj5
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=15 repost=1 reply=1 quote=1
+Engagement: like=16 repost=1 reply=1 quote=1
 
 --- 17/60 | post | 2027-01-01T19:56:30.597Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62y6obwvr2o
@@ -223,7 +223,7 @@ Link: https://buff.ly/VJLXgtB
 Link: https://buff.ly/JjT3cYm
 Link: https://buff.ly/hDeBrqh
 Image description: [no alt text supplied; image omitted]
-Engagement: like=11 repost=0 reply=0 quote=0
+Engagement: like=12 repost=0 reply=0 quote=0
 
 --- 18/60 | post | 2027-01-01T19:39:01.979Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62x7gab6l2k
@@ -233,7 +233,7 @@ Created: 2027-01-01T19:39:01.979Z
 Fire Emblem - Death by 1000 Reinforcements t-shirt (by HelloWinter) is $24 at The Yetee (today only) buff.ly/GI6wFrB #ad
 Link: https://buff.ly/GI6wFrB
 Image description: [no alt text supplied; image omitted]
-Engagement: like=110 repost=26 reply=1 quote=4
+Engagement: like=118 repost=27 reply=1 quote=4
 
 --- 19/60 | post | 2027-01-01T19:32:36.568Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62wtwq3hs2g
@@ -245,7 +245,7 @@ $9.09 on Steam buff.ly/LKSnotm
 Link: https://buff.ly/JMToPKA
 Link: https://buff.ly/LKSnotm
 Image description: [no alt text supplied; image omitted]
-Engagement: like=39 repost=11 reply=1 quote=0
+Engagement: like=43 repost=11 reply=1 quote=0
 
 --- 20/60 | post | 2027-01-01T19:23:02.428Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62wct6ss72g
@@ -257,7 +257,7 @@ $2.99 GOG buff.ly/7QDhSZL #ad
 Link: https://buff.ly/Oh9jAjb
 Link: https://buff.ly/7QDhSZL
 Image description: [no alt text supplied; image omitted]
-Engagement: like=118 repost=46 reply=3 quote=3
+Engagement: like=123 repost=47 reply=3 quote=3
 
 --- 21/60 | post | 2027-01-01T19:16:21.610Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62vwuv3x42p
@@ -269,7 +269,7 @@ $3.75 GOG buff.ly/8L41Ene #ad
 Link: https://buff.ly/ML4MtII
 Link: https://buff.ly/8L41Ene
 Image description: [no alt text supplied; image omitted]
-Engagement: like=44 repost=16 reply=0 quote=1
+Engagement: like=45 repost=16 reply=0 quote=2
 
 --- 22/60 | post | 2027-01-01T18:39:02.728Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62tu5pn4b2g
@@ -283,7 +283,7 @@ Link: https://buff.ly/jPQzxYD
 Link: https://buff.ly/pIgqpGp
 Link: https://buff.ly/PnLfTko
 Image description: [no alt text supplied; image omitted]
-Engagement: like=30 repost=10 reply=0 quote=4
+Engagement: like=32 repost=10 reply=0 quote=4
 
 --- 23/60 | post | 2027-01-01T18:35:45.299Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62tobgncf2g
@@ -293,7 +293,7 @@ Created: 2027-01-01T18:35:45.299Z
 AOC - 27” QD-OLED, QHD, 240hz, G-Sync Compatible, .03ms, Gaming Monitor is $299.99 at Best Buy buff.ly/UTz0CGC #ad
 Link: https://buff.ly/UTz0CGC
 Image description: [no alt text supplied; image omitted]
-Engagement: like=17 repost=1 reply=0 quote=0
+Engagement: like=18 repost=1 reply=0 quote=0
 
 --- 24/60 | post | 2027-01-01T18:31:20.371Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62tgep2672n
@@ -310,7 +310,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=51 repost=3 reply=7 quote=13
+Engagement: like=54 repost=4 reply=7 quote=13
 
 --- 25/60 | post | 2027-01-01T18:23:20.259Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62sy2t2cd2g
@@ -319,7 +319,7 @@ Author: wario64.bsky.social
 Created: 2027-01-01T18:23:20.259Z
 Toy Box Blowout sale on Woot (buy 5 or more, get an extra 50% off at final checkout screen) buff.ly/U3uEslR #ad
 Link: https://buff.ly/U3uEslR
-Engagement: like=10 repost=0 reply=0 quote=0
+Engagement: like=11 repost=0 reply=0 quote=0
 
 --- 26/60 | post | 2027-01-01T18:19:26.147Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62sr3ornw2r
@@ -333,7 +333,7 @@ Link: https://buff.ly/XL0UMeZ
 Link: https://buff.ly/fgnqlhc
 Link: https://buff.ly/8IhwnJE
 Video description: [no description supplied; video omitted]
-Engagement: like=40 repost=6 reply=1 quote=0
+Engagement: like=44 repost=6 reply=1 quote=0
 
 --- 27/60 | post | 2027-01-01T17:43:04.319Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62qq2vcn42g
@@ -343,7 +343,7 @@ Created: 2027-01-01T17:43:04.319Z
 The Legend of Zelda - Hit Me With Your Best Shot t-shirt (by Paulo Gazola) is $24 at The Yetee (today only) buff.ly/GI6wFrB #ad
 Link: https://buff.ly/GI6wFrB
 Image description: [no alt text supplied; image omitted]
-Engagement: like=81 repost=9 reply=0 quote=1
+Engagement: like=88 repost=11 reply=0 quote=1
 
 --- 28/60 | post | 2027-01-01T17:12:24.870Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62ozanqhh2p
@@ -361,7 +361,7 @@ Link: https://buff.ly/PjdyJk4
 Link: https://buff.ly/AKm9DDc
 Link: https://buff.ly/CfOfkhj
 Image description: [no alt text supplied; image omitted]
-Engagement: like=29 repost=4 reply=1 quote=2
+Engagement: like=34 repost=5 reply=1 quote=2
 
 --- 29/60 | post | 2027-01-01T16:54:48.119Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62nzqqbpc2f
@@ -372,7 +372,7 @@ Returnal (Steam) is $17.17 on Gamebillet buff.ly/oCJkggx
 Link: https://buff.ly/oCJkggx
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=31 repost=3 reply=0 quote=1
+Engagement: like=34 repost=3 reply=0 quote=1
 
 --- 30/60 | post | 2027-01-01T16:33:46.704Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62mu5qx4k2f
@@ -385,7 +385,7 @@ Link: https://amzn.to/3XWAouL
 Link: https://buff.ly/txLCNsm
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=20 repost=1 reply=0 quote=0
+Engagement: like=21 repost=1 reply=0 quote=0
 
 --- 31/60 | post | 2027-01-01T16:23:22.450Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62mbkga322f
@@ -396,7 +396,7 @@ The Raid Collection (Blu-ray + Digital) is $11.51 on Amazon amzn.to/3W12S1M #ad
 Link: https://amzn.to/3W12S1M
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=44 repost=3 reply=2 quote=4
+Engagement: like=47 repost=4 reply=2 quote=4
 
 --- 32/60 | post | 2027-01-01T16:22:36.967Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62ma7273c2f
@@ -407,7 +407,7 @@ Tron: Ares - 4K + Blu-ray + Digital is $18.35 on Amazon  amzn.to/4uoU5aB #ad
 Link: https://amzn.to/4uoU5aB
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=20 repost=1 reply=0 quote=1
+Engagement: like=22 repost=1 reply=0 quote=1
 
 --- 33/60 | post | 2027-01-01T16:03:23.160Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62l5soqi22f
@@ -420,7 +420,7 @@ Link: https://buff.ly/W4p8ipz
 Link: https://buff.ly/suwCKhz
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=51 repost=6 reply=2 quote=3
+Engagement: like=52 repost=6 reply=2 quote=3
 
 --- 34/60 | post | 2027-01-01T15:48:49.882Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62kdryfvs27
@@ -434,7 +434,7 @@ Link: https://buff.ly/HXLo9xe
 Link: https://buff.ly/oiHuGen
 Link: https://buff.ly/OpLPySj
 Image description: [no alt text supplied; image omitted]
-Engagement: like=18 repost=1 reply=0 quote=0
+Engagement: like=19 repost=1 reply=0 quote=0
 
 --- 35/60 | post | 2027-01-01T15:40:01.520Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62jtzy5ek2f
@@ -447,7 +447,7 @@ Link: https://amzn.to/4kI83Rx
 Link: https://buff.ly/KaDu9uH
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=20 repost=0 reply=0 quote=1
+Engagement: like=22 repost=0 reply=0 quote=1
 
 --- 36/60 | post | 2027-01-01T15:30:13.187Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62jcivngc2f
@@ -463,7 +463,7 @@ Link: https://amzn.to/4AO9UsV
 Link: https://buff.ly/vJ3u6PE
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=46 repost=8 reply=4 quote=3
+Engagement: like=48 repost=8 reply=4 quote=3
 
 --- 37/60 | post | 2027-01-01T15:27:38.708Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62j5vmjaf2o
@@ -476,7 +476,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=26 repost=0 reply=0 quote=3
+Engagement: like=28 repost=0 reply=0 quote=3
 
 --- 38/60 | post | 2027-01-01T15:21:22.665Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62isoxgj22f
@@ -489,7 +489,7 @@ Link: https://amzn.to/4g3RYTG
 Link: https://buff.ly/fk3vaIR
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=13 repost=0 reply=0 quote=0
+Engagement: like=14 repost=0 reply=0 quote=0
 
 --- 39/60 | post | 2027-01-01T15:10:15.746Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62i6t2mtz24
@@ -499,7 +499,7 @@ Created: 2027-01-01T15:10:15.746Z
 Logitech MX Performance Keyboard and Mouse Combo (MX Keys S/MX Master 3S) is $99.99 at Costco buff.ly/ncLJxsa
 Link: https://buff.ly/ncLJxsa
 Image description: [no alt text supplied; image omitted]
-Engagement: like=20 repost=0 reply=1 quote=0
+Engagement: like=21 repost=0 reply=1 quote=0
 
 --- 40/60 | post | 2027-01-01T15:03:56.699Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62htjgyfs2f
@@ -512,7 +512,7 @@ Link: https://amzn.to/4jGV6WA
 Link: https://buff.ly/ZYLpB7U
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=15 repost=0 reply=0 quote=0
+Engagement: like=16 repost=0 reply=0 quote=0
 
 --- 41/60 | post | 2027-01-01T14:55:03.430Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62hdmuxu22f
@@ -530,7 +530,7 @@ Link: https://buff.ly/EGYR7q0
 Link: https://buff.ly/8Z9fGkZ
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=26 repost=0 reply=0 quote=0
+Engagement: like=27 repost=0 reply=0 quote=0
 
 --- 42/60 | post | 2027-01-01T14:51:07.113Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62h4lkc2o2s
@@ -543,7 +543,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=45 repost=0 reply=1 quote=3
+Engagement: like=49 repost=0 reply=1 quote=3
 
 --- 43/60 | post | 2027-01-01T14:46:58.661Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62gv6kyms2f
@@ -563,7 +563,7 @@ Link: https://buff.ly/r8ez2lD
 Link: https://buff.ly/9lhKp1W
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=13 repost=1 reply=0 quote=0
+Engagement: like=14 repost=1 reply=0 quote=0
 
 --- 44/60 | post | 2027-01-01T14:38:48.887Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62gglien22f
@@ -583,7 +583,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=49 repost=2 reply=0 quote=5
+Engagement: like=53 repost=2 reply=0 quote=5
 
 --- 45/60 | post | 2027-01-01T14:35:43.962Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62gb34qwk2f
@@ -594,7 +594,7 @@ CRKD Gibson SG Midnight Blue Edition Guitar Controller (PS5/PS4/PC) up for preor
 Link: https://amzn.to/4upTkOB
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=22 repost=0 reply=0 quote=0
+Engagement: like=23 repost=0 reply=0 quote=0
 
 --- 46/60 | post | 2027-01-01T14:33:34.500Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62g57tj3w23
@@ -606,7 +606,7 @@ Target buff.ly/ej9urTo #ad
 Link: https://buff.ly/mGOpILB
 Link: https://buff.ly/ej9urTo
 Image description: [no alt text supplied; image omitted]
-Engagement: like=111 repost=9 reply=7 quote=11
+Engagement: like=116 repost=9 reply=7 quote=11
 
 --- 47/60 | post | 2027-01-01T14:31:52.900Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62g26rch22f
@@ -625,7 +625,7 @@ Link: https://link.amazon/B0ept2AoN
 Link: https://buff.ly/ZWi22tr
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=18 repost=0 reply=0 quote=0
+Engagement: like=19 repost=0 reply=0 quote=0
 
 --- 48/60 | post | 2027-01-01T14:08:48.709Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62eqwpbdc2a
@@ -636,7 +636,7 @@ The Binding of Isaac: Repentance+ (Switch 2 on cart) available for order on Amaz
 Link: https://amzn.to/4BjN9OE
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=33 repost=1 reply=3 quote=5
+Engagement: like=35 repost=1 reply=4 quote=5
 
 --- 49/60 | post | 2027-01-01T14:06:57.293Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n62enmkznj2k
@@ -646,7 +646,7 @@ Created: 2027-01-01T14:06:57.293Z
 Sandisk 512GB GamePLAY microSD Express Card - Works with Nintendo Switch 2 is $69.99 at Costco buff.ly/4MdWQBU
 Link: https://buff.ly/4MdWQBU
 Image description: [no alt text supplied; image omitted]
-Engagement: like=100 repost=18 reply=1 quote=2
+Engagement: like=103 repost=18 reply=1 quote=3
 
 --- 50/60 | post | 2027-01-01T06:12:09.912Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5zk4mv5go2r
@@ -656,7 +656,7 @@ Created: 2027-01-01T06:12:09.912Z
 Energizer - 3-in-1 Metal 15W Magnetic MagSafe/Qi2 15W, Universal Charging Station/Stand is $17.99 at Best Buy buff.ly/KmTZ2iD #ad
 Link: https://buff.ly/KmTZ2iD
 Image description: [no alt text supplied; image omitted]
-Engagement: like=27 repost=0 reply=2 quote=0
+Engagement: like=28 repost=0 reply=2 quote=0
 
 --- 51/60 | post | 2027-01-01T06:02:48.639Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5zjlvmh2227
@@ -666,7 +666,7 @@ Created: 2027-01-01T06:02:48.639Z
 Woot Daily Deals buff.ly/C3MWv5z #ad
 Link: https://buff.ly/C3MWv5z
 Image description: [no alt text supplied; image omitted]
-Engagement: like=12 repost=0 reply=1 quote=0
+Engagement: like=13 repost=0 reply=1 quote=0
 
 --- 52/60 | post | 2027-01-01T06:00:42.631Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5zji5h2mn2p
@@ -676,7 +676,7 @@ Created: 2027-01-01T06:00:42.631Z
 New Year, Full Pantry sale on Woot buff.ly/qN4FJHX #ad
 Link: https://buff.ly/qN4FJHX
 Image description: [no alt text supplied; image omitted]
-Engagement: like=12 repost=0 reply=2 quote=0
+Engagement: like=13 repost=0 reply=2 quote=0
 
 --- 53/60 | post | 2027-01-01T06:00:27.453Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5zjhouzqb2g
@@ -689,7 +689,7 @@ Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=19 repost=1 reply=2 quote=1
+Engagement: like=20 repost=1 reply=2 quote=1
 
 --- 54/60 | post | 2027-01-01T05:21:44.326Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5zhchdmu22l
@@ -702,7 +702,7 @@ Link: https://link.amazon/B0ept2AoN
 Link: https://buff.ly/ZWi22tr
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=39 repost=1 reply=1 quote=1
+Engagement: like=40 repost=1 reply=1 quote=1
 
 --- 55/60 | post | 2027-01-01T05:16:33.106Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5zgz6l5xy23
@@ -713,7 +713,7 @@ new LEGO sets available at LEGO Store buff.ly/ymoqMvl #ad
 Link: https://buff.ly/ymoqMvl
 Image description: [no alt text supplied; image omitted]
 Image description: [no alt text supplied; image omitted]
-Engagement: like=25 repost=1 reply=0 quote=0
+Engagement: like=26 repost=1 reply=0 quote=0
 
 --- 56/60 | post | 2027-01-01T05:12:02.648Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5zgr4m7wk2l
@@ -723,7 +723,7 @@ Created: 2027-01-01T05:12:02.648Z
 Free hot or iced coffee at Dunkin w/ code FIRSTCUPOF2027 (redeem in app on rewards section)
 Languages: en
 Image description: [no alt text supplied; image omitted]
-Engagement: like=167 repost=36 reply=13 quote=7
+Engagement: like=168 repost=35 reply=13 quote=7
 
 --- 57/60 | post | 2027-01-01T02:01:37.167Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5z44mg4pk2l
@@ -734,7 +734,7 @@ Whisker Squadron: Survivor is $7.99 on Steam buff.ly/IJPNd3q
 Link: https://buff.ly/IJPNd3q
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=37 repost=3 reply=1 quote=0
+Engagement: like=38 repost=3 reply=1 quote=0
 
 --- 58/60 | post | 2027-01-01T01:33:53.922Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5z2l2dw632l
@@ -744,7 +744,7 @@ Created: 2027-01-01T01:33:53.922Z
 BattleBlock Theater + Castle Crashers w/ DLC bundle is $4.28 on Steam buff.ly/ra5FsEH
 Link: https://buff.ly/ra5FsEH
 Image description: [no alt text supplied; image omitted]
-Engagement: like=59 repost=11 reply=2 quote=2
+Engagement: like=61 repost=11 reply=2 quote=2
 
 --- 59/60 | post | 2027-01-01T00:37:28.197Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5yxg5hxnq2g
@@ -756,7 +756,7 @@ Monster Jam Power Out Bundle is $7.16 on Steam buff.ly/PmT4BIk
 Delisting tonight (already delisted on other platforms)
 Link: https://buff.ly/PmT4BIk
 Image description: [no alt text supplied; image omitted]
-Engagement: like=17 repost=6 reply=4 quote=1
+Engagement: like=18 repost=6 reply=4 quote=1
 
 --- 60/60 | post | 2027-01-01T00:33:14.184Z ---
 ID: at://did:plc:knj5sw5al3sukl6vhkpi7637/app.bsky.feed.post/3n5yx6l3wes2l
@@ -767,4 +767,4 @@ Desktop Explorer is $12.59 on Steam buff.ly/ad9PwCq
 Link: https://buff.ly/ad9PwCq
 Languages: en
 Video description: [no description supplied; video omitted]
-Engagement: like=32 repost=8 reply=0 quote=1
+Engagement: like=34 repost=8 reply=0 quote=1
